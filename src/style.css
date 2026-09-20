@@ -43,3 +43,13 @@
 
 	--font-mi-grotesk: 'MI Grotesk', serif;
 }
+
+::-moz-selection { /* Code for Firefox */
+	color: black;
+	background: var(--color-accent);
+}
+
+::selection {
+	color: black;
+	background: var(--color-accent);
+}
