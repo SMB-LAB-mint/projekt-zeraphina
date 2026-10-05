@@ -1,0 +1,49 @@
+---
+import SMBLogo from "../assets/smb-adler-white.svg";
+
+const url = Astro.url.pathname;
+
+let accent;
+if (url.startsWith("/uma")) {
+	accent = "var(--color-themenfelder)";
+} else if (url.startsWith("/gelehrte")) {
+	accent = "var(--color-gelehrte)";
+} else if (url.startsWith("/orte")) {
+	accent = "var(--color-orte)";
+} else if (url.startsWith("/zeitstrahl")) {
+	accent = "var(--color-zeitstrahl)";
+}
+---
+
+<style define:vars={{ accent }}>
+	nav {
+		display: flex;
+		flex-direction: row;
+		place-content: space-between;
+		align-items: center;
+		padding: 0.5lh;
+		background-color: black;
+
+		border-bottom-width: 5pt;
+		border-color: var(--accent);
+
+		* {
+			color: white;
+			text-decoration: none;
+		}
+	}
+</style>
+
+<nav>
+	<a href="https://smb.museum" class="not-md:hidden">
+		<SMBLogo />
+	</a>
+
+	<h1 class="font-mi-grotesk font-bold text-center justify-center">
+		<a href="/">Projekt Zeraphina</a>
+	</h1>
+
+	<h1 class="text-3xl font-mi-grotesk font-bold text-center not-md:hidden">
+		<a href="/">LAB.mint</a>
+	</h1>
+</nav>

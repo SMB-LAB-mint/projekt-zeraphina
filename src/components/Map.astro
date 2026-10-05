@@ -1,0 +1,58 @@
+---
+interface Props {
+	mode: "illustration" | "content";
+}
+
+const height_mode =
+	Astro.props.mode == "illustration"
+		? "h-[60%] max-h-[50dvh]"
+		: "h-[80%] max-h-[70dvh]";
+---
+
+<div
+	id="map-widget"
+	class=`w-full ${height_mode} `
+	style="background: #4e7273;background: linear-gradient(0deg,rgba(78, 114, 115, 1) 0%, rgba(240, 254, 255, 1) 100%);"
+/>
+
+<script>
+	import { Map, setWorkerUrl, Marker, Popup } from "maplibre-gl";
+	import "maplibre-gl/dist/maplibre-gl.css";
+	import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url";
+
+	setWorkerUrl(workerUrl);
+
+	const m = new Map({
+		container: "map-widget",
+		style: "/mapstyle.json",
+		center: [34.314, 33.212],
+		zoom: 5.0,
+		pitch: 30,
+		rollEnabled: false,
+		maplibreLogo: false,
+		minZoom: 2.5,
+	});
+
+	m.on("style.load", () => {
+		m.setProjection({
+			type: "globe",
+		});
+
+		m.addSource("test", {
+			type: "geojson",
+			data: "/test.geojson",
+		});
+
+		m.addLayer({
+			id: "test-layer",
+			type: "symbol",
+			source: "test",
+			layout: {
+				"text-field": ["get", "name"],
+				"text-font": ["MI Grotesk"],
+				"text-offset": [0, 1.25],
+				"text-anchor": "top",
+			},
+		});
+	});
+</script>

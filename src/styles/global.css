@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+	--color-accent: #0ce9f4;
+	--color-accent-2: #FF5FCF;
+	--color-accent-3: #87c1d1;
+	--color-background: white;
+	--font-mi-grotesk: "MI Grotesk", serif;
+
+	--color-metalle: #e09d74;
+	--color-glas-keramik: #e0b574;
+	--color-nautik: #a1cbf4;
+	--color-mathe: #547496;
+	--color-medizin: #db7c3d;
+	--color-optik: #8fa861;
+	--color-astronomie: #7fe28c;
+
+	--color-philosophie: #bc3e62;
+	--color-theologie: #edb21e;
+
+	--color-gelehrte: #f977db;
+	--color-orte: #efaa21;
+	--color-themenfelder: #2196ef;
+	--color-zeitstrahl: #cb63e2;
+}
+
+@theme inline {
+	--color-accent: #0ce9f4;
+	--color-accent-2: #FF5FCF;
+	--color-accent-3: #87c1d1;
+	--color-background: white;
+
+	--color-metalle: #e09d74;
+	--color-glas-keramik: #e0b574;
+	--color-nautik: #a1cbf4;
+	--color-mathe: #547496;
+	--color-medizin: #db7c3d;
+	--color-optik: #8fa861;
+	--color-astronomie: #7fe28c;
+	--color-philosophie: #bc3e62;
+	--color-theologie: #edb21e;
+
+	--color-gelehrte: #f977db;
+	--color-orte: #efaa21;
+	--color-themenfelder: #2196ef;
+	--color-zeitstrahl: #cb63e2;
+}
+
+::-moz-selection { /* Code for Firefox */
+	color: black;
+	background: var(--color-accent);
+}
+
+::selection {
+	color: black;
+	background: var(--color-accent);
+}
+
+html {
+	font-family: var(--font-mi-grotesk);
+	font-size: var(--text-lg);
+
+	h1 {
+		font-size: var(--text-4xl);
+		font-weight: bold;
+	}
+}

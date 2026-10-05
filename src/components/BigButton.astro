@@ -1,0 +1,26 @@
+---
+interface Props {
+	href: string;
+	accent?: string;
+}
+
+const props = Astro.props;
+const fillColour = props.accent ? "var(--color-" + props.accent + ")" : "white";
+---
+
+<a
+	href={props.href}
+	class={
+		"text-black w-full h-full m-0 p-0m-0 text-center p-5 flex justify-center items-center font-extrabold text-4xl font-mi-grotesk hover:shadow-2xl rounded-lg override-global"
+	}
+
+	draggable="false"
+>
+	<slot />
+</a>
+
+<style define:vars={{ fillColour }}>
+	a {
+		background-color: var(--fillColour);
+	}
+</style>

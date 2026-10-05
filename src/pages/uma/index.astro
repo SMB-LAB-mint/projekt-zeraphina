@@ -1,0 +1,34 @@
+---
+import BigButton from "../../components/BigButton.astro";
+import Layout from "../../layouts/Layout.astro";
+---
+
+<Layout>
+	<h1 class="mx-3">Themenfelder</h1>
+	<div class="grid sm:grid-cols-1 lg:grid-cols-4 py-8 p-5 gap-5">
+		<BigButton href="/uma/" accent="medizin">
+			Biologie, Medizin, Pharmakologie
+		</BigButton>
+		<BigButton accent="medizin" href="/uma/">
+			Psychologie / Psychoanalyse
+		</BigButton>
+		<BigButton accent="astronomie" href="/uma/">
+			Astronomie / Astrologie
+		</BigButton>
+		<BigButton accent="glas-keramik" href="/uma/">
+			Chemie
+		</BigButton>
+		<BigButton accent="nautik" href="/uma/">
+			Nautik
+		</BigButton>
+		<BigButton accent="optik" href="/uma/">
+			Phsyik
+		</BigButton>
+		<BigButton accent="theologie" href="/uma/">
+			Theologie
+		</BigButton>
+		<BigButton accent="philosophie" href="/uma/">
+			Philosophie
+		</BigButton>
+	</div>
+</Layout>
