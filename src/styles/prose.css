@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+.prose {
+	h1 {
+		font-size: var(--text-xl);
+		font-weight: bold;
+	}
+	a {
+		color: turquoise;
+		font-weight: bold ;
+		text-decoration: underline;
+	}
+}

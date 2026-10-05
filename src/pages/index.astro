@@ -1,0 +1,41 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Map from "../components/Map.astro";
+import BigButton from "../components/BigButton.astro";
+---
+
+<Layout>
+	<div class="h-full w-full flex flex-col">
+		<Map mode="illustration" />
+		<main class="m-10 flex flex-row text-center align-middle justify-center leading-normal">
+			<article class="lg:max-w-[50dvw] text-justify">
+				<p>
+					Lorem ipsum dolor sit amet consectetur adipisicing elit.
+					Perferendis dolore veritatis odit dolorem aut quibusdam
+					repellendus maxime tenetur, nisi deleniti, deserunt tempore,
+					doloremque ab laudantium temporibus ea in debitis. Nihil.
+				</p>
+				<p>
+					Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+					Atque quibusdam beatae mollitia quis, id explicabo amet
+					distinctio libero maxime? Deserunt quia ad, ut accusantium a
+					voluptate laboriosam eius error iusto.
+				</p>
+			</article>
+		</main>
+		<div class="flex flex-row gap-5 w-full px-15 py-10 max-h-[30dvh] whitespace-nowrap scrollbar-none items-center">
+			<BigButton href="/gelehrte" accent="gelehrte">
+				Gelehrte
+			</BigButton>
+			<BigButton href="/orte" accent="orte">
+				Orte
+			</BigButton>
+			<BigButton href="/uma" accent="themenfelder">
+				Themenfelder
+			</BigButton>
+			<BigButton href="/zeitstrahl" accent="zeitstrahl">
+				Zeitstrahl
+			</BigButton>
+		</div>
+	</div>
+</Layout>
