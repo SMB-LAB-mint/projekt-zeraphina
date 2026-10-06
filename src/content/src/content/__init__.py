@@ -6,7 +6,7 @@ def main() -> None:
     table = pd.read_excel("Gelehrtenliste_2026.xlsx")
     with open("../pages/gelehrte/index.md", "w") as f:
         f.write("""---
-layout: "../../layouts/GelehrterLayout.astro"
+layout: "../../layouts/Gelehrtenliste.astro"
 ---\n# Gelehrte\n""")
         for name in table["Name (bekannte Form)"]:
             name_arab = table[table["Name (bekannte Form)"] == name][
@@ -32,7 +32,7 @@ layout: "../../layouts/GelehrterLayout.astro"
             ].values[0] # pyright: ignore[reportAttributeAccessIssue]
 
             id = unidecode(name).strip().replace(" ", "_").lower()
-            f.write(f"[{name}({name_lat})](/gelehrte/{id})\n\n")
+            f.write(f"[{name} ({str(name_lat).replace(";", ",")})](/gelehrte/{id})\n\n")
             with open(f"../pages/gelehrte/{id}.md", "w") as f2:
                 f2.write("""---
 layout: "../../layouts/GelehrterLayout.astro"
@@ -43,5 +43,5 @@ layout: "../../layouts/GelehrterLayout.astro"
                 f2.write(f"**Gestorben:** {sterbedatum} in {sterbeort}\n\n")
             with open(f"../pages/resolve/gnd/{gnd_wd_id}.astro", "w") as f3:
             	f3.write(f"""---
-return Astro.redirect("/gelehrte/{id}");
+return Astro.redirect("/gelehrte/{id}", 301);
 ---""")
