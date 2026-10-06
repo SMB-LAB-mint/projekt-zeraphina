@@ -5,5 +5,23 @@ import Layout from "./Layout.astro";
 ---
 
 <Layout>
-	<slot />
+	<div class="p-3">
+		<slot />
+	</div>
 </Layout>
+
+<style>
+	h1,
+	h2,
+	h3 {
+		font-family: "Noto Sans";
+	}
+
+	body {
+		line-height: 150%;
+	}
+
+	p {
+		margin-top: 3em;
+	}
+</style>

@@ -6,3 +6,16 @@ layout: "../../layouts/GelehrterLayout.astro"
 
 **Geboren:** ca. 808 in Hira (heutiger Irak). **Gestorben:** 873 in Bagdad (heutiger Irak)
 
+**Errungenschaften zur Metallverarbeitung:**
+
+
+
+**Errungenschaften zur Keramik- und Glasverarbeitung:**
+
+
+
+**Einfluss:** !GND:118864173
+
+ -  !GND:118505254
+
+ -  Seine Übersetzungen trugen dazu bei, das antike Wissen in Europa zu bewahren und weiterzuentwickeln

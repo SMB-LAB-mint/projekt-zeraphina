@@ -32,6 +32,11 @@
 			"type": "Feature",
 			"properties": { "name": "Hamadan" },
 			"geometry": { "type": "Point", "coordinates": [48.509821, 34.806652] }
+		},
+		{
+			"type": "Feature",
+			"properties": { "name": "Mschatta" },
+			"geometry": { "type": "Point", "coordinates": [36.010278, 31.7375] }
 		}
 	]
 }

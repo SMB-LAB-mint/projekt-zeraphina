@@ -16,7 +16,7 @@ const height_mode =
 />
 
 <script>
-	import { Map, setWorkerUrl } from "maplibre-gl";
+	import { Map, setWorkerUrl, Popup } from "maplibre-gl";
 	import "maplibre-gl/dist/maplibre-gl.css";
 	import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url";
 
@@ -33,7 +33,7 @@ const height_mode =
 		minZoom: 2.5,
 	});
 
-	m.on("style.load", () => {
+	m.on("style.load", async () => {
 		m.setProjection({
 			type: "globe",
 		});
@@ -53,6 +53,31 @@ const height_mode =
 				"text-offset": [0, 0],
 				"text-anchor": "top",
 			},
+		});
+
+		const places = JSON.parse(await (await fetch("/test.geojson")).text());
+
+		m.on("click", "test-layer", (e: any) => {
+			const coordinates = e.features[0].geometry.coordinates.slice();
+			const id = e.features[0].properties.name.toLowerCase();
+			const url = `/orte/${id}`;
+
+			// Ensure that if the map is zoomed out such that multiple
+			// copies of the feature are visible, the popup appears
+			// over the copy being pointed to.
+			while (Math.abs(e.lngLat.lng - coordinates[0]) > 180) {
+				coordinates[0] += e.lngLat.lng > coordinates[0] ? 360 : -360;
+			}
+
+			document.location = url;
+		});
+		m.on("mouseenter", "test-layer", () => {
+			m.getCanvas().style.cursor = "pointer";
+		});
+
+		// Change it back to a pointer when it leaves.
+		m.on("mouseleave", "test-layer", () => {
+			m.getCanvas().style.cursor = "";
 		});
 	});
 </script>

@@ -4,11 +4,11 @@ layout: "../../layouts/Gelehrtenliste.astro"
 # Gelehrte
 [al-Razi  (Rhasis)](/gelehrte/al-razi)
 
-[al-Biruni (nan)](/gelehrte/al-biruni)
+[al-Biruni](/gelehrte/al-biruni)
 
-[Ibn Sahl (nan)](/gelehrte/ibn_sahl)
+[Ibn Sahl](/gelehrte/ibn_sahl)
 
-[Ibn al-Tilmid (nan)](/gelehrte/ibn_al-tilmid)
+[Ibn al-Tilmid](/gelehrte/ibn_al-tilmid)
 
 [Yahya ibn Sarafyun  (Johannes Serapion der Ältere)](/gelehrte/yahya_ibn_sarafyun)
 
@@ -24,7 +24,7 @@ layout: "../../layouts/Gelehrtenliste.astro"
 
 [al-Kindi (Alkindus)](/gelehrte/al-kindi)
 
-[al-Ghazali (nan)](/gelehrte/al-ghazali)
+[al-Ghazali](/gelehrte/al-ghazali)
 
 [Hunayn ibn Ishaq (Johannitius)](/gelehrte/hunayn_ibn_ishaq)
 
@@ -32,79 +32,79 @@ layout: "../../layouts/Gelehrtenliste.astro"
 
 [Jābir ibn Hayyān  (Geber)](/gelehrte/jabir_ibn_hayyan)
 
-[Al-Jazari (nan)](/gelehrte/al-jazari)
+[Al-Jazari](/gelehrte/al-jazari)
 
 [Al-Khwarizmi (Algorismi)](/gelehrte/al-khwarizmi)
 
-[Al-Idrisi (nan)](/gelehrte/al-idrisi)
+[Al-Idrisi](/gelehrte/al-idrisi)
 
 [Al-Battani (Albategnius)](/gelehrte/al-battani)
 
 [Az-Zarqali (Arzachel)](/gelehrte/az-zarqali)
 
-[Al-Fazari (nan)](/gelehrte/al-fazari)
+[Al-Fazari](/gelehrte/al-fazari)
 
-[Al-Sijzi (nan)](/gelehrte/al-sijzi)
+[Al-Sijzi](/gelehrte/al-sijzi)
 
-[Al-Shatir (nan)](/gelehrte/al-shatir)
+[Al-Shatir](/gelehrte/al-shatir)
 
-[Ahmad ibn Majid (nan)](/gelehrte/ahmad_ibn_majid)
+[Ahmad ibn Majid](/gelehrte/ahmad_ibn_majid)
 
-[Al-Mahri (nan)](/gelehrte/al-mahri)
+[Al-Mahri](/gelehrte/al-mahri)
 
-[Al-Bakri (nan)](/gelehrte/al-bakri)
+[Al-Bakri](/gelehrte/al-bakri)
 
-[Muhammad ibn Yūsuf al-Warrāq (nan)](/gelehrte/muhammad_ibn_yusuf_al-warraq)
+[Muhammad ibn Yūsuf al-Warrāq](/gelehrte/muhammad_ibn_yusuf_al-warraq)
 
-[Ibn Khaldun (nan)](/gelehrte/ibn_khaldun)
+[Ibn Khaldun](/gelehrte/ibn_khaldun)
 
-[Al-Masudi (nan)](/gelehrte/al-masudi)
+[Al-Masudi](/gelehrte/al-masudi)
 
-[Al-Fadl ibn Nawbakht (nan)](/gelehrte/al-fadl_ibn_nawbakht)
+[Al-Fadl ibn Nawbakht](/gelehrte/al-fadl_ibn_nawbakht)
 
-[Yahya ibn Abi Mansur (nan)](/gelehrte/yahya_ibn_abi_mansur)
+[Yahya ibn Abi Mansur](/gelehrte/yahya_ibn_abi_mansur)
 
-[Abu al-Wafa (nan)](/gelehrte/abu_al-wafa)
+[Abu al-Wafa](/gelehrte/abu_al-wafa)
 
-[Omar Khayyam (nan)](/gelehrte/omar_khayyam)
+[Omar Khayyam](/gelehrte/omar_khayyam)
 
-[Kushyar ibn Labban (nan)](/gelehrte/kushyar_ibn_labban)
+[Kushyar ibn Labban](/gelehrte/kushyar_ibn_labban)
 
-[Al-Kashi (nan)](/gelehrte/al-kashi)
+[Al-Kashi](/gelehrte/al-kashi)
 
 [Al-Zahrawi (Abulcasis)](/gelehrte/al-zahrawi)
 
-[Ibn an-Nafis (nan)](/gelehrte/ibn_an-nafis)
+[Ibn an-Nafis](/gelehrte/ibn_an-nafis)
 
 [Yuhanna ibn Masawayh (Johannes Mesue, Mesue der Ältere)](/gelehrte/yuhanna_ibn_masawayh)
 
 [al-Magusi (Haly Abbas, Haly filius Abbas)](/gelehrte/al-magusi)
 
-[Ibn Al-Baitar (nan)](/gelehrte/ibn_al-baitar)
+[Ibn Al-Baitar](/gelehrte/ibn_al-baitar)
 
-[Ali ibn Isa (nan)](/gelehrte/ali_ibn_isa)
+[Ali ibn Isa](/gelehrte/ali_ibn_isa)
 
-[Al-Balkhi (nan)](/gelehrte/al-balkhi)
+[Al-Balkhi](/gelehrte/al-balkhi)
 
-[Al-Ghafiqi (nan)](/gelehrte/al-ghafiqi)
+[Al-Ghafiqi](/gelehrte/al-ghafiqi)
 
-[Al-Gaihani (nan)](/gelehrte/al-gaihani)
+[Al-Gaihani](/gelehrte/al-gaihani)
 
-[Nasir al-Din al-Tusi  (nan)](/gelehrte/nasir_al-din_al-tusi)
+[Nasir al-Din al-Tusi ](/gelehrte/nasir_al-din_al-tusi)
 
-[Al-Karkhi (nan)](/gelehrte/al-karkhi)
+[Al-Karkhi](/gelehrte/al-karkhi)
 
-[Banu Musa-Brüder (nan)](/gelehrte/banu_musa-bruder)
+[Banu Musa-Brüder](/gelehrte/banu_musa-bruder)
 
-[al-Tarqali (nan)](/gelehrte/al-tarqali)
+[al-Tarqali](/gelehrte/al-tarqali)
 
-[Ibn Firnas (nan)](/gelehrte/ibn_firnas)
+[Ibn Firnas](/gelehrte/ibn_firnas)
 
-[al-Farisi (nan)](/gelehrte/al-farisi)
+[al-Farisi](/gelehrte/al-farisi)
 
 [Mariam al-Asturlabiyya (Mariam al-Asturlabi)](/gelehrte/mariam_al-asturlabiyya)
 
-[Vater von Mariam al-Asturlabiyya (nan)](/gelehrte/vater_von_mariam_al-asturlabiyya)
+[Vater von Mariam al-Asturlabiyya](/gelehrte/vater_von_mariam_al-asturlabiyya)
 
-[Shapur Ibn Sahl (nan)](/gelehrte/shapur_ibn_sahl)
+[Shapur Ibn Sahl](/gelehrte/shapur_ibn_sahl)
 

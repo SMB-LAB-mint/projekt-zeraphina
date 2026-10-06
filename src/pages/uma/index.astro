@@ -5,30 +5,42 @@ import Layout from "../../layouts/Layout.astro";
 
 <Layout>
 	<h1 class="mx-3">Themenfelder</h1>
-	<div class="grid sm:grid-cols-1 lg:grid-cols-4 py-8 p-5 gap-5">
-		<BigButton href="/uma/" accent="medizin">
-			Biologie, Medizin, Pharmakologie
+	<div class="grid sm:grid-cols-1 lg:grid-cols-3 lg:py-8 p-5 gap-5">
+		<BigButton href="/uma/medizin" accent="medizin">
+			Medizin
 		</BigButton>
-		<BigButton accent="medizin" href="/uma/">
-			Psychologie / Psychoanalyse
+		<BigButton accent="pharmazie" href="/uma/pharmazie">
+			Pharmazie
 		</BigButton>
-		<BigButton accent="astronomie" href="/uma/">
+		<BigButton href="/uma/biologie" accent="biologie">
+			Biologie
+		</BigButton>
+		<BigButton accent="psychologie" href="/uma/psychologie">
+			Psychologie
+		</BigButton>
+		<BigButton accent="astro" href="/uma/astronomie">
 			Astronomie / Astrologie
 		</BigButton>
-		<BigButton accent="glas-keramik" href="/uma/">
+		<BigButton accent="chemie" href="/uma/chemie">
 			Chemie
 		</BigButton>
-		<BigButton accent="nautik" href="/uma/">
-			Nautik
+		<BigButton accent="nautik" href="/uma/nautik">
+			Nautik / Geografie
 		</BigButton>
-		<BigButton accent="optik" href="/uma/">
-			Phsyik
+		<BigButton accent="physik" href="/uma/physik">
+			Physik
 		</BigButton>
-		<BigButton accent="theologie" href="/uma/">
-			Theologie
-		</BigButton>
-		<BigButton accent="philosophie" href="/uma/">
+		<BigButton accent="philosophie" href="/uma/philosophie">
 			Philosophie
+		</BigButton>
+		<BigButton accent="technik" href="/uma/architektur">
+			Technikgeschichte: Architektur
+		</BigButton>
+		<BigButton accent="technik" href="/uma/architektur">
+			Technikgeschichte: Automaten
+		</BigButton>
+		<BigButton accent="mathe" href="/uma/mathematik">
+			Mathematik
 		</BigButton>
 	</div>
 </Layout>

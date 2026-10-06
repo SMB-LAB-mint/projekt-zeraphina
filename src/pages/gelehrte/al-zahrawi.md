@@ -6,3 +6,12 @@ layout: "../../layouts/GelehrterLayout.astro"
 
 **Geboren:** ca. 936 in Cordoba (heutiges Spanien). **Gestorben:** ca. 1013 in Cordoba (heutiges Spanien)
 
+**Errungenschaften zur Metallverarbeitung:**
+
+
+
+**Errungenschaften zur Keramik- und Glasverarbeitung:**
+
+
+
+**Einfluss:** Der chirurgische Teil des Kitab al-Tasrif wurde im Mittelalter ins Lateinische übersetzt und beeinflusste die europäische Chirurgie über lange Zeit.

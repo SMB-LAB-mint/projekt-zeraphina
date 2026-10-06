@@ -6,3 +6,12 @@ layout: "../../layouts/GelehrterLayout.astro"
 
 **Geboren:** 858 in Harran (heutige Türkei). **Gestorben:** 929 in Samarra (heutiger Irak)
 
+**Errungenschaften zur Metallverarbeitung:**
+
+
+
+**Errungenschaften zur Keramik- und Glasverarbeitung:**
+
+
+
+**Einfluss:** 

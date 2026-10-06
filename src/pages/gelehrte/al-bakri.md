@@ -2,7 +2,16 @@
 layout: "../../layouts/GelehrterLayout.astro"
 ---
 # Abū `Ubayd `Abd Allāh ibn `Abd al-`Azīz ibn Mu`ammad ibn Ayyūb ibn `Amr al-Bakrī: Al-Bakri
-**Name (latinisiert)**: nan
+**Name (latinisiert)**: 
 
-**Geboren:** 1040 in nan. **Gestorben:** 1094 in nan
+**Geboren:** 1040 in unbekannt. **Gestorben:** 1094 in unbekannt
 
+**Errungenschaften zur Metallverarbeitung:**
+
+
+
+**Errungenschaften zur Keramik- und Glasverarbeitung:**
+
+
+
+**Einfluss:** 

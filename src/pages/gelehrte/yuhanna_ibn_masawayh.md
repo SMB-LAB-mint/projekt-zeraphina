@@ -6,3 +6,12 @@ layout: "../../layouts/GelehrterLayout.astro"
 
 **Geboren:** 777 in Kufa (heutiger Irak). **Gestorben:** 857 in Samarra (heutiger Irak)
 
+**Errungenschaften zur Metallverarbeitung:**
+
+
+
+**Errungenschaften zur Keramik- und Glasverarbeitung:**
+
+
+
+**Einfluss:** Seine medizinischen Schriften wurden von späteren Ärzten genutzt und weitergeführt.

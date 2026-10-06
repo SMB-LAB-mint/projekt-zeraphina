@@ -2,7 +2,16 @@
 layout: "../../layouts/GelehrterLayout.astro"
 ---
 # Abu Sa’id Ahmed ibn Muhammed al-Sijzi: Al-Sijzi
-**Name (latinisiert)**: nan
+**Name (latinisiert)**: 
 
-**Geboren:** 950 in nan. **Gestorben:** 1020 in nan
+**Geboren:** 950 in unbekannt. **Gestorben:** 1020 in unbekannt
 
+**Errungenschaften zur Metallverarbeitung:**
+
+
+
+**Errungenschaften zur Keramik- und Glasverarbeitung:**
+
+
+
+**Einfluss:** 

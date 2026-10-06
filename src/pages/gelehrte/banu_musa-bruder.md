@@ -2,7 +2,16 @@
 layout: "../../layouts/GelehrterLayout.astro"
 ---
 # nan: Banu Musa-Brüder
-**Name (latinisiert)**: nan
+**Name (latinisiert)**: 
 
-**Geboren:** 9. Jahrhundert in nan. **Gestorben:** nan in nan
+**Geboren:** 9. Jahrhundert in unbekannt. **Gestorben:** unbekannt in unbekannt
 
+**Errungenschaften zur Metallverarbeitung:**
+
+
+
+**Errungenschaften zur Keramik- und Glasverarbeitung:**
+
+
+
+**Einfluss:** 

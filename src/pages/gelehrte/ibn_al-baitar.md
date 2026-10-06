@@ -2,7 +2,16 @@
 layout: "../../layouts/GelehrterLayout.astro"
 ---
 # nan: Ibn Al-Baitar
-**Name (latinisiert)**: nan
+**Name (latinisiert)**: 
 
-**Geboren:** nan in nan. **Gestorben:** nan in nan
+**Geboren:** unbekannt in unbekannt. **Gestorben:** unbekannt in unbekannt
 
+**Errungenschaften zur Metallverarbeitung:**
+
+
+
+**Errungenschaften zur Keramik- und Glasverarbeitung:**
+
+
+
+**Einfluss:** 

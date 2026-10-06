@@ -2,7 +2,16 @@
 layout: "../../layouts/GelehrterLayout.astro"
 ---
 # nan: Shapur Ibn Sahl
-**Name (latinisiert)**: nan
+**Name (latinisiert)**: 
 
-**Geboren:** nan in nan. **Gestorben:** 869 in nan
+**Geboren:** unbekannt in unbekannt. **Gestorben:** 869 in unbekannt
 
+**Errungenschaften zur Metallverarbeitung:**
+
+
+
+**Errungenschaften zur Keramik- und Glasverarbeitung:**
+
+
+
+**Einfluss:** Standardwerk bis Ibn al-Tilmid’s Aqrabadhin

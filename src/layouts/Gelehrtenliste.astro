@@ -11,19 +11,17 @@ import Layout from "./Layout.astro";
 	}
 </script>
 <Layout>
-	<main class="p-4 text-xl columns-2">
-		<nav
-			id="filterBar"
-			class="flex flex-row gap-2 w-full bg-black text-white font-bold p-3 rounded-lg justify-center"
-		>
-			<button onclick="(e) => {e.target.toggleAttribute('data-category-active')}">
-				Medizin
-			</button>
-			<button onclick="clickHandler">Physik</button>
-			<button>Nautik</button>
-			<button>Astronomie</button>
-			<button>Chemie</button>
-		</nav>
+	<nav
+		id="filterBar"
+		class="flex flex-row gap-2 w-full text-white font-bold p-3 rounded-lg justify-center overflow-x-auto"
+	>
+		<button>Medizin</button>
+		<button>Physik</button>
+		<button>Nautik</button>
+		<button>Astronomie</button>
+		<button>Chemie</button>
+	</nav>
+	<main class="p-6 px-10 text-xl columns-2 flex flex-col w-full">
 		<slot />
 	</main>
 </Layout>
@@ -42,5 +40,9 @@ import Layout from "./Layout.astro";
 			border-radius: 1em;
 			padding: 2pt 5pt 2pt 5pt;
 		}
+	}
+
+	main {
+		line-height: 200%;
 	}
 </style>

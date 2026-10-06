@@ -6,3 +6,12 @@ layout: "../../layouts/GelehrterLayout.astro"
 
 **Geboren:** ca. 1007 in Toledo (heutiges Spanien). **Gestorben:** 1074 in Toledo (heutiges Spanien)
 
+**Errungenschaften zur Metallverarbeitung:**
+
+
+
+**Errungenschaften zur Keramik- und Glasverarbeitung:**
+
+
+
+**Einfluss:** 

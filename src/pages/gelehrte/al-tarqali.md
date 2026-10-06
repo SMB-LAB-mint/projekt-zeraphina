@@ -2,7 +2,16 @@
 layout: "../../layouts/GelehrterLayout.astro"
 ---
 # nan: al-Tarqali
-**Name (latinisiert)**: nan
+**Name (latinisiert)**: 
 
-**Geboren:** 1029 in nan. **Gestorben:** 1087 in nan
+**Geboren:** 1029 in unbekannt. **Gestorben:** 1087 in unbekannt
 
+**Errungenschaften zur Metallverarbeitung:**
+
+
+
+**Errungenschaften zur Keramik- und Glasverarbeitung:**
+
+
+
+**Einfluss:** 
