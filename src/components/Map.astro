@@ -5,18 +5,18 @@ interface Props {
 
 const height_mode =
 	Astro.props.mode == "illustration"
-		? "h-[60%] max-h-[50dvh]"
-		: "h-[80%] max-h-[70dvh]";
+		? "h-[60dvh] max-h-[60dvh]"
+		: "h-[80dvh] max-h-[80dvh]";
 ---
 
 <div
 	id="map-widget"
-	class=`w-full ${height_mode} `
+	class=`w-full ${height_mode}`
 	style="background: #4e7273;background: linear-gradient(0deg,rgba(78, 114, 115, 1) 0%, rgba(240, 254, 255, 1) 100%);"
 />
 
 <script>
-	import { Map, setWorkerUrl, Marker, Popup } from "maplibre-gl";
+	import { Map, setWorkerUrl } from "maplibre-gl";
 	import "maplibre-gl/dist/maplibre-gl.css";
 	import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url";
 
@@ -50,7 +50,7 @@ const height_mode =
 			layout: {
 				"text-field": ["get", "name"],
 				"text-font": ["MI Grotesk"],
-				"text-offset": [0, 1.25],
+				"text-offset": [0, 0],
 				"text-anchor": "top",
 			},
 		});

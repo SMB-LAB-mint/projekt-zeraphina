@@ -21,6 +21,9 @@ const fillColour = props.accent ? "var(--color-" + props.accent + ")" : "white";
 
 <style define:vars={{ fillColour }}>
 	a {
-		background-color: var(--fillColour);
+		box-shadow: 0 0 0 3pt var(--fillColour);
+	}
+	a:hover {
+		box-shadow: 0 0 0 5pt var(--fillColour);
 	}
 </style>

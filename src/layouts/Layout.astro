@@ -35,7 +35,9 @@ if (url.startsWith("/uma")) {
 	</head>
 	<body>
 		<TopBar background={accent} />
-		<slot />
+		<div class="min-h-dvh w-full">
+			<slot />
+		</div>
 		<BottomBar />
 	</body>
 </html>

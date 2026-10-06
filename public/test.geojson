@@ -1,1 +1,37 @@
-{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"name":"Kairo"},"geometry":{"type":"Point","coordinates":[31.21947,30.041668]}},{"type":"Feature","properties":{"name":"Bagdad"},"geometry":{"type":"Point","coordinates":[44.345494,33.30964]}},{"type":"Feature","geometry":{"type":"Point","coordinates":[13.352443,38.111227]},"bbox":[12.928891,37.539262,14.294807,38.785765],"properties":{"label":"Palermo - Italy","name":"Palermo"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[51.66541,32.66991]},"bbox":[51.524707,32.338228,52.108265,32.820499],"properties":{"label":"Isfahan - Isfahan, Iran","name":"Ischfahan"}},{"type":"Feature","properties":{"name":"Täbris"},"geometry":{"type":"Point","coordinates":[46.250205,38.056727]}},{"type":"Feature","properties":{"name":"Hamadan"},"geometry":{"type":"Point","coordinates":[48.509821,34.806652]}}]}
+{
+	"type": "FeatureCollection",
+	"features": [
+		{
+			"type": "Feature",
+			"properties": { "name": "Kairo" },
+			"geometry": { "type": "Point", "coordinates": [31.21947, 30.041668] }
+		},
+		{
+			"type": "Feature",
+			"properties": { "name": "Bagdad" },
+			"geometry": { "type": "Point", "coordinates": [44.345494, 33.30964] }
+		},
+		{
+			"type": "Feature",
+			"geometry": { "type": "Point", "coordinates": [13.352443, 38.111227] },
+			"bbox": [12.928891, 37.539262, 14.294807, 38.785765],
+			"properties": { "label": "Palermo - Italy", "name": "Palermo" }
+		},
+		{
+			"type": "Feature",
+			"geometry": { "type": "Point", "coordinates": [51.66541, 32.66991] },
+			"bbox": [51.524707, 32.338228, 52.108265, 32.820499],
+			"properties": { "label": "Isfahan - Isfahan, Iran", "name": "Isfahan" }
+		},
+		{
+			"type": "Feature",
+			"properties": { "name": "Täbris" },
+			"geometry": { "type": "Point", "coordinates": [46.250205, 38.056727] }
+		},
+		{
+			"type": "Feature",
+			"properties": { "name": "Hamadan" },
+			"geometry": { "type": "Point", "coordinates": [48.509821, 34.806652] }
+		}
+	]
+}

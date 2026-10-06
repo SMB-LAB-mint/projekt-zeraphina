@@ -1,0 +1,46 @@
+---
+import Layout from "./Layout.astro";
+---
+
+<script>
+	const clickHandler = (e: Event) =>
+		(e.target! as HTMLElement).toggleAttribute("data-category-active");
+
+	for (let button of document.querySelectorAll("nav > button")) {
+		(button as HTMLButtonElement).onclick = clickHandler;
+	}
+</script>
+<Layout>
+	<main class="p-4 text-xl columns-2">
+		<nav
+			id="filterBar"
+			class="flex flex-row gap-2 w-full bg-black text-white font-bold p-3 rounded-lg justify-center"
+		>
+			<button onclick="(e) => {e.target.toggleAttribute('data-category-active')}">
+				Medizin
+			</button>
+			<button onclick="clickHandler">Physik</button>
+			<button>Nautik</button>
+			<button>Astronomie</button>
+			<button>Chemie</button>
+		</nav>
+		<slot />
+	</main>
+</Layout>
+
+<style>
+	nav {
+		button {
+			background-color: var(--color-gray-400);
+			color: white;
+			border-radius: 1em;
+			padding: 2pt 5pt 2pt 5pt;
+		}
+		button[data-category-active] {
+			background-color: var(--color-accent-2);
+			color: black;
+			border-radius: 1em;
+			padding: 2pt 5pt 2pt 5pt;
+		}
+	}
+</style>
