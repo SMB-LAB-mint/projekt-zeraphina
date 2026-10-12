@@ -1,0 +1,51 @@
+---
+import { getCollection } from "astro:content";
+import GelehrterLayout from "../../layouts/GelehrterLayout.astro";
+
+// 1. Generate a new path for every collection entry
+export async function getStaticPaths() {
+	const posts = await getCollection("gelehrte");
+	return posts.map((gelehrter) => ({
+		params: { id: gelehrter.id },
+		props: { gelehrter },
+	}));
+}
+// 2. For your template, you can get the entry directly from the prop
+const { gelehrter } = Astro.props;
+
+const data = gelehrter.data;
+---
+
+<GelehrterLayout>
+	<h1 class="font-sans font-normal">
+		{data.arabicName} : {data.commonName}
+	</h1>
+
+	<ol>
+		{data.latinName ? (
+			<li>
+				<strong>Name (latinisiert):</strong> {data.latinName}
+			</li>
+		) : null}
+		<li>
+			<strong>Geboren</strong> {data.lifeInfo.birthDate} in{" "}
+			{data.lifeInfo.birthPlace}, <strong>gestorben</strong>{" "}
+			{data.lifeInfo.deathDate} in {data.lifeInfo.deathPlace}
+		</li>
+		<li>
+			<strong>Orte:</strong> {data.places.join(", ")}
+		</li>
+		<li>
+			<strong>Fachgebiete: </strong> {data.areas.join(", ")}
+		</li>
+
+		<li>
+			<strong>Errungenschaften (allgemein): </strong>{" "}
+			<ul>
+				{data.accomplishments.general?.map((acc) => {
+					<li>{acc}</li>;
+				})}
+			</ul>
+		</li>
+	</ol>
+</GelehrterLayout>

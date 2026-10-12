@@ -1,0 +1,98 @@
+// 1. Import the `Loader` type and any other dependencies needed
+import type { Loader } from 'astro/loaders';
+import { z } from 'astro/zod';
+import { parse as csvparse } from 'csv-parse/sync';
+import gelehrteCsv from "./content/Gelehrtenliste.csv?raw";
+
+function commonNameToID(name: string): string {
+	return name.toLowerCase().trim().replaceAll(" ", "-")
+}
+
+export function gelehrteLoader() {
+  return {
+    name: "gelehrte-loader",
+		load: async ({ config, store, logger, watcher}) => {
+			const rows: any[] = csvparse(gelehrteCsv, {columns: true, skipEmptyLines: true});
+			store.clear()
+			for (const row of rows) {
+				const id : string = row["ID"];
+				logger.debug(row)
+
+				store.set({
+					id: commonNameToID(row["Name (bekannte Form)"]),
+					data: {
+						id: row["ID"],
+						commonName: row["Name (bekannte Form)"],
+						latinName: row["Name (latinisiert)"],
+						arabicName: row["Name (arabisch, langform, Umschrift)"],
+						gndId: id.startsWith("GND:") ? id.replace("GND:", "") : null,
+						wdId: id.startsWith("WD:") ? id.replace("GND:", "") : null,
+						lifeInfo: {
+							birthDate: row["Geburtsdatum"],
+							birthPlace: row["Geburtsort"],
+							deathDate: row["Sterbedatum"],
+							deathPlace: row["Sterbeort"],
+						},
+						areas: row["Fachgebiete"].split(";"),
+						places: row["Orte"].split(";"),
+
+						accomplishments: {
+							general: row["Errungenschaften (allgemein)"].split(";"),
+							metal: row["M1 Metalle"].split(";"),
+							ceramics: row["M2 Glas / Keramik"].split(";"),
+							cartography: row["M3 Nautik"].split(";"),
+							maths: row["M4-1 Dreiecke und Zahlen"].split(";"),
+							medicine: row["M5-1 Medizin und Körper"].split(";"),
+							biology: row["M5-2 Biologie  Flora und Fauna"].split(";"),
+							pharmaceutics: row["M5-3 Botanik und Pharmazie"].split(";"),
+						},
+
+						works: row["Bedeutende Werke"].split(";"),
+						contemporaries: row["Weggefährten / zeitgleich mit"].split(";"),
+						influencedBy: row["Beeinflusst durch"],
+						influenceOn: row["Einfluss"]
+					}
+				})
+
+			}
+
+    },
+
+    schema: z.object({
+    	id: z.string(),
+			commonName: z.string(),
+			latinName: z.string().optional(),
+			arabicName: z.string().optional(),
+			gndId: z.string().optional(),
+			wdId: z.string().optional(),
+			lifeInfo: z.object({
+				birthDate: z.string().optional(),
+				birthPlace: z.string().optional(),
+				deathDate: z.string().optional(),
+				deathPlace: z.string().optional(),
+			}),
+			areas: z.array(z.string()),
+			places: z.array(z.string()),
+
+			accomplishments: z.object({
+				general: z.array(z.string()).optional(),
+				metal: z.array(z.string()).optional(),
+				ceramics: z.array(z.string()).optional(),
+				cartography: z.array(z.string()).optional(),
+				maths: z.array(z.string()).optional(),
+				medicine: z.array(z.string()).optional(),
+				biology: z.array(z.string()).optional(),
+				pharmaceutics: z.array(z.string()).optional(),
+				psychology: z.array(z.string()).optional(),
+				optics: z.array(z.string()).optional(),
+				astronomy: z.array(z.string()).optional(),
+				engineering: z.array(z.string()).optional(),
+			}),
+
+			works: z.array(z.string()),
+			contemporaries: z.array(z.string()),
+			influencedBy: z.array(z.string()),
+			influenceOn: z.array(z.string()),
+    })
+  } satisfies Loader;
+}

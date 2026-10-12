@@ -1,0 +1,169 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "commonName": {
+      "type": "string"
+    },
+    "latinName": {
+      "type": "string"
+    },
+    "arabicName": {
+      "type": "string"
+    },
+    "gndId": {
+      "type": "string"
+    },
+    "wdId": {
+      "type": "string"
+    },
+    "lifeInfo": {
+      "type": "object",
+      "properties": {
+        "birthDate": {
+          "type": "string"
+        },
+        "birthPlace": {
+          "type": "string"
+        },
+        "deathDate": {
+          "type": "string"
+        },
+        "deathPlace": {
+          "type": "string"
+        }
+      }
+    },
+    "areas": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "places": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "accomplishments": {
+      "type": "object",
+      "properties": {
+        "general": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "metal": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "ceramics": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "cartography": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "maths": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "medicine": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "biology": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "pharmaceutics": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "psychology": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "optics": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "astronomy": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "engineering": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "works": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "contemporaries": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "influencedBy": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "influenceOn": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "$schema": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "commonName",
+    "lifeInfo",
+    "areas",
+    "places",
+    "accomplishments",
+    "works",
+    "contemporaries",
+    "influencedBy",
+    "influenceOn"
+  ]
+}

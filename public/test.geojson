@@ -37,6 +37,12 @@
 			"type": "Feature",
 			"properties": { "name": "Mschatta" },
 			"geometry": { "type": "Point", "coordinates": [36.010278, 31.7375] }
+		},
+
+		{
+			"type": "Feature",
+			"properties": { "name": "Alhambra" },
+			"geometry": { "type": "Point", "coordinates": [-3.59, 37.1775] }
 		}
 	]
 }

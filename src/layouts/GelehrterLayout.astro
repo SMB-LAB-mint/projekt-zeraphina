@@ -2,6 +2,12 @@
 import TopBar from "../components/TopBar.astro";
 import "../styles/prose.css";
 import Layout from "./Layout.astro";
+
+interface props {
+	gndID: string;
+}
+
+const props = Astro.props;
 ---
 
 <Layout>
@@ -9,19 +15,3 @@ import Layout from "./Layout.astro";
 		<slot />
 	</div>
 </Layout>
-
-<style>
-	h1,
-	h2,
-	h3 {
-		font-family: "Noto Sans";
-	}
-
-	body {
-		line-height: 150%;
-	}
-
-	p {
-		margin-top: 3em;
-	}
-</style>

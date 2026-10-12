@@ -1,0 +1,191 @@
+---
+import Layout from "../../layouts/Layout.astro";
+
+import { getCollection } from "astro:content";
+
+const gelehrte = await getCollection("gelehrte");
+const list = gelehrte.map((g) => {
+	let latinNameRendered = "";
+
+	if (g.data.latinName) {
+		latinNameRendered = "(" + g.data.latinName + ")";
+	}
+
+	return {
+		name: g.data.commonName,
+		latinNameRendered,
+		id: g.id,
+		fields: g.data.areas.map((f) => f.toLowerCase()).join(","),
+	};
+});
+---
+
+<script>
+	let filter = new Map<string, boolean>();
+	filter.set("medizin", true);
+	filter.set("architektur", true);
+	filter.set("astronomie", true);
+	filter.set("automaten", true);
+	filter.set("biologie", true);
+	filter.set("chemie", true);
+	filter.set("mathematik", true);
+	filter.set("nautik", true);
+	filter.set("pharmazie", true);
+	filter.set("philosophie", true);
+	filter.set("physik", true);
+	filter.set("psychologie", true);
+
+	function renderFilters() {
+		for (const li of document.querySelectorAll("#filter-body > li")) {
+			for (let [category, value] of filter) {
+				if (
+					(li as HTMLElement).dataset.scientificFields?.includes(
+						category,
+					)
+				) {
+					(li as HTMLElement).hidden = !value;
+				}
+			}
+		}
+	}
+
+	function toggleFilter(e: Event) {
+		const field: string = (e.target as HTMLElement).dataset
+			.scientificField!;
+		filter.set(field, !filter.get(field));
+		renderFilters();
+		(e.target as HTMLElement).dataset.filterActive = filter.get(field)!
+			? "true"
+			: "false";
+	}
+
+	for (let button of document.querySelectorAll("#filter-nav > button")) {
+		(button as HTMLButtonElement).onclick = toggleFilter;
+	}
+
+	renderFilters();
+</script>
+
+<style>
+	#filter-nav {
+		display: flex;
+		flex-direction: row;
+		justify-items: center;
+		padding: 5pt 0;
+		gap: 5pt;
+
+		button {
+			border-radius: 10pt;
+			padding: 1pt 3pt;
+		}
+
+		button[data-filter-active="false"] {
+			background-color: var(--color-gray-400);
+		}
+	}
+</style>
+
+<Layout>
+	<main class="m-4">
+		<h1>Gelehrte</h1>
+		<nav id="filter-nav">
+			<button
+				data-scientific-field="medizin"
+				data-filter-active="true"
+				class="bg-medizin"
+			>
+				Medizin
+			</button>
+
+			<button
+				data-scientific-field="astronomie"
+				data-filter-active="true"
+				class="bg-astro"
+			>
+				Astronomie
+			</button>
+
+			<button
+				data-scientific-field="architektur"
+				data-filter-active="true"
+				class="bg-technik"
+			>
+				Architektur
+			</button>
+
+			<button
+				data-scientific-field="biologie"
+				data-filter-active="true"
+				class="bg-biologie"
+			>
+				Biologie
+			</button>
+
+			<button
+				data-scientific-field="chemie"
+				data-filter-active="true"
+				class="bg-chemie"
+			>
+				Chemie
+			</button>
+
+			<button
+				data-scientific-field="mathematik"
+				data-filter-active="true"
+				class="bg-mathe"
+			>
+				Mathematik
+			</button>
+
+			<button
+				data-scientific-field="nautik"
+				data-filter-active="true"
+				class="bg-nautik"
+			>
+				Nautik
+			</button>
+
+			<button
+				data-scientific-field="pharmazie"
+				data-filter-active="true"
+				class="bg-pharmazie"
+			>
+				Pharmazie
+			</button>
+
+			<button
+				data-scientific-field="philosophie"
+				data-filter-active="true"
+				class="bg-philosophie"
+			>
+				Philosophie
+			</button>
+
+			<button
+				data-scientific-field="physik"
+				data-filter-active="true"
+				class="bg-physik"
+			>
+				Physik
+			</button>
+
+			<button
+				data-scientific-field="psychologie"
+				data-filter-active="true"
+				class="bg-psychologie"
+			>
+				Psychologie
+			</button>
+		</nav>
+		<hr />
+		<ul id="filter-body">
+			{list.map((g) => (
+				<li data-scientific-fields={g.fields}>
+					<a href={"/gelehrte/" + g.id}>
+						{g.name} {g.latinNameRendered}{" "}
+					</a>
+				</li>
+			))}
+		</ul>
+	</main>
+</Layout>

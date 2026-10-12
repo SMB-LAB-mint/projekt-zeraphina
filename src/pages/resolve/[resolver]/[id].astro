@@ -1,0 +1,18 @@
+---
+import { getCollection } from "astro:content";
+
+export async function getStaticPaths() {
+	const gelehrte = await getCollection("gelehrte");
+
+	return gelehrte
+		.filter((g) => g.data.gndId)
+		.map((gelehrter) => ({
+			params: { resolver: "gnd", id: gelehrter.data.gndId },
+			props: { gelehrter },
+		}));
+}
+// 2. For your template, you can get the entry directly from the prop
+const { gelehrter } = Astro.props;
+
+return Astro.redirect(`/gelehrte/${gelehrter.id}`, 302);
+---

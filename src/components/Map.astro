@@ -34,6 +34,9 @@ const height_mode =
 	});
 
 	m.on("style.load", async () => {
+		const image = await m.loadImage("/dot.png");
+		m.addImage("dot-marker", image.data);
+
 		m.setProjection({
 			type: "globe",
 		});
@@ -50,8 +53,11 @@ const height_mode =
 			layout: {
 				"text-field": ["get", "name"],
 				"text-font": ["MI Grotesk"],
-				"text-offset": [0, 0],
+				"text-offset": [0, -1.5],
 				"text-anchor": "top",
+				"icon-image": "dot-marker",
+				"icon-size": 1 / 10,
+				"icon-keep-upright": true,
 			},
 		});
 
