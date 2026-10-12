@@ -5,8 +5,10 @@ import { parse as csvparse } from 'csv-parse/sync';
 import gelehrteCsv from "./content/Gelehrtenliste.csv?raw";
 import ortsListeCsv from "./content/Ortsliste.csv?raw";
 
+import anyAscii from "any-ascii";
+
 function commonNameToID(name: string): string {
-	return name.toLowerCase().trim().replaceAll(" ", "-")
+	return anyAscii(name).toLowerCase().trim().replaceAll(" ", "-")
 }
 
 export function gelehrteLoader() {
