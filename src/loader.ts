@@ -1,25 +1,28 @@
 // 1. Import the `Loader` type and any other dependencies needed
-import type { Loader } from 'astro/loaders';
-import { z } from 'astro/zod';
-import { parse as csvparse } from 'csv-parse/sync';
+import type { Loader } from "astro/loaders";
+import { z } from "astro/zod";
+import { parse as csvparse } from "csv-parse/sync";
 import gelehrteCsv from "./content/Gelehrtenliste.csv?raw";
 import ortsListeCsv from "./content/Ortsliste.csv?raw";
 
 import anyAscii from "any-ascii";
 
 function commonNameToID(name: string): string {
-	return anyAscii(name).toLowerCase().trim().replaceAll(" ", "-")
+	return anyAscii(name).toLowerCase().trim().replaceAll(" ", "-");
 }
 
 export function gelehrteLoader() {
-  return {
-    name: "gelehrte-loader",
-		load: async ({ config, store, logger, watcher}) => {
-			const rows: any[] = csvparse(gelehrteCsv, {columns: true, skipEmptyLines: true});
-			store.clear()
+	return {
+		name: "gelehrte-loader",
+		load: async ({ config, store, logger, watcher }) => {
+			const rows: any[] = csvparse(gelehrteCsv, {
+				columns: true,
+				skipEmptyLines: true,
+			});
+			store.clear();
 			for (const row of rows) {
-				const id : string = row["ID"];
-				logger.debug(row)
+				const id: string = row["ID"];
+				logger.debug(row);
 
 				store.set({
 					id: commonNameToID(row["Name (bekannte Form)"]),
@@ -53,16 +56,14 @@ export function gelehrteLoader() {
 						works: row["Bedeutende Werke"].split(";"),
 						contemporaries: row["Weggefährten / zeitgleich mit"].split(";"),
 						influencedBy: row["Beeinflusst durch"],
-						influenceOn: row["Einfluss"]
-					}
-				})
-
+						influenceOn: row["Einfluss"],
+					},
+				});
 			}
+		},
 
-    },
-
-    schema: z.object({
-    	id: z.string(),
+		schema: z.object({
+			id: z.string(),
 			commonName: z.string(),
 			latinName: z.string().optional(),
 			arabicName: z.string().optional(),
@@ -96,29 +97,32 @@ export function gelehrteLoader() {
 			contemporaries: z.array(z.string()),
 			influencedBy: z.array(z.string()),
 			influenceOn: z.array(z.string()),
-    })
-  } satisfies Loader;
+		}),
+	} satisfies Loader;
 }
 
 export function orteLoader() {
-  return {
-    name: "orte-loader",
-		load: async ({ config, store, logger, watcher}) => {
-			const rows: any[] = csvparse(ortsListeCsv, {columns: true, skipEmptyLines: true});
-			store.clear()
+	return {
+		name: "orte-loader",
+		load: async ({ config, store, logger, watcher }) => {
+			const rows: any[] = csvparse(ortsListeCsv, {
+				columns: true,
+				skipEmptyLines: true,
+			});
+			store.clear();
 			for (const row of rows) {
-				const id : string = row["GND-Nummer"];
+				const id: string = row["GND-Nummer"];
 				if (!id) {
-					continue
+					continue;
 				}
-				logger.debug(row)
+				logger.debug(row);
 
-				let coords = [0, 0];
+				let coords = [0.0, 0.0];
 				// const entityFacts = await (await fetch(`https://hub.culturegraph.org/entityfacts/${id}`)).json()
 				try {
 					// coords = entityFacts.location.geometry.coordinates.map(parseInt)
 				} catch {
-					continue
+					continue;
 				}
 
 				store.set({
@@ -126,18 +130,38 @@ export function orteLoader() {
 					data: {
 						id,
 						name: row["Bezeichnung"],
-						coords
-					}
-				})
-
+						coords,
+						modernesForschungszentrum: row["Modernes Forschungszentrum"],
+						krankenhaus: row["Krankenhaus"],
+						universitaet: row["Universität"],
+						maezen: row["Mäzen"],
+						bedeutung: row["Bedeutung als Stadt/ Politisch Gelehrtenzirkel"],
+						observatorium: row["Observatorium"],
+						geplanteStadt: row["Geplante Stadt"],
+						bibliotheken: row["Bibliotheken "],
+						skriptorium: row["Übersetzerschulen/ Skriptorium"],
+						architektur: row["Architektur/ Bauwerke"],
+						hafenstadt: row["Hafenstadt"],
+					},
+				});
 			}
+		},
 
-    },
-
-    schema: z.object({
+		schema: z.object({
 			id: z.string(),
 			name: z.string(),
-			coords: z.array(z.number()).length(2)
-    })
-  } satisfies Loader;
+			coords: z.array(z.number()).length(2),
+			modernesForschungszentrum: z.string().optional(),
+			krankenhaus: z.string().optional(),
+			universitaet: z.string().optional(),
+			maezen: z.string().optional(),
+			bedeutung: z.string().optional(),
+			observatorium: z.string().optional(),
+			geplanteStadt: z.string().optional(),
+			bibliotheken: z.string().optional(),
+			skriptorium: z.string().optional(),
+			architektur: z.string().optional(),
+			hafenstadt: z.string().optional(),
+		}),
+	} satisfies Loader;
 }

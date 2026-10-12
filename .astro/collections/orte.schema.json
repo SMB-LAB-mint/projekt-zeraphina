@@ -16,6 +16,39 @@
         "type": "number"
       }
     },
+    "modernesForschungszentrum": {
+      "type": "string"
+    },
+    "krankenhaus": {
+      "type": "string"
+    },
+    "universitaet": {
+      "type": "string"
+    },
+    "maezen": {
+      "type": "string"
+    },
+    "bedeutung": {
+      "type": "string"
+    },
+    "observatorium": {
+      "type": "string"
+    },
+    "geplanteStadt": {
+      "type": "string"
+    },
+    "bibliotheken": {
+      "type": "string"
+    },
+    "skriptorium": {
+      "type": "string"
+    },
+    "architektur": {
+      "type": "string"
+    },
+    "hafenstadt": {
+      "type": "string"
+    },
     "$schema": {
       "type": "string"
     }

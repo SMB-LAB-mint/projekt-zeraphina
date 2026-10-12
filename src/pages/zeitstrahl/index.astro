@@ -3,7 +3,7 @@ import Layout from "../../layouts/Layout.astro";
 ---
 
 <Layout>
-	<div class="p-5">
+	<div class="p-5" id="zeitstrahl">
 		<h1>600 vor Chr.</h1>
 		<details>
 			<summary class="text-2xl font-bold">Etwas passiert</summary>
@@ -22,3 +22,21 @@ import Layout from "../../layouts/Layout.astro";
 		text-align: right;
 	}
 </style>
+
+<style is:global>
+	:root[scrolling="true"] {
+		cursor: url("/labMintLogo.png"), default;
+	}
+</style>
+
+<script>
+	window.onscroll = () => {
+		console.log("scrollstart");
+		document.documentElement.setAttribute("scrolling", "true");
+	};
+
+	window.onscrollend = () => {
+		console.log("scrollend");
+		document.documentElement.setAttribute("scrolling", "false");
+	};
+</script>

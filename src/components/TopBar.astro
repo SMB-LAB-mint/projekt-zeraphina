@@ -1,10 +1,10 @@
 ---
-import SMBLogo from "../assets/smb-adler-white.svg";
+import SMBLogo from "../assets/SMB_ISL_Logo.png?url";
 
 const url = Astro.url.pathname;
 
 let accent;
-if (url.startsWith("/uma")) {
+if (url.startsWith("/themenfelder")) {
 	accent = "var(--color-themenfelder)";
 } else if (url.startsWith("/gelehrte")) {
 	accent = "var(--color-gelehrte)";
@@ -19,9 +19,8 @@ if (url.startsWith("/uma")) {
 	nav {
 		display: flex;
 		flex-direction: row;
-		place-content: space-between;
+		align-content: space-between;
 		align-items: center;
-		padding: 0.5lh;
 		background-color: black;
 
 		border-bottom-width: 5pt;
@@ -34,18 +33,23 @@ if (url.startsWith("/uma")) {
 	}
 </style>
 
-<nav class="sticky z-10 top-0 w-full">
-	<a href="https://www.smb.museum/museen-einrichtungen/museum-fuer-islamische-kunst/home/" class="not-md:hidden">
-		<SMBLogo />
+<nav class="sticky z-10 top-0 w-full px-4">
+	<a
+		href="https://www.smb.museum/museen-einrichtungen/museum-fuer-islamische-kunst/home/"
+		class="not-md:hidden w-full"
+	>
+		<img
+			src={SMBLogo}
+			alt="Logo Staatliche Museen zu Berlin"
+			class="max-h-22"
+		/>
 	</a>
 
-	<h1 class="font-mi-grotesk font-bold text-center justify-center not-md:w-full">
+	<h1 class="font-mi-grotesk font-bold text-center justify-center not-md:w-full w-full">
 		<a href="/">Projekt Zeraphina</a>
 	</h1>
 
-	<h1 class="text-3xl font-mi-grotesk font-bold text-center not-md:hidden text-accent">
-		<a href="/" class="text-accent">
-			LAB.mint
-		</a>
+	<h1 class="text-3xl font-mi-grotesk font-bold not-md:hidden w-full text-right">
+		<a href="/">LAB.mint</a>
 	</h1>
 </nav>
