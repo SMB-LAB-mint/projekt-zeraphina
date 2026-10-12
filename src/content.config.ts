@@ -7,12 +7,16 @@ import { glob, file } from "astro/loaders";
 // 3. Import Zod
 import { z } from "astro/zod";
 
-import { gelehrteLoader } from "./loader"
+import { gelehrteLoader, orteLoader } from "./loader"
 
 // 4. Define a `loader` and `schema` for each collection
 const gelehrte = defineCollection({
 	loader: gelehrteLoader()
 })
 
+const orte = defineCollection({
+	loader: orteLoader()
+})
+
 // 5. Export a single `collections` object to register your collection(s)
-export const collections = { gelehrte };
+export const collections = {gelehrte, orte}

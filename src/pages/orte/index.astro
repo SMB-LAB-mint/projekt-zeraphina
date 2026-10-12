@@ -1,9 +1,24 @@
 ---
 import Map from "../../components/Map.astro";
 import Layout from "../../layouts/Layout.astro";
+import { getCollection } from "astro:content";
+
+const orte = await getCollection("orte");
+const list = orte.map((o) => {
+	return { name: o.data.name, id: o.id };
+});
 ---
 
 <Layout>
 	<Map mode="content" />
-	<h1>Orte</h1>
+	<main class="p-3">
+		<h1>Orte</h1>
+		<ul>
+			{list.map((o) => (
+				<li>
+					<a href={"/orte/" + o.id}>{o.name}</a>
+				</li>
+			))}
+		</ul>
+	</main>
 </Layout>

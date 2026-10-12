@@ -1,0 +1,21 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { getCollection } from "astro:content";
+
+// 1. Generate a new path for every collection entry
+export async function getStaticPaths() {
+	const posts = await getCollection("orte");
+	return posts.map((ort) => ({
+		params: { id: ort.id },
+		props: { ort },
+	}));
+}
+// 2. For your template, you can get the entry directly from the prop
+const { ort } = Astro.props;
+
+const data = ort.data;
+---
+
+<Layout>
+	<h1>{data.name}</h1>
+</Layout>

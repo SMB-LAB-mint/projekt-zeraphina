@@ -3,6 +3,7 @@ import type { Loader } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { parse as csvparse } from 'csv-parse/sync';
 import gelehrteCsv from "./content/Gelehrtenliste.csv?raw";
+import ortsListeCsv from "./content/Ortsliste.csv?raw";
 
 function commonNameToID(name: string): string {
 	return name.toLowerCase().trim().replaceAll(" ", "-")
@@ -93,6 +94,48 @@ export function gelehrteLoader() {
 			contemporaries: z.array(z.string()),
 			influencedBy: z.array(z.string()),
 			influenceOn: z.array(z.string()),
+    })
+  } satisfies Loader;
+}
+
+export function orteLoader() {
+  return {
+    name: "orte-loader",
+		load: async ({ config, store, logger, watcher}) => {
+			const rows: any[] = csvparse(ortsListeCsv, {columns: true, skipEmptyLines: true});
+			store.clear()
+			for (const row of rows) {
+				const id : string = row["GND-Nummer"];
+				if (!id) {
+					continue
+				}
+				logger.debug(row)
+
+				let coords = [0, 0];
+				// const entityFacts = await (await fetch(`https://hub.culturegraph.org/entityfacts/${id}`)).json()
+				try {
+					// coords = entityFacts.location.geometry.coordinates.map(parseInt)
+				} catch {
+					continue
+				}
+
+				store.set({
+					id: commonNameToID(row["Bezeichnung"]),
+					data: {
+						id,
+						name: row["Bezeichnung"],
+						coords
+					}
+				})
+
+			}
+
+    },
+
+    schema: z.object({
+			id: z.string(),
+			name: z.string(),
+			coords: z.array(z.number()).length(2)
     })
   } satisfies Loader;
 }
