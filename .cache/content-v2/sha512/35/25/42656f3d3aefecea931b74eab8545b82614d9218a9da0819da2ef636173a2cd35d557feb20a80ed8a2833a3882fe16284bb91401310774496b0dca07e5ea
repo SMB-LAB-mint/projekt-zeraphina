@@ -1,0 +1,83 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "place",
+  "@id" : "https://d-nb.info/gnd/4001138-0",
+  "describedBy" : {
+    "valid" : "2026-10-13T12:29:28Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/4001138-0"
+  },
+  "location" : {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ "29.955269", "31.215640" ]
+    }
+  },
+  "preferredName" : "Alexandria",
+  "variantName" : [ "Alexandreia", "El-Iskandarijja", "Alexandrien", "al-Iskandarīya", "al-Iskandariyya", "Alexandrie", "Municipalité al-Iskandarīya", "Aġek̕sandria", "Alessandria (Alexandria)", "Al Iskandarijja", "Al-Iskandariyya", "al-Iskandarīya", "Al-Iskandarīya", "الإسكندرية", "ال إسكندرية", "Alexandria" ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XC-EG",
+    "preferredName" : "Ägypten"
+  } ],
+  "biographicalOrHistoricalInformation" : "Hafenstadt im Nildelta, 331 v.Chr. von Alexander dem Großen an der Stelle der altägyptischen Siedlung Rhakotis gegründet, zugleich Stadt-Gouvernement",
+  "depiction" : {
+    "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/AlexandriaSkyline.jpg",
+    "publisher" : "Wikimedia Commons",
+    "copyrighted" : "true",
+    "creator" : [ "ASaber91" ],
+    "creditText" : [ "Own work" ],
+    "license" : [ {
+      "@id" : "https://creativecommons.org/licenses/by-sa/4.0",
+      "abbr" : "CC BY-SA 4.0",
+      "name" : "Creative Commons Attribution-Share Alike 4.0",
+      "attributionRequired" : "true",
+      "restrictions" : ""
+    } ],
+    "url" : "https://commons.wikimedia.org/wiki/File:AlexandriaSkyline.jpg?uselang=en",
+    "thumbnail" : {
+      "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/AlexandriaSkyline.jpg?width=270"
+    }
+  },
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/4001138-0/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "https://sws.geonames.org/361058",
+    "collection" : {
+      "abbr" : "geonames",
+      "name" : "GeoNames",
+      "publisher" : "GeoNames",
+      "icon" : "https://www.geonames.org/geonames.ico"
+    }
+  }, {
+    "@id" : "http://id.loc.gov/rwo/agents/n80067694",
+    "collection" : {
+      "abbr" : "LC",
+      "name" : "NACO Authority File",
+      "publisher" : "Library of Congress",
+      "icon" : "https://www.loc.gov/favicon.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/148861310",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q87",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  } ]
+}

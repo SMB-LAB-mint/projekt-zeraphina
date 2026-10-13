@@ -1,0 +1,75 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "place",
+  "@id" : "https://d-nb.info/gnd/4110031-1",
+  "describedBy" : {
+    "valid" : "2026-10-13T12:30:20Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/4110031-1"
+  },
+  "location" : {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ "51.436439", "33.983080" ]
+    }
+  },
+  "preferredName" : "Kaschan",
+  "variantName" : [ "Kāšān (Iran)", "Kashan", "Keschan", "Keshan", "كاشان", "کاشان" ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XB-IR",
+    "preferredName" : "Iran"
+  } ],
+  "biographicalOrHistoricalInformation" : "Oasenstadt in Zentraliran, in der Provinz Isfahan",
+  "depiction" : {
+    "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/View%20of%20the%20Zagros%20Mountains%20from%20the%20hotel%20%286223549543%29.jpg",
+    "publisher" : "Wikimedia Commons",
+    "copyrighted" : "true",
+    "creator" : [ "reibai" ],
+    "creditText" : [ "View of the Zagros Mountains from the hotel (note: wrong identification)" ],
+    "license" : [ {
+      "@id" : "https://creativecommons.org/licenses/by/2.0",
+      "abbr" : "CC BY 2.0",
+      "name" : "Creative Commons Attribution 2.0",
+      "attributionRequired" : "true",
+      "restrictions" : ""
+    } ],
+    "url" : "https://commons.wikimedia.org/wiki/File:View%20of%20the%20Zagros%20Mountains%20from%20the%20hotel%20%286223549543%29.jpg?uselang=en",
+    "thumbnail" : {
+      "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/View%20of%20the%20Zagros%20Mountains%20from%20the%20hotel%20%286223549543%29.jpg?width=270"
+    }
+  },
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/4110031-1/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "https://sws.geonames.org/128477",
+    "collection" : {
+      "abbr" : "geonames",
+      "name" : "GeoNames",
+      "publisher" : "GeoNames",
+      "icon" : "https://www.geonames.org/geonames.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/245021898",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q240475",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  } ]
+}

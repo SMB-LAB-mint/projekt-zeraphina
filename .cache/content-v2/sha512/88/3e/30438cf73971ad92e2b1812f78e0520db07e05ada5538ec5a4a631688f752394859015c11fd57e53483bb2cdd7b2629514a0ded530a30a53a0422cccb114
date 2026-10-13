@@ -1,0 +1,78 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "place",
+  "@id" : "https://d-nb.info/gnd/4075971-4",
+  "describedBy" : {
+    "valid" : "2026-10-13T12:29:56Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/4075971-4"
+  },
+  "location" : {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ "116.397222", "39.907500" ]
+    }
+  },
+  "preferredName" : "Peking",
+  "variantName" : [ "Beijing", "Běijīng", "Běi-jīng", "Běi jīng", "Beijing-Shi", "Beijing Shi", "Běijīng-Shì", "Běijīng Shì", "Běi-jīng shì", "Běi jīng shì", "Peping", "Beiping", "Beiping-Shi", "Beiping Shi", "Peiping", "Pei-p'ing", "Pei-p'ing Shih", "Běipíng", "Běi-píng", "Běi píng", "Běipíng-Shì", "Běipíng Shì", "Běi-píng shì", "Běi píng shì", "Bei jing", "Pei-ching", "Pei Ching", "Pékin (Peking)", "Pekino", "Pechino", "Pekín", "Begeǰing", "Zhongguo-Shoudu", "Khanbalyk", "Khanbalik", "Kambaluk", "Daidu", "Taitu", "北平", "北平市", "北京市", "Beijing", "北京", "北京", "北京" ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XB-CN",
+    "preferredName" : "China"
+  } ],
+  "associatedPlace" : [ {
+    "@id" : "https://d-nb.info/gnd/1048061426",
+    "preferredName" : "Beiping"
+  } ],
+  "depiction" : {
+    "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Skyline%20of%20Beijing%20CBD%20with%20B-5906%20approaching%20%2820211016171955%29.jpg",
+    "publisher" : "Wikimedia Commons",
+    "copyrighted" : "true",
+    "creator" : [ "N509FZ" ],
+    "creditText" : [ "Own work" ],
+    "license" : [ {
+      "@id" : "https://creativecommons.org/licenses/by-sa/4.0",
+      "abbr" : "CC BY-SA 4.0",
+      "name" : "Creative Commons Attribution-Share Alike 4.0",
+      "attributionRequired" : "true",
+      "restrictions" : ""
+    } ],
+    "url" : "https://commons.wikimedia.org/wiki/File:Skyline%20of%20Beijing%20CBD%20with%20B-5906%20approaching%20%2820211016171955%29.jpg?uselang=en",
+    "thumbnail" : {
+      "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Skyline%20of%20Beijing%20CBD%20with%20B-5906%20approaching%20%2820211016171955%29.jpg?width=270"
+    }
+  },
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/4075971-4/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "https://sws.geonames.org/1816670",
+    "collection" : {
+      "abbr" : "geonames",
+      "name" : "GeoNames",
+      "publisher" : "GeoNames",
+      "icon" : "https://www.geonames.org/geonames.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/122534610",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q956",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  } ]
+}

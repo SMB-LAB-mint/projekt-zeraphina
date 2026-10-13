@@ -1,6 +1,5 @@
 import { getCollection } from "astro:content";
-
-export async function GET({ params, request }) {
+export async function GET() {
 	const orte = await getCollection("orte");
 	const features = orte.map((ort) => {return {
 		type: "Feature",

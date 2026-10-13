@@ -4,10 +4,16 @@ import { z } from "astro/zod";
 import { parse as csvparse } from "csv-parse/sync";
 import gelehrteCsv from "./content/Gelehrtenliste.csv?raw";
 import ortsListeCsv from "./content/Ortsliste.csv?raw";
+import { FileSystemCache, NodeFetchCache } from "node-fetch-cache"
 
 import anyAscii from "any-ascii";
 
-function commonNameToID(name: string): string {
+const fetch = NodeFetchCache.create({
+ cache: new FileSystemCache({ttl: undefined}),
+	shouldCacheResponse: (_) => true,
+});
+
+export function commonNameToID(name: string): string {
 	return anyAscii(name).toLowerCase().trim().replaceAll(" ", "-");
 }
 
@@ -96,7 +102,7 @@ export function gelehrteLoader() {
 			works: z.array(z.string()),
 			contemporaries: z.array(z.string()),
 			influencedBy: z.array(z.string()),
-			influenceOn: z.array(z.string()),
+			influenceOn: z.string(),
 		}),
 	} satisfies Loader;
 }
@@ -115,13 +121,15 @@ export function orteLoader() {
 				if (!id) {
 					continue;
 				}
-				logger.debug(row);
 
 				let coords = [0.0, 0.0];
-				// const entityFacts = await (await fetch(`https://hub.culturegraph.org/entityfacts/${id}`)).json()
+
 				try {
-					// coords = entityFacts.location.geometry.coordinates.map(parseInt)
+					let json: any = await (await fetch(`https://hub.culturegraph.org/entityfacts/${id}`)).json()
+					coords = json.location.geometry.coordinates.map(Number.parseFloat)
+
 				} catch {
+					logger.error(`Failed to fetch JSON for ${id} ${row["Bezeichnung"]}`);
 					continue;
 				}
 
@@ -142,6 +150,10 @@ export function orteLoader() {
 						skriptorium: row["Übersetzerschulen/ Skriptorium"],
 						architektur: row["Architektur/ Bauwerke"],
 						hafenstadt: row["Hafenstadt"],
+						handelszentrum: row["LANDWEG Handelszentrum/ Seidenstraße "],
+						herstellungstechniken: row["Herstellungstechniken"],
+						grabungen: row["Historische Aufarbeitung/ Grabungshistorie "],
+						misc: row["Andere wichtige Vermerke "]
 					},
 				});
 			}
@@ -162,6 +174,10 @@ export function orteLoader() {
 			skriptorium: z.string().optional(),
 			architektur: z.string().optional(),
 			hafenstadt: z.string().optional(),
+			handelszentrum: z.string().optional(),
+			herstellungstechniken: z.string().optional(),
+			grabungen: z.string().optional(),
+			misc: z.string().optional(),
 		}),
 	} satisfies Loader;
 }

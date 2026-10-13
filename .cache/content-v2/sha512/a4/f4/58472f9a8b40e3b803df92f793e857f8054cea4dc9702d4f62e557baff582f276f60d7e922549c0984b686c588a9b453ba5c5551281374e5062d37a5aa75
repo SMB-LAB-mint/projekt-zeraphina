@@ -1,0 +1,98 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "place",
+  "@id" : "https://d-nb.info/gnd/4088936-1",
+  "describedBy" : {
+    "valid" : "2026-10-13T12:29:33Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/4088936-1"
+  },
+  "location" : {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ "34.904589", "32.518880" ]
+    }
+  },
+  "preferredName" : "Caesarea Maritima",
+  "variantName" : [ "Caesarea (Palästina)", "Caesarea (ad mare)", "Caesarea (Palaestinae)", "Kaisareia", "Caesariensis", "Ṣesūrē'ū Palesṭīnī", "Turm des Straton", "Caesarea Stratonis", "Stratonos Pyrgos", "Stratonsturm", "Colonia Prima Flavia", "Colonia Prima Flavia Augusta Caesarea", "Ṣesūrē'ū Mūrītīmū", "Caesarea Palestinae", "Caesarea" ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XB-IL",
+    "preferredName" : "Israel"
+  }, {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XT",
+    "preferredName" : "Römisches Reich"
+  } ],
+  "isA" : [ {
+    "@id" : "https://d-nb.info/gnd/4318315-3",
+    "preferredName" : "Archäologische Stätte"
+  } ],
+  "biographicalOrHistoricalInformation" : "Hafenstadt nordwestl. Hadera, Scharonebene, 22-10/9 v.Chr. von Herodes d. Gr. angelegt anstelle phönik. Siedlung aus d. 3. Jh. v.Chr., 1265 zerstört, heute Ruinenstätte beim palästinens. Q(a)isar(i)ya/Qesari ; Ansetzung Dr.Klein (SBPK)",
+  "depiction" : {
+    "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%A7%D7%99%D7%A1%D7%A8%D7%99%D7%94%20%D7%94%D7%A2%D7%AA%D7%99%D7%A7%D7%94.jpg",
+    "publisher" : "Wikimedia Commons",
+    "copyrighted" : "true",
+    "creator" : [ "Idomeir" ],
+    "creditText" : [ "Own work" ],
+    "license" : [ {
+      "@id" : "https://creativecommons.org/licenses/by-sa/4.0",
+      "abbr" : "CC BY-SA 4.0",
+      "name" : "Creative Commons Attribution-Share Alike 4.0",
+      "attributionRequired" : "true",
+      "restrictions" : ""
+    } ],
+    "url" : "https://commons.wikimedia.org/wiki/File:%D7%A7%D7%99%D7%A1%D7%A8%D7%99%D7%94%20%D7%94%D7%A2%D7%AA%D7%99%D7%A7%D7%94.jpg?uselang=en",
+    "thumbnail" : {
+      "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%A7%D7%99%D7%A1%D7%A8%D7%99%D7%94%20%D7%94%D7%A2%D7%AA%D7%99%D7%A7%D7%94.jpg?width=270"
+    }
+  },
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/4088936-1/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "https://sws.geonames.org/7117228",
+    "collection" : {
+      "abbr" : "geonames",
+      "name" : "GeoNames",
+      "publisher" : "GeoNames",
+      "icon" : "https://www.geonames.org/geonames.ico"
+    }
+  }, {
+    "@id" : "https://de.wikipedia.org/wiki/Caesarea_%28Israel%29",
+    "collection" : {
+      "abbr" : "dewiki",
+      "name" : "Wikipedia (Deutsch)",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://de.wikipedia.org/static/favicon/wikipedia.ico"
+    }
+  }, {
+    "@id" : "https://en.wikipedia.org/wiki/Caesarea%2C_Israel",
+    "collection" : {
+      "abbr" : "enwiki",
+      "name" : "Wikipedia (English)",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://en.wikipedia.org/static/favicon/wikipedia.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/172493628",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q319242",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  } ]
+}

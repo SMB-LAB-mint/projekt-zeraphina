@@ -1,4 +1,6 @@
 ---
+import LabMintLogo from "../assets/LAB.mint_Wortmarke_rgb.svg?url";
+
 interface Props {
 	mode: "illustration" | "content";
 }
@@ -13,7 +15,12 @@ const height_mode =
 	id="map-widget"
 	class=`w-full ${height_mode}`
 	style="background: #4e7273;background: linear-gradient(0deg,rgba(78, 114, 115, 1) 0%, rgba(240, 254, 255, 1) 100%);"
-/>
+>
+	<img
+		src={LabMintLogo}
+		class="absolute left-0 bottom-0 z-10 w-[10%] not-md:hidden"
+	/>
+</div>
 
 <script>
 	import { Map, setWorkerUrl, Popup } from "maplibre-gl";
@@ -61,7 +68,7 @@ const height_mode =
 			},
 		});
 
-		const places = JSON.parse(await (await fetch("/test.geojson")).text());
+		const places = JSON.parse(await (await fetch("/orte.geojson")).text());
 
 		m.on("click", "test-layer", (e: any) => {
 			const coordinates = e.features[0].geometry.coordinates.slice();

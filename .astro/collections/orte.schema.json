@@ -49,6 +49,18 @@
     "hafenstadt": {
       "type": "string"
     },
+    "handelszentrum": {
+      "type": "string"
+    },
+    "herstellungstechniken": {
+      "type": "string"
+    },
+    "grabungen": {
+      "type": "string"
+    },
+    "misc": {
+      "type": "string"
+    },
     "$schema": {
       "type": "string"
     }

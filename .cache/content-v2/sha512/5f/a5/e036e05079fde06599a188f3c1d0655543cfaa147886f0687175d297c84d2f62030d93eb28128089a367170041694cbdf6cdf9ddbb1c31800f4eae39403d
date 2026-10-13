@@ -1,0 +1,75 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "place",
+  "@id" : "https://d-nb.info/gnd/4010956-2",
+  "describedBy" : {
+    "valid" : "2026-10-13T12:29:28Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/4010956-2"
+  },
+  "location" : {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ "36.291280", "33.510199" ]
+    }
+  },
+  "preferredName" : "Damaskus",
+  "variantName" : [ "Dimaschk esch-Scham", "Dimašq", "Dimašq aš-Šām", "Damas", "Damascus", "aš-Šām", "دمشق" ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XB-SY",
+    "preferredName" : "Syrien"
+  } ],
+  "biographicalOrHistoricalInformation" : "Hauptstadt Syriens und der Provinz Damaskus ; Ohne OH gem. RAK-Anlage 16",
+  "depiction" : {
+    "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Damascus%20coll.jpg",
+    "publisher" : "Wikimedia Commons",
+    "copyrighted" : "true",
+    "creator" : [ "See above." ],
+    "creditText" : [ "File:الجامع الاموي-2.jpg by علي الصمادي © {{Cc-by-sa-3.0}} File:Damascus from Qasiyon.JPG by Aziz1005 © {{PD-self}} File:Sunset clouds in Damascus.jpg by Abdulsalam Haykal © {{Cc-by-2.0}} File:مكتب عنبر - Maktab Anbar.jpg by Yazan.refai © {{Cc-by-sa-3.0}} File:Azm Palace and Umayyad Mosque.jpg by Bassel Khabbaz © {{Cc-by-sa-4.0}} File:دمشق القديمة - التكية السليمانية.jpg by علي الصمادي © {{Cc-by-sa-3.0}}" ],
+    "license" : [ {
+      "@id" : "https://creativecommons.org/licenses/by-sa/3.0",
+      "abbr" : "CC BY-SA 3.0",
+      "name" : "Creative Commons Attribution-Share Alike 3.0",
+      "attributionRequired" : "true",
+      "restrictions" : ""
+    } ],
+    "url" : "https://commons.wikimedia.org/wiki/File:Damascus%20coll.jpg?uselang=en",
+    "thumbnail" : {
+      "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Damascus%20coll.jpg?width=270"
+    }
+  },
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/4010956-2/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "https://sws.geonames.org/170654",
+    "collection" : {
+      "abbr" : "geonames",
+      "name" : "GeoNames",
+      "publisher" : "GeoNames",
+      "icon" : "https://www.geonames.org/geonames.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/238973527",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q3766",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  } ]
+}

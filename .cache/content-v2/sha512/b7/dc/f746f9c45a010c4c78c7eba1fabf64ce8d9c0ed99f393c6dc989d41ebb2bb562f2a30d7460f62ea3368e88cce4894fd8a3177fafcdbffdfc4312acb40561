@@ -1,0 +1,93 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "place",
+  "@id" : "https://d-nb.info/gnd/1031277927",
+  "describedBy" : {
+    "valid" : "2026-10-13T12:30:13Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/1031277927"
+  },
+  "preferredName" : "Moschee Ahmed Ibn Tuluns (Kairo)",
+  "variantName" : [ "Ibn-Tulun-Moschee (Kairo)", "Jbn-Tulun-Moschee (Kairo)", "Ibn-Țūlūn-Moschee (Kairo)", "Ğāmi̕ Ibn Tulun (Kairo)", "Jāmiʿ Ibn Ṭūlūn (Kairo)", "Moschee Ibn Tulun (Kairo)" ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XC-EG",
+    "preferredName" : "Ägypten"
+  } ],
+  "dateOfProduction" : [ "876–879" ],
+  "associatedPlace" : [ {
+    "@id" : "https://d-nb.info/gnd/4029236-8",
+    "preferredName" : "Kairo"
+  } ],
+  "isA" : [ {
+    "@id" : "https://d-nb.info/gnd/4040320-8",
+    "preferredName" : "Moschee"
+  } ],
+  "biographicalOrHistoricalInformation" : "Moschee in Al-Katai (al-Qata'i) 876-879 erbaut",
+  "depiction" : {
+    "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Kairo%20Ibn%20Tulun%20Moschee%20BW%204.jpg",
+    "publisher" : "Wikimedia Commons",
+    "copyrighted" : "true",
+    "creator" : [ "User:Berthold Werner" ],
+    "creditText" : [ "Own work" ],
+    "license" : [ {
+      "@id" : "https://creativecommons.org/licenses/by/3.0",
+      "abbr" : "CC BY 3.0",
+      "name" : "Creative Commons Attribution 3.0",
+      "attributionRequired" : "true",
+      "restrictions" : ""
+    } ],
+    "url" : "https://commons.wikimedia.org/wiki/File:Kairo%20Ibn%20Tulun%20Moschee%20BW%204.jpg?uselang=en",
+    "thumbnail" : {
+      "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Kairo%20Ibn%20Tulun%20Moschee%20BW%204.jpg?width=270"
+    }
+  },
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/1031277927/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "https://de.wikipedia.org/wiki/Ibn-Tulun-Moschee",
+    "collection" : {
+      "abbr" : "dewiki",
+      "name" : "Wikipedia (Deutsch)",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://de.wikipedia.org/static/favicon/wikipedia.ico"
+    }
+  }, {
+    "@id" : "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun",
+    "collection" : {
+      "abbr" : "enwiki",
+      "name" : "Wikipedia (English)",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://en.wikipedia.org/static/favicon/wikipedia.ico"
+    }
+  }, {
+    "@id" : "http://id.loc.gov/rwo/agents/n82222173",
+    "collection" : {
+      "abbr" : "LC",
+      "name" : "NACO Authority File",
+      "publisher" : "Library of Congress",
+      "icon" : "https://www.loc.gov/favicon.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/138405493",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q915413",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  } ]
+}

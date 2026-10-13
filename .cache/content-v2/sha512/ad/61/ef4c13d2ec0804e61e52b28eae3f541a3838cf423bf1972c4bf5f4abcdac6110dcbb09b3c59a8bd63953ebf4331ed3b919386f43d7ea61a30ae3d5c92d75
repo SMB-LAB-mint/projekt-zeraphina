@@ -1,0 +1,96 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "place",
+  "@id" : "https://d-nb.info/gnd/4062501-1",
+  "describedBy" : {
+    "valid" : "2026-10-13T12:29:24Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/4062501-1"
+  },
+  "location" : {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ "12.326670", "45.438609" ]
+    }
+  },
+  "preferredName" : "Venedig",
+  "variantName" : [ "Veneţia", "Venecija", "Benetia", "Venesia", "Staat Venedig", "Republik Venedig", "Città di Venezia", "Kronland Venedig", "Venetische Provinzen", "Province Venete", "Provincie Venete", "Venezia", "Venecia", "Venice", "Venecio", "Venise", "Vinegia", "Comune di Venezia", "Venegia", "Vinetia", "Venetia", "Venetik", "Wenetik", "Serenissima (Venezia)", "Enetiesi", "Henetiesi", "Vineggia", "Ṿenetsiʾah", "Ṿenetsyah", "Ṿinetsyah", "Ṿinitsiʾah", "Ṿinitsyah", "Weneṣya", "Wineṣya", "Winiṣya", "ויניציאה", "ונציה", "Venedig" ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XA-IT",
+    "preferredName" : "Italien"
+  } ],
+  "relatedSubject" : [ {
+    "@id" : "https://d-nb.info/gnd/4395690-7",
+    "preferredName" : "Venezianer"
+  } ],
+  "biographicalOrHistoricalInformation" : "Hauptstadt der Region Venetien und der Metropolitanstadt Venedig",
+  "homepage" : [ "http://www.comune.venezia.it" ],
+  "depiction" : {
+    "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Floating%20city.tif",
+    "publisher" : "Wikimedia Commons",
+    "copyrighted" : "true",
+    "creator" : [ "European Space Agency" ],
+    "creditText" : [ "source legal notes" ],
+    "license" : [ {
+      "@id" : "https://www.gesetze-im-internet.de/urhg/",
+      "abbr" : "",
+      "name" : "Urheberrechtlich geschützt",
+      "attributionRequired" : "true",
+      "restrictions" : ""
+    } ],
+    "url" : "https://commons.wikimedia.org/wiki/File:Floating%20city.tif?uselang=en",
+    "thumbnail" : {
+      "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Floating%20city.tif?width=270"
+    }
+  },
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/4062501-1/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "https://sws.geonames.org/3164603",
+    "collection" : {
+      "abbr" : "geonames",
+      "name" : "GeoNames",
+      "publisher" : "GeoNames",
+      "icon" : "https://www.geonames.org/geonames.ico"
+    }
+  }, {
+    "@id" : "https://de.wikisource.org/wiki/Venedig",
+    "collection" : {
+      "abbr" : "WIKISOURCE",
+      "name" : "Wikisource",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://wikisource.org/static/favicon/wikisource.ico"
+    }
+  }, {
+    "@id" : "https://kalliope-verbund.info/gnd/4062501-1",
+    "collection" : {
+      "abbr" : "DE-611",
+      "name" : "Kalliope Verbundkatalog",
+      "publisher" : "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz",
+      "icon" : "https://kalliope-verbund.info/img/favicon.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/126069540",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q641",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  } ]
+}

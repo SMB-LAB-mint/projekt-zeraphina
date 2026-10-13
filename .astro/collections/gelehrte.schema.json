@@ -145,10 +145,7 @@
       }
     },
     "influenceOn": {
-      "type": "array",
-      "items": {
-        "type": "string"
-      }
+      "type": "string"
     },
     "$schema": {
       "type": "string"

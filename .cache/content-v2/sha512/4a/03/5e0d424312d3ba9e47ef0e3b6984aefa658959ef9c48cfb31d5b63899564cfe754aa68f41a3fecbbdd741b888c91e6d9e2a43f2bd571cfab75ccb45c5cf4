@@ -1,0 +1,64 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "place",
+  "@id" : "https://d-nb.info/gnd/4033906-3",
+  "describedBy" : {
+    "valid" : "2026-10-13T12:30:28Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/4033906-3"
+  },
+  "preferredName" : "Kyrene",
+  "variantName" : [ "Cyrene (Kyrene)", "Cirene" ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XC-LY",
+    "preferredName" : "Libyen"
+  } ],
+  "successor" : [ {
+    "@id" : "https://d-nb.info/gnd/4104743-6",
+    "preferredName" : "Schahhat"
+  } ],
+  "biographicalOrHistoricalInformation" : "Antike griechische Stadt im heutigen Libyen",
+  "depiction" : {
+    "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Archaeological%20Site%20of%20Cyrene-109025.jpg",
+    "publisher" : "Wikimedia Commons",
+    "copyrighted" : "true",
+    "creator" : [ "Giovanni Boccardi" ],
+    "creditText" : [ "This file has been provided by UNESCO (unesco.org) as part of a GLAM-Wiki partnership. It is also available on the UNESCO website." ],
+    "license" : [ {
+      "@id" : "https://www.gesetze-im-internet.de/urhg/",
+      "abbr" : "",
+      "name" : "Urheberrechtlich geschützt",
+      "attributionRequired" : "true",
+      "restrictions" : ""
+    } ],
+    "url" : "https://commons.wikimedia.org/wiki/File:Archaeological%20Site%20of%20Cyrene-109025.jpg?uselang=en",
+    "thumbnail" : {
+      "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Archaeological%20Site%20of%20Cyrene-109025.jpg?width=270"
+    }
+  },
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/4033906-3/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/234577252",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q44112",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  } ]
+}

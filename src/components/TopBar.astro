@@ -19,8 +19,6 @@ if (url.startsWith("/themenfelder")) {
 
 <style define:vars={{ accent }}>
 	nav {
-		display: flex;
-		flex-direction: row;
 		align-content: space-between;
 		align-items: center;
 		background-color: var(--color-gray-800);
@@ -34,7 +32,7 @@ if (url.startsWith("/themenfelder")) {
 	}
 </style>
 
-<nav class="sticky z-10 top-0 w-full px-4">
+<nav class="sticky z-10 top-0 w-full px-4 flex flex-row">
 	<a
 		href="https://www.smb.museum/museen-einrichtungen/museum-fuer-islamische-kunst/home/"
 		class="not-md:hidden w-full"
@@ -46,9 +44,25 @@ if (url.startsWith("/themenfelder")) {
 		/>
 	</a>
 
-	<h1 class="font-mi-grotesk font-bold text-center justify-center not-md:w-full w-full text-white">
-		<a href="/">Projekt Zeraphina</a>
-	</h1>
+	<div class="text-center font-mi-grotesk font-bold text-white w-full flex flex-col gap-0">
+		<h1 class="font-mi-grotesk font-bold text-center justify-center not-md:w-full w-full text-white">
+			<a href="/">Projekt Zeraphina</a>
+		</h1>
+		<br />
+		<div>
+			<a href="." class="text-2xl">
+				DE
+			</a>
+			<span> </span>
+			<a
+				href="."
+				class="text-2xl text-gray-300"
+				onclick="alert('English translation is not available yet')"
+			>
+				EN
+			</a>
+		</div>
+	</div>
 
 	<h1 class="text-3xl font-mi-grotesk font-bold not-md:hidden w-full text-right text-white">
 		<span class="select-none">LAB.mint</span>
