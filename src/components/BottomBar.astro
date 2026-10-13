@@ -1,17 +1,37 @@
 ---
-import SMBLogo from "../assets/smb-adler-white.svg";
+import SMBLogo from "../assets/SMB_ISL_Logo.png?url";
+import APLogo from "../assets/AP-logo.png?url";
+import BKMLogo from "../assets/BKM.svg?url";
 ---
 
-<div class="bg-black grid lg:grid-cols-4 grid-cols-2 w-full p-2 gap-5">
+<div class="bg-gray-800 lg:grid lg:grid-cols-4 flex flex-col items-start w-full p-2 gap-5 lg:items-center">
 	<a href="https://smb.museum" class="block text-white">
-		<SMBLogo />
+		<img src={SMBLogo} alt="Logo der staatliche Museen zu Berlin" />
 	</a>
 
-	<a href="/" class="text-white font-bold block text-3xl">
-		LAB.mint
+	<a
+		href="https://alwaleedphilanthropies.org/en"
+		class="block text-white m-4"
+	>
+		<img
+			src={APLogo}
+			alt="Logo der Alwaleed Philantropies Stiftung"
+			class="w-42 m-auto"
+		/>
+	</a>
+
+	<a href="https://kulturstaatsminister.de/" class="block text-white m-4">
+		<img
+			src={BKMLogo}
+			alt="Logo des Beauftragten der Bundesregierung für Kultur und Medien"
+		/>
 	</a>
 
 	<p class="text-white">
+		<a href="/impressum" class="text-white font-bold">
+			Impressum
+		</a>
+		<br />
 		Redaktionell verantwortlich: Lorem ipsum, dolor sit amet consectetur
 		adipisicing elit.
 	</p>

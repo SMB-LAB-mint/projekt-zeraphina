@@ -1,6 +1,8 @@
 ---
 import { getCollection } from "astro:content";
 import GelehrterLayout from "../../layouts/GelehrterLayout.astro";
+import OptionalProperty from "../../components/properties/OptionalProperty.astro";
+import ListView from "../../components/properties/ListView.astro";
 
 // 1. Generate a new path for every collection entry
 export async function getStaticPaths() {
@@ -18,34 +20,87 @@ const data = gelehrter.data;
 
 <GelehrterLayout>
 	<h1 class="font-sans font-normal">
-		{data.arabicName} : {data.commonName}
+		{[data.arabicName, data.commonName]
+			.filter((s) => {
+				return s!.trim() != "";
+			})
+			.join(": ")}
 	</h1>
 
 	<ol>
-		{data.latinName ? (
-			<li>
-				<strong>Name (latinisiert):</strong> {data.latinName}
-			</li>
-		) : null}
 		<li>
-			<strong>Geboren</strong> {data.lifeInfo.birthDate} in{" "}
-			{data.lifeInfo.birthPlace}, <strong>gestorben</strong>{" "}
-			{data.lifeInfo.deathDate} in {data.lifeInfo.deathPlace}
+			<OptionalProperty key="Name (latinisiert)">
+				{data.latinName}
+			</OptionalProperty>
 		</li>
 		<li>
-			<strong>Orte:</strong> {data.places.join(", ")}
+			<OptionalProperty key="Geboren">
+				{data.lifeInfo.birthDate}
+			</OptionalProperty>
+
+			<OptionalProperty key=" in">
+				{data.lifeInfo.birthPlace}.
+			</OptionalProperty>
+
+			<OptionalProperty key="Gestorben">
+				{data.lifeInfo.deathDate}
+			</OptionalProperty>
+
+			<OptionalProperty key=" in">
+				{data.lifeInfo.deathPlace}.
+			</OptionalProperty>
 		</li>
 		<li>
-			<strong>Fachgebiete: </strong> {data.areas.join(", ")}
+			<OptionalProperty key="Orte">
+				{data.places.join(", ")}
+			</OptionalProperty>
+		</li>
+		<li>
+			<OptionalProperty key="Fachgebiete">
+				{data.areas.join(", ")}
+			</OptionalProperty>
 		</li>
 
 		<li>
-			<strong>Errungenschaften (allgemein): </strong>{" "}
-			<ul>
-				{data.accomplishments.general?.map((acc) => {
-					<li>{acc}</li>;
-				})}
-			</ul>
+			<OptionalProperty key="Errungenschaften (allgemein)">
+				<ListView data={data.accomplishments.general!} />
+			</OptionalProperty>
+		</li>
+
+		<li>
+			<OptionalProperty key="Beiträge zur Metallverarbeitung">
+				<ListView data={data.accomplishments.metal!} />
+			</OptionalProperty>
+		</li>
+
+		<li>
+			<OptionalProperty key="Beiträge zur Glas- und Keramikherstellung">
+				<ListView data={data.accomplishments.ceramics!} />
+			</OptionalProperty>
+		</li>
+
+		<li>
+			<OptionalProperty key="Beiträge zur Nautik">
+				<ListView data={data.accomplishments.cartography!} />
+			</OptionalProperty>
+		</li>
+
+		<li>
+			<OptionalProperty key="Beiträge zur Mathematik">
+				<ListView data={data.accomplishments.maths!} />
+			</OptionalProperty>
+		</li>
+
+		<li>
+			<OptionalProperty key="Beiträge zur Pharmakologie">
+				<ListView data={data.accomplishments.pharmaceutics!} />
+			</OptionalProperty>
+		</li>
+
+		<li>
+			<OptionalProperty key="Beiträge zur Medizin">
+				<ListView data={data.accomplishments.medicine!} />
+			</OptionalProperty>
 		</li>
 	</ol>
 </GelehrterLayout>

@@ -1,6 +1,7 @@
 ---
 import Layout from "../../layouts/Layout.astro";
 import { getCollection } from "astro:content";
+import OptionalProperty from "../../components/properties/OptionalProperty.astro";
 
 // 1. Generate a new path for every collection entry
 export async function getStaticPaths() {
@@ -20,33 +21,39 @@ const data = ort.data;
 	<h1>{data.name}</h1>
 	<ol>
 		<li>
-			<strong>Architektur</strong>
-			{data.architektur}
+			<OptionalProperty key="Architektur">
+				{data.architektur}
+			</OptionalProperty>
 		</li>
 
 		<li>
-			<strong>Bedeutung</strong>
-			{data.bedeutung}
+			<OptionalProperty key="Bedeutung">
+				{data.bedeutung}
+			</OptionalProperty>
 		</li>
 
 		<li>
-			<strong>Bibliotheken</strong>
-			{data.bibliotheken}
+			<OptionalProperty key="Bibliotheken">
+				{data.bibliotheken}
+			</OptionalProperty>
 		</li>
 
 		<li>
-			<strong>Geplante Stadt</strong>
-			{data.geplanteStadt}
+			<OptionalProperty key="Geplante Stadt">
+				{data.geplanteStadt}
+			</OptionalProperty>
 		</li>
 
 		<li>
-			<strong>Krankenhaus</strong>
-			{data.krankenhaus}
+			<OptionalProperty key="Krankenhaus">
+				{data.krankenhaus}
+			</OptionalProperty>
 		</li>
 
 		<li>
-			<strong>Universität</strong>
-			{data.universitaet}
+			<OptionalProperty key="Universität">
+				{data.universitaet}
+			</OptionalProperty>
 		</li>
 	</ol>
 </Layout>

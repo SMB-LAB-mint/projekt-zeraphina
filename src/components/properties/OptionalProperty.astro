@@ -1,0 +1,15 @@
+---
+interface Props {
+	key: string | HTMLElement;
+}
+
+if ((await Astro.slots.render("default")).trim().length < 1) {
+	return null;
+}
+
+const key = Astro.props.key;
+---
+
+<>
+	<strong>{key}: </strong> <slot />
+</>

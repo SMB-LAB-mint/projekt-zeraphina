@@ -12,6 +12,8 @@ if (url.startsWith("/themenfelder")) {
 	accent = "var(--color-orte)";
 } else if (url.startsWith("/zeitstrahl")) {
 	accent = "var(--color-zeitstrahl)";
+} else {
+	accent = "var(--color-gray-800)";
 }
 ---
 
@@ -21,13 +23,12 @@ if (url.startsWith("/themenfelder")) {
 		flex-direction: row;
 		align-content: space-between;
 		align-items: center;
-		background-color: black;
+		background-color: var(--color-gray-800);
 
 		border-bottom-width: 5pt;
 		border-color: var(--accent);
 
 		* {
-			color: white;
 			text-decoration: none;
 		}
 	}
@@ -45,11 +46,11 @@ if (url.startsWith("/themenfelder")) {
 		/>
 	</a>
 
-	<h1 class="font-mi-grotesk font-bold text-center justify-center not-md:w-full w-full">
+	<h1 class="font-mi-grotesk font-bold text-center justify-center not-md:w-full w-full text-white">
 		<a href="/">Projekt Zeraphina</a>
 	</h1>
 
-	<h1 class="text-3xl font-mi-grotesk font-bold not-md:hidden w-full text-right">
-		<a href="/">LAB.mint</a>
+	<h1 class="text-3xl font-mi-grotesk font-bold not-md:hidden w-full text-right text-white">
+		<span class="select-none">LAB.mint</span>
 	</h1>
 </nav>

@@ -1,0 +1,17 @@
+---
+interface Props {
+	data: string[];
+}
+
+const data = Astro.props.data.filter((e) => e.trim() != "");
+
+if (data.length < 1) {
+	return null;
+}
+---
+
+<ul style="list-style-type: disc; margin-left: 2em;">
+	{data.map((e) => (
+		<li>{e}</li>
+	))}
+</ul>

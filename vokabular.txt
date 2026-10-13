@@ -1,0 +1,15 @@
+GND_ID                         ::= (0-9 | "_" | "X")+
+
+Zeit                           ::= Datum | Jahrhundert
+Datum                          ::= ((0-9)+.)? Monat Jahr
+Jahr                           ::= (0-9)+ ("v. Chr.")?
+Monat                          ::= "Januar".."Dezember"
+Ort                            ::= GND_ID | 
+
+============ Gelehrter =============
+Name (gebräuchlich)            ::= ASCII-String
+Name (latinisiert)             ::= ASCII-String
+Name (arabisch, transkribiert) ::= Unicode-String
+GND-Nummer                     ::= GND_ID
+Geburtsdatum                   ::= Zeit
+Geburtsort                     ::= 
