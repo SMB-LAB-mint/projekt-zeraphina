@@ -1,0 +1,62 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "organisation",
+  "@id" : "https://d-nb.info/gnd/1002981-3",
+  "describedBy" : {
+    "valid" : "2026-10-14T08:06:12Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/1002981-3"
+  },
+  "preferredName" : "Kloster Montecassino",
+  "variantName" : [ "Abbazia di Montecassino", "Badia di Montecassino", "Erzkloster Montecassino", "Abtei Montecassino", "Kloster Monte Cassino", "Abbey of Montecassino", "Benediktinerabtei Montecassino" ],
+  "placeOfBusiness" : [ {
+    "@id" : "https://d-nb.info/gnd/4040154-6",
+    "preferredName" : "Montecassino"
+  } ],
+  "associatedPlace" : [ {
+    "@id" : "https://d-nb.info/gnd/4027833-5",
+    "preferredName" : "Italien"
+  } ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XA-IT",
+    "preferredName" : "Italien"
+  } ],
+  "isA" : [ {
+    "@id" : "https://d-nb.info/gnd/4199693-8",
+    "preferredName" : "Benediktinerkloster"
+  } ],
+  "homepage" : [ "http://montecassinoabbey.org" ],
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/1002981-3/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "https://www.deutsche-digitale-bibliothek.de/organization/gnd/1002981-3",
+    "collection" : {
+      "abbr" : "DDB",
+      "name" : "Deutsche Digitale Bibliothek",
+      "publisher" : "Deutsche Digitale Bibliothek",
+      "icon" : "https://www.deutsche-digitale-bibliothek.de/favicon.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/167851924",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q334051",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  } ]
+}

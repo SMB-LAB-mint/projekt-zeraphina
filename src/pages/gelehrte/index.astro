@@ -34,6 +34,8 @@ const list = gelehrte.map((g) => {
 	filter.set("philosophie", true);
 	filter.set("physik", true);
 	filter.set("psychologie", true);
+	filter.set("geschichte", true);
+	filter.set("technikgeschichte", true);
 
 	function renderFilters() {
 		for (const li of document.querySelectorAll("#filter-body > li")) {
@@ -180,9 +182,25 @@ const list = gelehrte.map((g) => {
 			>
 				Psychologie
 			</button>
+
+			<button
+				data-scientific-field="geschichte"
+				data-filter-active="true"
+				class="bg-geschichte"
+			>
+				Geschichte
+			</button>
+
+			<button
+				data-scientific-field="technikgeschichte"
+				data-filter-active="true"
+				class="bg-technik"
+			>
+				Geschichte
+			</button>
 		</nav>
 		<hr />
-		<ul id="filter-body">
+		<ul id="filter-body" class="text-xl columns-2">
 			{list.map((g) => (
 				<li data-scientific-fields={g.fields}>
 					<a href={"/gelehrte/" + g.id}>

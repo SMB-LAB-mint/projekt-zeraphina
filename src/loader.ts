@@ -5,17 +5,13 @@ import { parse as csvparse } from "csv-parse/sync";
 import gelehrteCsv from "./content/Gelehrtenliste.csv?raw";
 import ortsListeCsv from "./content/Ortsliste.csv?raw";
 import { FileSystemCache, NodeFetchCache } from "node-fetch-cache"
-
-import anyAscii from "any-ascii";
+import { commonNameToID } from "./nameHandling";
 
 const fetch = NodeFetchCache.create({
  cache: new FileSystemCache({ttl: undefined}),
 	shouldCacheResponse: (_) => true,
 });
 
-export function commonNameToID(name: string): string {
-	return anyAscii(name).toLowerCase().trim().replaceAll(" ", "-");
-}
 
 export function gelehrteLoader() {
 	return {
@@ -25,6 +21,7 @@ export function gelehrteLoader() {
 				columns: true,
 				skipEmptyLines: true,
 			});
+
 			store.clear();
 			for (const row of rows) {
 				const id: string = row["ID"];
@@ -61,8 +58,8 @@ export function gelehrteLoader() {
 
 						works: row["Bedeutende Werke"].split(";"),
 						contemporaries: row["Weggefährten / zeitgleich mit"].split(";"),
-						influencedBy: row["Beeinflusst durch"],
-						influenceOn: row["Einfluss"],
+						influencedBy: row["Beeinflusst durch"].split(";"),
+						influenceOn: row["Einfluss"].split(";"),
 					},
 				});
 			}
@@ -102,7 +99,7 @@ export function gelehrteLoader() {
 			works: z.array(z.string()),
 			contemporaries: z.array(z.string()),
 			influencedBy: z.array(z.string()),
-			influenceOn: z.string(),
+			influenceOn: z.array(z.string()),
 		}),
 	} satisfies Loader;
 }
@@ -123,45 +120,58 @@ export function orteLoader() {
 				}
 
 				let coords = [0.0, 0.0];
+				let info = "";
 
 				try {
 					let json: any = await (await fetch(`https://hub.culturegraph.org/entityfacts/${id}`)).json()
-					coords = json.location.geometry.coordinates.map(Number.parseFloat)
-
+					if (json.location) {
+						coords = json.location.geometry.coordinates.map(Number.parseFloat)
+					} else if (json.associatedPlace) {
+						let fragments = json.associatedPlace[0]["@id"] as string;
+						let gnd = fragments[fragments.length - 1];
+						let json_assoc_place: any = await (await fetch(`https://hub.culturegraph.org/entityfacts/${gnd}`)).json()
+						coords = json_assoc_place.location.geometry.coordinates.map(Number.parseFloat)
+					}
+					try {
+						info = json.biographicalOrHistoricalInformation;
+					} catch {
+						info = ""
+					}
 				} catch {
 					logger.error(`Failed to fetch JSON for ${id} ${row["Bezeichnung"]}`);
 					continue;
 				}
-
-				store.set({
-					id: commonNameToID(row["Bezeichnung"]),
-					data: {
-						id,
-						name: row["Bezeichnung"],
-						coords,
-						modernesForschungszentrum: row["Modernes Forschungszentrum"],
-						krankenhaus: row["Krankenhaus"],
-						universitaet: row["Universität"],
-						maezen: row["Mäzen"],
-						bedeutung: row["Bedeutung als Stadt/ Politisch Gelehrtenzirkel"],
-						observatorium: row["Observatorium"],
-						geplanteStadt: row["Geplante Stadt"],
-						bibliotheken: row["Bibliotheken "],
-						skriptorium: row["Übersetzerschulen/ Skriptorium"],
-						architektur: row["Architektur/ Bauwerke"],
-						hafenstadt: row["Hafenstadt"],
-						handelszentrum: row["LANDWEG Handelszentrum/ Seidenstraße "],
-						herstellungstechniken: row["Herstellungstechniken"],
-						grabungen: row["Historische Aufarbeitung/ Grabungshistorie "],
-						misc: row["Andere wichtige Vermerke "]
-					},
-				});
+					store.set({
+						id: commonNameToID(row["Bezeichnung"]),
+						data: {
+							id,
+							name: row["Bezeichnung"],
+							info,
+							coords,
+							modernesForschungszentrum: row["Modernes Forschungszentrum"],
+							krankenhaus: row["Krankenhaus"],
+							universitaet: row["Universität"],
+							maezen: row["Mäzen"],
+							bedeutung: row["Bedeutung als Stadt/ Politisch Gelehrtenzirkel"],
+							observatorium: row["Observatorium"],
+							geplanteStadt: row["Geplante Stadt"],
+							bibliotheken: row["Bibliotheken "],
+							skriptorium: row["Übersetzerschulen/ Skriptorium"],
+							architektur: row["Architektur/ Bauwerke"],
+							hafenstadt: row["Hafenstadt"],
+							handelszentrum: row["LANDWEG Handelszentrum/ Seidenstraße "],
+							herstellungstechniken: row["Herstellungstechniken"],
+							grabungen: row["Historische Aufarbeitung/ Grabungshistorie "],
+							misc: row["Andere wichtige Vermerke "]
+						},
+					});
 			}
 		},
 
 		schema: z.object({
 			id: z.string(),
 			name: z.string(),
+			info: z.string(),
 			coords: z.array(z.number()).length(2),
 			modernesForschungszentrum: z.string().optional(),
 			krankenhaus: z.string().optional(),

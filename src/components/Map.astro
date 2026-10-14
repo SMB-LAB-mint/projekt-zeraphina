@@ -3,18 +3,22 @@ import LabMintLogo from "../assets/LAB.mint_Wortmarke_rgb.svg?url";
 
 interface Props {
 	mode: "illustration" | "content";
+	focus?: number[];
 }
 
 const height_mode =
 	Astro.props.mode == "illustration"
 		? "h-[60dvh] max-h-[60dvh]"
 		: "h-[80dvh] max-h-[80dvh]";
+
+const props = Astro.props;
 ---
 
 <div
 	id="map-widget"
 	class=`w-full ${height_mode}`
 	style="background: #4e7273;background: linear-gradient(0deg,rgba(78, 114, 115, 1) 0%, rgba(240, 254, 255, 1) 100%);"
+	data-focus={JSON.stringify(props.focus)}
 >
 	<img
 		src={LabMintLogo}
@@ -23,17 +27,20 @@ const height_mode =
 </div>
 
 <script>
-	import { Map, setWorkerUrl, Popup } from "maplibre-gl";
+	import { Map, setWorkerUrl, type LngLatLike } from "maplibre-gl";
 	import "maplibre-gl/dist/maplibre-gl.css";
 	import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url";
+	import { commonNameToID } from "../nameHandling";
 
 	setWorkerUrl(workerUrl);
+
+	const focus = document.getElementById("map-widget")!.dataset.focus;
 
 	const m = new Map({
 		container: "map-widget",
 		style: "/mapstyle.json",
-		center: [34.314, 33.212],
-		zoom: 5.0,
+		center: focus ? (JSON.parse(focus) as LngLatLike) : [34.314, 33.212],
+		zoom: focus ? 7.0 : 5.0,
 		pitch: 30,
 		rollEnabled: false,
 		maplibreLogo: false,
@@ -68,11 +75,9 @@ const height_mode =
 			},
 		});
 
-		const places = JSON.parse(await (await fetch("/orte.geojson")).text());
-
 		m.on("click", "test-layer", (e: any) => {
 			const coordinates = e.features[0].geometry.coordinates.slice();
-			const id = e.features[0].properties.name.toLowerCase();
+			const id = commonNameToID(e.features[0].properties.name);
 			const url = `/orte/${id}`;
 
 			// Ensure that if the map is zoomed out such that multiple

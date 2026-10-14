@@ -1,0 +1,98 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "organisation",
+  "@id" : "https://d-nb.info/gnd/504488-1",
+  "describedBy" : {
+    "valid" : "2026-10-14T08:06:33Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/504488-1"
+  },
+  "preferredName" : "Qing hua da xue (Peking)",
+  "variantName" : [ "Tsinghua University (Peking)", "Qinghua-Daxue (Peking)", "Ch'ing-hua ta-hsüeh (Peking)", "Ch'ing-hua-ta-hsüeh (Peking)", "Tsing Hua University (Peking)", "Universitas Tsinghuanensis (Peking)", "Politechničeskij Institut Čin-Chua (Peking)", "National Tsing Hua University (Peking)", "Tsing-Hua-Universität (Peking)", "Universität Beijing (Qing hua da xue)", "Guoli-Qinghua-Daxue (Peking)", "Kuo-li-ch'ing-hua-ta-hsüeh (Peking)", "Tsinghua-Universität", "Universitas Tsinghuanensis", "Qinghua-Universität", "Qinghua-Daxue (Beijing)", "Qing Hua Da Xue (Beijing)", "Qing Hua University (Beijing)", "National Tsing Hua University (Beijing)", "Qing hua da xue (Bei jing)", "国立清华大学 (北京)", "清华大学 (北京)", "清华大 (北京)", "清華大學 (北京)", "清华大学 (北京)" ],
+  "dateOfEstablishment" : [ "1911" ],
+  "placeOfBusiness" : [ {
+    "@id" : "https://d-nb.info/gnd/4075971-4",
+    "preferredName" : "Peking"
+  } ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XB-CN",
+    "preferredName" : "China"
+  } ],
+  "successor" : [ {
+    "@id" : "https://d-nb.info/gnd/1255005262",
+    "preferredName" : "Guo li qing hua da xue (Hsinchu)"
+  } ],
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/504488-1/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "http://catalogue.bnf.fr/ark:/12148/cb12364338p",
+    "collection" : {
+      "abbr" : "BNF",
+      "name" : "Bibliothèque nationale de France",
+      "publisher" : "Bibliothèque nationale de France",
+      "icon" : "https://www.bnf.fr/themes/custom/bnfsi/favicon.ico"
+    }
+  }, {
+    "@id" : "https://de.wikipedia.org/wiki/Tsinghua-Universit%C3%A4t",
+    "collection" : {
+      "abbr" : "dewiki",
+      "name" : "Wikipedia (Deutsch)",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://de.wikipedia.org/static/favicon/wikipedia.ico"
+    }
+  }, {
+    "@id" : "https://en.wikipedia.org/wiki/Tsinghua_University",
+    "collection" : {
+      "abbr" : "enwiki",
+      "name" : "Wikipedia (English)",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://en.wikipedia.org/static/favicon/wikipedia.ico"
+    }
+  }, {
+    "@id" : "https://www.deutsche-digitale-bibliothek.de/organization/gnd/504488-1",
+    "collection" : {
+      "abbr" : "DDB",
+      "name" : "Deutsche Digitale Bibliothek",
+      "publisher" : "Deutsche Digitale Bibliothek",
+      "icon" : "https://www.deutsche-digitale-bibliothek.de/favicon.ico"
+    }
+  }, {
+    "@id" : "http://id.loc.gov/rwo/agents/n80118481",
+    "collection" : {
+      "abbr" : "LC",
+      "name" : "NACO Authority File",
+      "publisher" : "Library of Congress",
+      "icon" : "https://www.loc.gov/favicon.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/151130293",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q16955",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  }, {
+    "@id" : "https://isni.org/isni/0000000123535022",
+    "collection" : {
+      "abbr" : "ISNI",
+      "name" : "International Standard Name Identifier (ISNI)",
+      "publisher" : "International Standard Name Identifier (ISNI)",
+      "icon" : "https://www.isni.org/sites/default/files/isni_new_favicon.ico"
+    }
+  } ]
+}

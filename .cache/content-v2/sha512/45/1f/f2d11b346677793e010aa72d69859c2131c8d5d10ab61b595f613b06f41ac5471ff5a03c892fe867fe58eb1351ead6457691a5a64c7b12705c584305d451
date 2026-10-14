@@ -1,0 +1,77 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "organisation",
+  "@id" : "https://d-nb.info/gnd/10100648-2",
+  "describedBy" : {
+    "valid" : "2026-10-14T08:06:37Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/10100648-2"
+  },
+  "preferredName" : "National Oceanography Centre (Southampton)",
+  "variantName" : [ "Oceanography Centre (Southampton)", "University of Southampton. National Oceanography Centre", "University of Southampton. Oceanography Centre", "Natural Environment Research Council. National Oceanography Centre", "Natural Environment Research Council. Oceanography Centre", "NOCS", "NOC" ],
+  "dateOfEstablishment" : [ "XX.04.2010" ],
+  "placeOfBusiness" : [ {
+    "@id" : "https://d-nb.info/gnd/4118746-5",
+    "preferredName" : "Southampton"
+  } ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XA-GB",
+    "preferredName" : "Großbritannien"
+  } ],
+  "predecessor" : [ {
+    "@id" : "https://d-nb.info/gnd/5253078-4",
+    "preferredName" : "Southampton Oceanography Centre"
+  }, {
+    "@id" : "https://d-nb.info/gnd/5057873-X",
+    "preferredName" : "Proudman Oceanographic Laboratory"
+  } ],
+  "isPartOf" : [ {
+    "@id" : "https://d-nb.info/gnd/1010798-8",
+    "preferredName" : "University of Southampton"
+  }, {
+    "@id" : "https://d-nb.info/gnd/15710-7",
+    "preferredName" : "Natural Environment Research Council"
+  } ],
+  "homepage" : [ "http://noc.ac.uk" ],
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/10100648-2/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "https://en.wikipedia.org/wiki/National_Oceanography_Centre_Southampton",
+    "collection" : {
+      "abbr" : "enwiki",
+      "name" : "Wikipedia (English)",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://en.wikipedia.org/static/favicon/wikipedia.ico"
+    }
+  }, {
+    "@id" : "http://id.loc.gov/rwo/agents/nb2008007050",
+    "collection" : {
+      "abbr" : "LC",
+      "name" : "NACO Authority File",
+      "publisher" : "Library of Congress",
+      "icon" : "https://www.loc.gov/favicon.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/125748190",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "https://isni.org/isni/0000000459031215",
+    "collection" : {
+      "abbr" : "ISNI",
+      "name" : "International Standard Name Identifier (ISNI)",
+      "publisher" : "International Standard Name Identifier (ISNI)",
+      "icon" : "https://www.isni.org/sites/default/files/isni_new_favicon.ico"
+    }
+  } ]
+}

@@ -1,6 +1,7 @@
 ---
 interface Props {
 	key: string | HTMLElement;
+	RDFa?: string;
 }
 
 if ((await Astro.slots.render("default")).trim().length < 1) {
@@ -8,8 +9,12 @@ if ((await Astro.slots.render("default")).trim().length < 1) {
 }
 
 const key = Astro.props.key;
+const rdfaProp = Astro.props.RDFa;
 ---
 
 <>
-	<strong>{key}: </strong> <slot />
+	<strong>{key}: </strong>{" "}
+	<span property={rdfaProp}>
+		<slot />
+	</span>
 </>

@@ -8,6 +8,9 @@
     "name": {
       "type": "string"
     },
+    "info": {
+      "type": "string"
+    },
     "coords": {
       "minItems": 2,
       "maxItems": 2,
@@ -68,6 +71,7 @@
   "required": [
     "id",
     "name",
+    "info",
     "coords"
   ]
 }

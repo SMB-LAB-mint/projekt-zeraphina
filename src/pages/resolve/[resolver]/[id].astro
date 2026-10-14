@@ -14,5 +14,5 @@ export async function getStaticPaths() {
 // 2. For your template, you can get the entry directly from the prop
 const { gelehrter } = Astro.props;
 
-return Astro.redirect(`/gelehrte/${gelehrter.id}`, 302);
+return Astro.redirect(`/gelehrte/${gelehrter.id}`, 301);
 ---
