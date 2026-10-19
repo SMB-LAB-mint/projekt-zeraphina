@@ -39,13 +39,15 @@ const list = gelehrte.map((g) => {
 
 	function renderFilters() {
 		for (const li of document.querySelectorAll("#filter-body > li")) {
+			(li as HTMLElement).hidden = true;
 			for (let [category, value] of filter) {
 				if (
 					(li as HTMLElement).dataset.scientificFields?.includes(
 						category,
-					)
+					) &&
+					value
 				) {
-					(li as HTMLElement).hidden = !value;
+					(li as HTMLElement).hidden = false;
 				}
 			}
 		}
@@ -196,11 +198,11 @@ const list = gelehrte.map((g) => {
 				data-filter-active="true"
 				class="bg-technik"
 			>
-				Geschichte
+				Technikgeschichte
 			</button>
 		</nav>
 		<hr />
-		<ul id="filter-body" class="text-xl columns-2">
+		<ul id="filter-body" class="text-xl md:columns-2">
 			{list.map((g) => (
 				<li data-scientific-fields={g.fields}>
 					<a href={"/gelehrte/" + g.id}>

@@ -16,7 +16,6 @@
     "any-ascii": "^0.3.3",
     "astro": "^7.3.3",
     "cesium": "^1.146.0",
-    "csv-parse": "^7.0.3",
     "googleapis": "^185.0.0",
     "maplibre-gl": "^6.10.0",
     "node-fetch-cache": "^5.1.1",

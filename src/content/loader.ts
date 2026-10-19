@@ -1,9 +1,6 @@
 // 1. Import the `Loader` type and any other dependencies needed
 import type { Loader } from "astro/loaders";
 import { z } from "astro/zod";
-import { parse as csvparse } from "csv-parse/sync";
-import gelehrteCsv from "./Gelehrtenliste.csv?raw";
-import ortsListeCsv from "./Ortsliste.csv?raw";
 import { FileSystemCache, NodeFetchCache } from "node-fetch-cache";
 import { commonNameToID } from "./nameHandling";
 import { loadSheet } from "./googleSheets";

@@ -2,6 +2,10 @@
 import Layout from "../layouts/Layout.astro";
 import Map from "../components/Map.astro";
 import BigButton from "../components/BigButton.astro";
+import icon_scroll from "../assets/icons/fi-scroll.png?url";
+import icon_world from "../assets/icons/fi-world.png?url";
+import icon_timeline from "../assets/icons/fi-timeline.png?url";
+import icon_fields from "../assets/icons/fi-fields.png?url";
 ---
 
 <Layout>
@@ -19,17 +23,37 @@ import BigButton from "../components/BigButton.astro";
 				</p>
 			</article>
 		</main>
-		<nav class="flex flex-row gap-5 w-full px-15 py-10 md:max-h-[30dvh] whitespace-nowrap scrollbar-none items-center not-md:flex-col">
+		<nav class="flex flex-row gap-5 w-full px-5 py-10 md:max-h-[30dvh] whitespace-nowrap scrollbar-none items-center not-md:flex-col">
 			<BigButton href="/gelehrte" accent="gelehrte">
+				<img
+					width="50px"
+					src={icon_scroll}
+					style="margin: 0 0.5em 0 0;"
+				/>
 				Gelehrte A&ndash;Z
 			</BigButton>
 			<BigButton href="/orte" accent="orte">
+				<img
+					width="50px"
+					style="margin: 0 0.5em 0 0;"
+					src={icon_world}
+				/>
 				Orte
 			</BigButton>
 			<BigButton href="/themenfelder" accent="themenfelder">
+				<img
+					width="50px"
+					style="margin: 0 0.5em 0 0;"
+					src={icon_fields}
+				/>
 				Themenfelder
 			</BigButton>
 			<BigButton href="/zeitstrahl" accent="zeitstrahl">
+				<img
+					width="50px"
+					style="margin: 0 0.5em 0 0;"
+					src={icon_timeline}
+				/>
 				Zeitstrahl
 			</BigButton>
 		</nav>
