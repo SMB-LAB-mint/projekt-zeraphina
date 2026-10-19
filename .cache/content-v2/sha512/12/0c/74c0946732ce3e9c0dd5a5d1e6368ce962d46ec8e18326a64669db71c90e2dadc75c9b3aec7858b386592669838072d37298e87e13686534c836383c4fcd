@@ -1,0 +1,90 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "place",
+  "@id" : "https://d-nb.info/gnd/4009937-4",
+  "describedBy" : {
+    "valid" : "2026-10-19T08:04:11Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/4009937-4"
+  },
+  "location" : {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ "105.000000", "35.000000" ]
+    }
+  },
+  "preferredName" : "China",
+  "variantName" : [ "Rotchina", "Zhongguo (Diguo)", "Zhongguo-Diguo", "Kaiserreich Zhongguo", "Zhongguo (Volksrepublik)", "Chung-kuo (Renmin-Gongheguo)", "Zhonghua-minguo (1911-1949)", "Chung-hua-min-kuo (1911-1949)", "China (Renmin-Gongheguo)", "Zhonghua-Renmin-Gongheguo", "Kaiserreich China", "China (Diguo)", "PRC", "Zhongguo (Renmin-Gongheguo)", "Shinkoku", "Chung-hua-jen-min-kung-ho-kuo", "Zhonghua (Renmin-Gongheguo)", "China (Volksrepublik)", "Volksrepublik China", "Zhongguo", "VR China", "China (People's Republic)", "People's Republic of China", "Zhong guo", "PRC (People's Republic of China)", "Zhonghua renmin gongheguo", "République populaire de Chine", "Chung-kuo kuo min cheng fu", "China (Republic : 1912-1949)", "Chine", "KNR (Kytajsʹkaja Narodnaja Respublika)", "Zhongguo (renmin gongheguo)", "Chinese People's Republic", "Kytajsʹkaja Narodnaja Respublika", "Chinese People’s Republic", "Republic of China (1912-1949)", "Chung-hua min kuo (1912-1949)", "Chung-kuo", "中华人民共和国", "China", "China", "China (vor 1949)", "Chinesen", "Volksrepublik China", "Chinesen (Volksrepublik China)", "中国", "中國" ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XB-CN",
+    "preferredName" : "China"
+  } ],
+  "associatedPlace" : [ {
+    "@id" : "https://d-nb.info/gnd/4017875-4",
+    "preferredName" : "Taiwan"
+  } ],
+  "relatedSubject" : [ {
+    "@id" : "https://d-nb.info/gnd/4009946-5",
+    "preferredName" : "Chinesen"
+  } ],
+  "depiction" : {
+    "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Badaling%20China%20Great-Wall-of-China-01.jpg",
+    "publisher" : "Wikimedia Commons",
+    "copyrighted" : "true",
+    "creator" : [ "CEphoto, Uwe Aranas" ],
+    "creditText" : [ "Self-photographed" ],
+    "license" : [ {
+      "@id" : "https://creativecommons.org/licenses/by-sa/3.0",
+      "abbr" : "CC BY-SA 3.0",
+      "name" : "Creative Commons Attribution-Share Alike 3.0",
+      "attributionRequired" : "true",
+      "restrictions" : ""
+    } ],
+    "url" : "https://commons.wikimedia.org/wiki/File:Badaling%20China%20Great-Wall-of-China-01.jpg?uselang=en",
+    "thumbnail" : {
+      "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Badaling%20China%20Great-Wall-of-China-01.jpg?width=270"
+    }
+  },
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/4009937-4/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "https://sws.geonames.org/1814991",
+    "collection" : {
+      "abbr" : "geonames",
+      "name" : "GeoNames",
+      "publisher" : "GeoNames",
+      "icon" : "https://www.geonames.org/geonames.ico"
+    }
+  }, {
+    "@id" : "https://kalliope-verbund.info/gnd/4009937-4",
+    "collection" : {
+      "abbr" : "DE-611",
+      "name" : "Kalliope Verbundkatalog",
+      "publisher" : "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz",
+      "icon" : "https://kalliope-verbund.info/img/favicon.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/263692916",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q148",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  } ]
+}

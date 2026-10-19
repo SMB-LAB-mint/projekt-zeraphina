@@ -1,0 +1,61 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "organisation",
+  "@id" : "https://d-nb.info/gnd/5006285-2",
+  "describedBy" : {
+    "valid" : "2026-10-19T08:02:18Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/5006285-2"
+  },
+  "preferredName" : "University of Melbourne. Faculty of Medicine",
+  "variantName" : [ "Faculty of Medicine (University of Melbourne)" ],
+  "placeOfBusiness" : [ {
+    "@id" : "https://d-nb.info/gnd/4038526-7",
+    "preferredName" : "Melbourne"
+  } ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XE-AU",
+    "preferredName" : "Australien"
+  } ],
+  "successor" : [ {
+    "@id" : "https://d-nb.info/gnd/1073145166",
+    "preferredName" : "University of Melbourne. Faculty of Medicine, Dentistry and Health Sciences"
+  } ],
+  "isPartOf" : [ {
+    "@id" : "https://d-nb.info/gnd/1025478-X",
+    "preferredName" : "University of Melbourne"
+  } ],
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/5006285-2/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "http://id.loc.gov/rwo/agents/n87859460",
+    "collection" : {
+      "abbr" : "LC",
+      "name" : "NACO Authority File",
+      "publisher" : "Library of Congress",
+      "icon" : "https://www.loc.gov/favicon.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/147843700",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "https://isni.org/isni/0000000121115614",
+    "collection" : {
+      "abbr" : "ISNI",
+      "name" : "International Standard Name Identifier (ISNI)",
+      "publisher" : "International Standard Name Identifier (ISNI)",
+      "icon" : "https://www.isni.org/sites/default/files/isni_new_favicon.ico"
+    }
+  } ]
+}

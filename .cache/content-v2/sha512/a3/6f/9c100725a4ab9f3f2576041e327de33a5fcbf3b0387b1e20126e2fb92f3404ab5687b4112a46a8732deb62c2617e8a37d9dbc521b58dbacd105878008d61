@@ -1,0 +1,101 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "organisation",
+  "@id" : "https://d-nb.info/gnd/1190833077",
+  "describedBy" : {
+    "valid" : "2026-10-19T08:02:28Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/1190833077"
+  },
+  "preferredName" : "Svalbard Global Seed Vault",
+  "variantName" : [ "Globalt sikkerhetshvelv for frø på Svalbard", "Weltweiter Saatgut-Tresor auf Svalbard" ],
+  "dateOfEstablishment" : [ "2008" ],
+  "placeOfBusiness" : [ {
+    "@id" : "https://d-nb.info/gnd/4118926-7",
+    "preferredName" : "Svalbard"
+  } ],
+  "associatedPlace" : [ {
+    "@id" : "https://d-nb.info/gnd/4042640-3",
+    "preferredName" : "Norwegen"
+  } ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XA-NO",
+    "preferredName" : "Norwegen"
+  } ],
+  "isA" : [ {
+    "@id" : "https://d-nb.info/gnd/4736060-4",
+    "preferredName" : "Samenbank (Pflanzenbau)"
+  } ],
+  "relatedOrganisation" : [ {
+    "@id" : "https://d-nb.info/gnd/1190831996",
+    "preferredName" : "Crop Trust"
+  } ],
+  "homepage" : [ "https://www.croptrust.org/our-work/svalbard-global-seed-vault/" ],
+  "depiction" : {
+    "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Svalbard%20Global%20Seed%20Vault.png",
+    "publisher" : "Wikimedia Commons",
+    "copyrighted" : "false",
+    "creator" : [ "Svalbard Global Seed Vault" ],
+    "creditText" : [ "https://seedvault.nordgen.org/img/seed_vault_logo.png" ],
+    "license" : [ {
+      "@id" : "https://creativecommons.org/publicdomain/mark/1.0/",
+      "abbr" : "PD",
+      "name" : "Public Domain",
+      "attributionRequired" : "false",
+      "restrictions" : ""
+    } ],
+    "url" : "https://commons.wikimedia.org/wiki/File:Logo%20Svalbard%20Global%20Seed%20Vault.png?uselang=en",
+    "thumbnail" : {
+      "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Svalbard%20Global%20Seed%20Vault.png?width=270"
+    }
+  },
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/1190833077/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "https://de.wikipedia.org/wiki/Svalbard_Global_Seed_Vault",
+    "collection" : {
+      "abbr" : "dewiki",
+      "name" : "Wikipedia (Deutsch)",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://de.wikipedia.org/static/favicon/wikipedia.ico"
+    }
+  }, {
+    "@id" : "https://en.wikipedia.org/wiki/Svalbard_Global_Seed_Vault",
+    "collection" : {
+      "abbr" : "enwiki",
+      "name" : "Wikipedia (English)",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://en.wikipedia.org/static/favicon/wikipedia.ico"
+    }
+  }, {
+    "@id" : "http://id.loc.gov/rwo/agents/n2014213205",
+    "collection" : {
+      "abbr" : "LC",
+      "name" : "NACO Authority File",
+      "publisher" : "Library of Congress",
+      "icon" : "https://www.loc.gov/favicon.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/301536172",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q201013",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  } ]
+}

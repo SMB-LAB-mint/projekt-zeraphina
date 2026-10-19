@@ -1,0 +1,113 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "organisation",
+  "@id" : "https://d-nb.info/gnd/36485-X",
+  "describedBy" : {
+    "valid" : "2026-10-19T08:02:15Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/36485-X"
+  },
+  "preferredName" : "Københavns Universitet",
+  "variantName" : [ "Universitet (Kopenhagen)", "KU", "Universidad de Copenhague", "UCPH", "Universitas Hafniensis", "Universität Kopenhagen", "Universitas Hauniensis", "Universitas Regia Hafniensis", "Universitas Regia Hauniensis", "University of Copenhagen", "Copenhagen University", "Université de Copenhague", "Universitas Regia Havniensis", "Academia Havniensis (Københavns Universitet)", "Kjøbenhavns Universitet", "Université (Copenhague)", "Universitet (København)", "University (København)", "Københavns Univ.", "Université (København)", "University (Copenhagen)", "Universität (København)", "Universitas (København)", "Københavns universitet" ],
+  "dateOfEstablishment" : [ "1479" ],
+  "placeOfBusiness" : [ {
+    "@id" : "https://d-nb.info/gnd/4032399-7",
+    "preferredName" : "Kopenhagen"
+  } ],
+  "associatedPlace" : [ {
+    "@id" : "https://d-nb.info/gnd/4010877-6",
+    "preferredName" : "Dänemark"
+  } ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XA-DK",
+    "preferredName" : "Dänemark"
+  } ],
+  "isA" : [ {
+    "@id" : "https://d-nb.info/gnd/4061778-6",
+    "preferredName" : "Universität"
+  } ],
+  "homepage" : [ "https://www.ku.dk" ],
+  "depiction" : {
+    "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Ku-ucph-logo-svg.svg",
+    "publisher" : "Wikimedia Commons",
+    "copyrighted" : "true",
+    "creator" : [ "Canconier" ],
+    "creditText" : [ "Own work" ],
+    "license" : [ {
+      "@id" : "https://creativecommons.org/licenses/by-sa/4.0",
+      "abbr" : "CC BY-SA 4.0",
+      "name" : "Creative Commons Attribution-Share Alike 4.0",
+      "attributionRequired" : "true",
+      "restrictions" : ""
+    } ],
+    "url" : "https://commons.wikimedia.org/wiki/File:Ku-ucph-logo-svg.svg?uselang=en",
+    "thumbnail" : {
+      "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Ku-ucph-logo-svg.svg?width=270"
+    }
+  },
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/36485-X/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "http://catalogue.bnf.fr/ark:/12148/cb118703379",
+    "collection" : {
+      "abbr" : "BNF",
+      "name" : "Bibliothèque nationale de France",
+      "publisher" : "Bibliothèque nationale de France",
+      "icon" : "https://www.bnf.fr/themes/custom/bnfsi/favicon.ico"
+    }
+  }, {
+    "@id" : "https://kalliope-verbund.info/gnd/36485-X",
+    "collection" : {
+      "abbr" : "DE-611",
+      "name" : "Kalliope Verbundkatalog",
+      "publisher" : "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz",
+      "icon" : "https://kalliope-verbund.info/img/favicon.ico"
+    }
+  }, {
+    "@id" : "https://www.deutsche-digitale-bibliothek.de/organization/gnd/36485-X",
+    "collection" : {
+      "abbr" : "DDB",
+      "name" : "Deutsche Digitale Bibliothek",
+      "publisher" : "Deutsche Digitale Bibliothek",
+      "icon" : "https://www.deutsche-digitale-bibliothek.de/favicon.ico"
+    }
+  }, {
+    "@id" : "http://id.loc.gov/rwo/agents/n78096079",
+    "collection" : {
+      "abbr" : "LC",
+      "name" : "NACO Authority File",
+      "publisher" : "Library of Congress",
+      "icon" : "https://www.loc.gov/favicon.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/136514983",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q186285",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  }, {
+    "@id" : "https://isni.org/isni/0000000121919647",
+    "collection" : {
+      "abbr" : "ISNI",
+      "name" : "International Standard Name Identifier (ISNI)",
+      "publisher" : "International Standard Name Identifier (ISNI)",
+      "icon" : "https://www.isni.org/sites/default/files/isni_new_favicon.ico"
+    }
+  } ]
+}

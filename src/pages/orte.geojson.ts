@@ -3,7 +3,7 @@ export async function GET() {
 	const orte = await getCollection("orte");
 	const features = orte.map((ort) => {return {
 		type: "Feature",
-		properties: { name: ort.data.name },
+		properties: { name: ort.id, label: ort.data.name  },
 		geometry: {
 			type: "Point",
 			coordinates: ort.data.coords

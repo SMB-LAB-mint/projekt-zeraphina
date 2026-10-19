@@ -1,0 +1,60 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "place",
+  "@id" : "https://d-nb.info/gnd/4024442-8",
+  "describedBy" : {
+    "valid" : "2026-10-19T08:01:14Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/4024442-8"
+  },
+  "preferredName" : "Herat",
+  "variantName" : [ "Harāt", "Hirāt", "Alexandreia (Afghanistan)", "هرات" ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XB-AF",
+    "preferredName" : "Afghanistan"
+  } ],
+  "biographicalOrHistoricalInformation" : "Hauptstadt der gleichnamigen Provinz, zu altpers. u. altgriech. Zeiten erwähnt, um 330 v.Chr. von Alexander d. Gr. als Alexandreia in der Satrapie Areia neu gegründet",
+  "depiction" : {
+    "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/View%20of%20Herat%20in%202009.jpg",
+    "publisher" : "Wikimedia Commons",
+    "copyrighted" : "false",
+    "creator" : [ "Employee of the U.S. State Department" ],
+    "creditText" : [ "U.S Embassy Kabul Afghanistan" ],
+    "license" : [ {
+      "@id" : "https://creativecommons.org/publicdomain/mark/1.0/",
+      "abbr" : "PD",
+      "name" : "Public Domain",
+      "attributionRequired" : "false",
+      "restrictions" : ""
+    } ],
+    "url" : "https://commons.wikimedia.org/wiki/File:View%20of%20Herat%20in%202009.jpg?uselang=en",
+    "thumbnail" : {
+      "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/View%20of%20Herat%20in%202009.jpg?width=270"
+    }
+  },
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/4024442-8/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/236342712",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q45313",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  } ]
+}

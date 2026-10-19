@@ -1,0 +1,82 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "organisation",
+  "@id" : "https://d-nb.info/gnd/235011-7",
+  "describedBy" : {
+    "valid" : "2026-10-19T08:02:13Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/235011-7"
+  },
+  "preferredName" : "European Molecular Biology Laboratory",
+  "variantName" : [ "Europäisches Laboratorium für Molekularbiologie", "Laboratoire Européen de Biologie Moléculaire", "LEBM", "EMBL", "Laboratorium für Molekularbiologie", "European Molecular Biology Laboratory (Heidelberg)", "EMBL Heidelberg" ],
+  "dateOfEstablishment" : [ "1974" ],
+  "placeOfBusiness" : [ {
+    "@id" : "https://d-nb.info/gnd/4023996-2",
+    "preferredName" : "Heidelberg"
+  } ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XP",
+    "preferredName" : "Internationale Staatengemeinschaften, internationale"
+  }, {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XA-DE-BW",
+    "preferredName" : "Baden-Württemberg"
+  } ],
+  "homepage" : [ "http://www.embl.de" ],
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/235011-7/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "https://de.wikipedia.org/wiki/Europ%C3%A4isches_Laboratorium_f%C3%BCr_Molekularbiologie",
+    "collection" : {
+      "abbr" : "dewiki",
+      "name" : "Wikipedia (Deutsch)",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://de.wikipedia.org/static/favicon/wikipedia.ico"
+    }
+  }, {
+    "@id" : "https://en.wikipedia.org/wiki/European_Molecular_Biology_Laboratory",
+    "collection" : {
+      "abbr" : "enwiki",
+      "name" : "Wikipedia (English)",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://en.wikipedia.org/static/favicon/wikipedia.ico"
+    }
+  }, {
+    "@id" : "https://www.deutsche-digitale-bibliothek.de/organization/gnd/235011-7",
+    "collection" : {
+      "abbr" : "DDB",
+      "name" : "Deutsche Digitale Bibliothek",
+      "publisher" : "Deutsche Digitale Bibliothek",
+      "icon" : "https://www.deutsche-digitale-bibliothek.de/favicon.ico"
+    }
+  }, {
+    "@id" : "http://id.loc.gov/rwo/agents/n80090794",
+    "collection" : {
+      "abbr" : "LC",
+      "name" : "NACO Authority File",
+      "publisher" : "Library of Congress",
+      "icon" : "https://www.loc.gov/favicon.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/143684991",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "https://isni.org/isni/000000040638528X",
+    "collection" : {
+      "abbr" : "ISNI",
+      "name" : "International Standard Name Identifier (ISNI)",
+      "publisher" : "International Standard Name Identifier (ISNI)",
+      "icon" : "https://www.isni.org/sites/default/files/isni_new_favicon.ico"
+    }
+  } ]
+}

@@ -3,7 +3,7 @@ import { getCollection } from "astro:content";
 import GelehrterLayout from "../../layouts/GelehrterLayout.astro";
 import OptionalProperty from "../../components/properties/OptionalProperty.astro";
 import ListView from "../../components/properties/ListView.astro";
-import { escapeIDs } from "../../linking";
+import { escapeIDs } from "../../content/linking";
 
 // 1. Generate a new path for every collection entry
 export async function getStaticPaths() {
@@ -49,15 +49,17 @@ const data = gelehrter.data;
 				</OptionalProperty>
 
 				<OptionalProperty key=" in" RDFa="birthPlace">
-					{data.lifeInfo.birthPlace}.
+					{data.lifeInfo.birthPlace}
 				</OptionalProperty>
+
+				<span> </span>
 
 				<OptionalProperty key="Gestorben" RDFa="deathDate">
 					{data.lifeInfo.deathDate}
 				</OptionalProperty>
 
 				<OptionalProperty key=" in" RDFa="deathPlace">
-					{data.lifeInfo.deathPlace}.
+					{data.lifeInfo.deathPlace}
 				</OptionalProperty>
 			</li>
 			<li>
@@ -70,6 +72,8 @@ const data = gelehrter.data;
 					{data.areas.join(", ")}
 				</OptionalProperty>
 			</li>
+
+			<br />
 
 			<li>
 				<OptionalProperty key="Errungenschaften (allgemein)">
@@ -112,6 +116,8 @@ const data = gelehrter.data;
 					<ListView data={data.accomplishments.medicine!} />
 				</OptionalProperty>
 			</li>
+
+			<br />
 
 			<li>
 				<OptionalProperty key="Einfluss">

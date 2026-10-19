@@ -1,0 +1,91 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "place",
+  "@id" : "https://d-nb.info/gnd/4003191-3",
+  "describedBy" : {
+    "valid" : "2026-10-19T07:47:29Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/4003191-3"
+  },
+  "location" : {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ "9.152139", "49.977040" ]
+    }
+  },
+  "preferredName" : "Aschaffenburg",
+  "variantName" : [ "Stadt Aschaffenburg", "Aschaffenburg" ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XA-DE-BY",
+    "preferredName" : "Bayern"
+  } ],
+  "homepage" : [ "https://www.aschaffenburg.de" ],
+  "depiction" : {
+    "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Aschaffenburger%20Schloss%2C%20edit.jpg",
+    "publisher" : "Wikimedia Commons",
+    "copyrighted" : "true",
+    "creator" : [ "Rainer Lippert&nbsp;→&nbsp;Derivative work: Steffen Schmitz (Carschten)" ],
+    "creditText" : [ "Own work" ],
+    "license" : [ {
+      "@id" : "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "abbr" : "CC0",
+      "name" : "Creative Commons Zero, Public Domain Dedication",
+      "attributionRequired" : "false",
+      "restrictions" : ""
+    } ],
+    "url" : "https://commons.wikimedia.org/wiki/File:Aschaffenburger%20Schloss%2C%20edit.jpg?uselang=en",
+    "thumbnail" : {
+      "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Aschaffenburger%20Schloss%2C%20edit.jpg?width=270"
+    }
+  },
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/4003191-3/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "https://sws.geonames.org/2955272",
+    "collection" : {
+      "abbr" : "geonames",
+      "name" : "GeoNames",
+      "publisher" : "GeoNames",
+      "icon" : "https://www.geonames.org/geonames.ico"
+    }
+  }, {
+    "@id" : "https://de.wikisource.org/wiki/Aschaffenburg",
+    "collection" : {
+      "abbr" : "WIKISOURCE",
+      "name" : "Wikisource",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://wikisource.org/static/favicon/wikisource.ico"
+    }
+  }, {
+    "@id" : "https://www.herder-institut.de/bildkatalog/gnd/4003191-3",
+    "collection" : {
+      "abbr" : "ba-herder",
+      "name" : "Bildarchiv / Herder-Institut",
+      "publisher" : "Herder-Institut für historische Ostmitteleuropaforschung – Institut der Leibniz-Gemeinschaft",
+      "icon" : "https://www.herder-institut.de/themes/custom/herder-institut/images/favicons/favicon.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/241408274",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q3942",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  } ]
+}

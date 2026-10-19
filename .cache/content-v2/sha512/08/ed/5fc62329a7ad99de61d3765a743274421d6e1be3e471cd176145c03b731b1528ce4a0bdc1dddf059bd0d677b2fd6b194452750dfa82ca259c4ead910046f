@@ -1,0 +1,60 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "place",
+  "@id" : "https://d-nb.info/gnd/4079639-5",
+  "describedBy" : {
+    "valid" : "2026-10-19T08:01:17Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/4079639-5"
+  },
+  "preferredName" : "Agadès",
+  "variantName" : [ "Agadez" ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XC-NE",
+    "preferredName" : "Niger"
+  } ],
+  "biographicalOrHistoricalInformation" : "Alte Handelsstadt am Rand der Sahara, an der östlichen Transsaharastraße südlich des Ai͏̈r, Republik Niger",
+  "depiction" : {
+    "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/1997%20277-16A%20Agadez%20hotel.jpg",
+    "publisher" : "Wikimedia Commons",
+    "copyrighted" : "true",
+    "creator" : [ "Dan Lundberg" ],
+    "creditText" : [ "Flickr" ],
+    "license" : [ {
+      "@id" : "https://creativecommons.org/licenses/by-sa/2.0",
+      "abbr" : "CC BY-SA 2.0",
+      "name" : "Creative Commons Attribution-Share Alike 2.0",
+      "attributionRequired" : "true",
+      "restrictions" : ""
+    } ],
+    "url" : "https://commons.wikimedia.org/wiki/File:1997%20277-16A%20Agadez%20hotel.jpg?uselang=en",
+    "thumbnail" : {
+      "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/1997%20277-16A%20Agadez%20hotel.jpg?width=270"
+    }
+  },
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/4079639-5/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/1394149844992402960002",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q320049",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  } ]
+}

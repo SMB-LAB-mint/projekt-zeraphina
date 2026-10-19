@@ -1,0 +1,93 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "organisation",
+  "@id" : "https://d-nb.info/gnd/133271-5",
+  "describedBy" : {
+    "valid" : "2026-10-19T08:02:20Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/133271-5"
+  },
+  "preferredName" : "Shang hai jiao tong da xue",
+  "variantName" : [ "Jiaotong-Daxue (Shang hai jiao tong da xue)", "Shanghai Chiao-Tung University (Shang hai jiao tong da xue)", "Chiao-Tung University (Shang hai jiao tong da xue)", "Shang-hai-chiao-t'ung-ta-hsüeh", "Shanghai Jiaotong University (Shang hai jiao tong da xue)", "Jiaotong University (Shang hai jiao tong da xue)", "Shanghai Jiao Tong University (Shang hai jiao tong da xue)", "SJTU", "Jiao Tong University (Shang hai jiao tong da xue)", "Shang hai jiao tong da xue. Xiaozhang-Bangongshi", "SHJD", "Shanghai-Jiaotong-Daxue", "Shanghai jiao tong da xue", "上海交通大学", "上海交通大學", "上海交通大学" ],
+  "dateOfEstablishment" : [ "1959" ],
+  "placeOfBusiness" : [ {
+    "@id" : "https://d-nb.info/gnd/4052066-3",
+    "preferredName" : "Schanghai"
+  } ],
+  "associatedPlace" : [ {
+    "@id" : "https://d-nb.info/gnd/4009937-4",
+    "preferredName" : "China"
+  } ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XB-CN",
+    "preferredName" : "China"
+  } ],
+  "isA" : [ {
+    "@id" : "https://d-nb.info/gnd/4061778-6",
+    "preferredName" : "Universität"
+  } ],
+  "biographicalOrHistoricalInformation" : "1896-1911: Nanyang-Gongxue; 1911-1921; Nanyang-Daxuetang; 1921-1959: Jiaotong-Daxue; 1959-: Shanghai-Jiaotong-Daxue",
+  "predecessor" : [ {
+    "@id" : "https://d-nb.info/gnd/143661-2",
+    "preferredName" : "Jiao tong da xue (Schanghai)"
+  } ],
+  "depiction" : {
+    "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/SJTU%20emblem%201940.jpg",
+    "publisher" : "Wikimedia Commons",
+    "copyrighted" : "false",
+    "creator" : [ "Shanghai Jiao Tong University" ],
+    "creditText" : [ "http://jd.sjtu.edu.cn/www/tzgg/2007-12-24/7918.html" ],
+    "license" : [ {
+      "@id" : "https://creativecommons.org/publicdomain/mark/1.0/",
+      "abbr" : "PD",
+      "name" : "Public Domain",
+      "attributionRequired" : "false",
+      "restrictions" : ""
+    } ],
+    "url" : "https://commons.wikimedia.org/wiki/File:SJTU%20emblem%201940.jpg?uselang=en",
+    "thumbnail" : {
+      "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/SJTU%20emblem%201940.jpg?width=270"
+    }
+  },
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/133271-5/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "https://www.deutsche-digitale-bibliothek.de/organization/gnd/133271-5",
+    "collection" : {
+      "abbr" : "DDB",
+      "name" : "Deutsche Digitale Bibliothek",
+      "publisher" : "Deutsche Digitale Bibliothek",
+      "icon" : "https://www.deutsche-digitale-bibliothek.de/favicon.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/739149416743189730000",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q525169",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  }, {
+    "@id" : "https://isni.org/isni/0000000107902195",
+    "collection" : {
+      "abbr" : "ISNI",
+      "name" : "International Standard Name Identifier (ISNI)",
+      "publisher" : "International Standard Name Identifier (ISNI)",
+      "icon" : "https://www.isni.org/sites/default/files/isni_new_favicon.ico"
+    }
+  } ]
+}

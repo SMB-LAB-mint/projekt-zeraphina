@@ -1,0 +1,84 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "place",
+  "@id" : "https://d-nb.info/gnd/4029456-0",
+  "describedBy" : {
+    "valid" : "2026-10-19T08:04:12Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/4029456-0"
+  },
+  "location" : {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ "-113.642579", "60.108669" ]
+    }
+  },
+  "preferredName" : "Kanada",
+  "variantName" : [ "Canada", "Dominion of Canada", "Puissance du Canada", "Kanada", "Kanada", "Kanada" ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XD-CA",
+    "preferredName" : "Kanada"
+  } ],
+  "dateOfEstablishment" : [ "July 1, 1867" ],
+  "predecessor" : [ {
+    "@id" : "https://d-nb.info/gnd/10149087-2",
+    "preferredName" : "Provinz Kanada"
+  } ],
+  "relatedSubject" : [ {
+    "@id" : "https://d-nb.info/gnd/4381522-4",
+    "preferredName" : "Kanadier"
+  } ],
+  "biographicalOrHistoricalInformation" : "1867 als Dominion durch Umwandlung von Britisch-Nordamerika entstanden.",
+  "depiction" : {
+    "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Canada%20-%20Location%20Map%20%282013%29%20-%20CAN%20-%20UNOCHA.svg",
+    "publisher" : "Wikimedia Commons",
+    "copyrighted" : "true",
+    "creator" : [ "UN Office for the Coordination of Humanitarian Affairs (OCHA)" ],
+    "creditText" : [ "Canada Locator Map (ReliefWeb), ESRI, UNCS" ],
+    "license" : [ {
+      "@id" : "https://creativecommons.org/licenses/by/3.0",
+      "abbr" : "CC BY 3.0",
+      "name" : "Creative Commons Attribution 3.0",
+      "attributionRequired" : "true",
+      "restrictions" : ""
+    } ],
+    "url" : "https://commons.wikimedia.org/wiki/File:Canada%20-%20Location%20Map%20%282013%29%20-%20CAN%20-%20UNOCHA.svg?uselang=en",
+    "thumbnail" : {
+      "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Canada%20-%20Location%20Map%20%282013%29%20-%20CAN%20-%20UNOCHA.svg?width=270"
+    }
+  },
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/4029456-0/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "https://sws.geonames.org/6251999",
+    "collection" : {
+      "abbr" : "geonames",
+      "name" : "GeoNames",
+      "publisher" : "GeoNames",
+      "icon" : "https://www.geonames.org/geonames.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/136600716",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q16",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  } ]
+}

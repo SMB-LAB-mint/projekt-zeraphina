@@ -7,7 +7,7 @@ import { glob, file } from "astro/loaders";
 // 3. Import Zod
 import { z } from "astro/zod";
 
-import { gelehrteLoader, orteLoader } from "./loader"
+import { gelehrteLoader, orteLoader } from "./content/loader"
 
 // 4. Define a `loader` and `schema` for each collection
 const gelehrte = defineCollection({

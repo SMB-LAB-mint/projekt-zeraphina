@@ -2,34 +2,41 @@
 import type { Loader } from "astro/loaders";
 import { z } from "astro/zod";
 import { parse as csvparse } from "csv-parse/sync";
-import gelehrteCsv from "./content/Gelehrtenliste.csv?raw";
-import ortsListeCsv from "./content/Ortsliste.csv?raw";
-import { FileSystemCache, NodeFetchCache } from "node-fetch-cache"
+import gelehrteCsv from "./Gelehrtenliste.csv?raw";
+import ortsListeCsv from "./Ortsliste.csv?raw";
+import { FileSystemCache, NodeFetchCache } from "node-fetch-cache";
 import { commonNameToID } from "./nameHandling";
-import {loadSheet} from "./googleSheets"
+import { loadSheet } from "./googleSheets";
 
 const fetch = NodeFetchCache.create({
- cache: new FileSystemCache({ttl: undefined}),
-	shouldCacheResponse: (_) => true,
+	cache: new FileSystemCache({ ttl: undefined }),
+	shouldCacheResponse: (resp) => !resp.url.includes("google"),
 });
-
 
 export function gelehrteLoader() {
 	return {
 		name: "gelehrte-loader",
 		load: async ({ config, store, logger, watcher }) => {
-			const rows: any[] = csvparse(gelehrteCsv, {
-				columns: true,
-				skipEmptyLines: true,
-			});
-
-			const sheet = await loadSheet("1wOtVYqerMXV6lofngYYXtOWv8YN5Hn_n9FXsOvs6W9U");
-			logger.warn(sheet.spreadsheetUrl!)
-
+			const sheet = await loadSheet(
+				"1wOtVYqerMXV6lofngYYXtOWv8YN5Hn_n9FXsOvs6W9U",
+				"A1:AA60"
+			);
+			const row0: any = sheet![0];
 			store.clear();
-			for (const row of rows) {
+
+			for (let i = 1; i < sheet!.length; i++) {
+				let row_raw: any = sheet![i];
+
+				// @ts-ignore
+				const row = Object.assign(
+					...row0.map((k, i) => ({ [k]: row_raw[i] ? row_raw[i] : "" })),
+				);
+
 				const id: string = row["ID"];
-				logger.debug(row);
+				if (!id) {
+					logger.error(`Could not assign an ID to row ${i + 1}: ${row_raw.length} keys found`)
+					continue;
+				}
 
 				store.set({
 					id: commonNameToID(row["Name (bekannte Form)"]),
@@ -112,12 +119,23 @@ export function orteLoader() {
 	return {
 		name: "orte-loader",
 		load: async ({ config, store, logger, watcher }) => {
-			const rows: any[] = csvparse(ortsListeCsv, {
-				columns: true,
-				skipEmptyLines: true,
-			});
+			const sheet = await loadSheet(
+				"1HRmAVE7p1ZytdiEesXuSxhEgCJO98je_7ZMFiuXILA4",
+				"A1:U300"
+			);
+			const row0: any = sheet![0];
+
 			store.clear();
-			for (const row of rows) {
+
+			for (let i = 1; i < sheet!.length; i++) {
+				let row_raw: any = sheet![i];
+
+				const row = Object.assign(
+					// @ts-ignore
+					...row0.map((k, i) => ({ [k]: row_raw[i] ? row_raw[i] : "" })),
+				);
+
+
 				const id: string = row["GND-Nummer"];
 				if (!id) {
 					continue;
@@ -127,48 +145,54 @@ export function orteLoader() {
 				let info = "";
 
 				try {
-					let json: any = await (await fetch(`https://hub.culturegraph.org/entityfacts/${id}`)).json()
+					let json: any = await (
+						await fetch(`https://hub.culturegraph.org/entityfacts/${id}`)
+					).json();
 					if (json.location) {
-						coords = json.location.geometry.coordinates.map(Number.parseFloat)
+						coords = json.location.geometry.coordinates.map(Number.parseFloat);
 					} else if (json.associatedPlace) {
-						let fragments = json.associatedPlace[0]["@id"] as string;
+						let fragments = (json.associatedPlace[0]["@id"] as string).split("/");
 						let gnd = fragments[fragments.length - 1];
-						let json_assoc_place: any = await (await fetch(`https://hub.culturegraph.org/entityfacts/${gnd}`)).json()
-						coords = json_assoc_place.location.geometry.coordinates.map(Number.parseFloat)
+						let json_assoc_place: any = await (
+							await fetch(`https://hub.culturegraph.org/entityfacts/${gnd}`)
+						).json();
+						coords = json_assoc_place.location.geometry.coordinates.map(
+							Number.parseFloat,
+						);
 					}
 					try {
 						info = json.biographicalOrHistoricalInformation;
 					} catch {
-						info = ""
+						info = "";
 					}
 				} catch {
 					logger.error(`Failed to fetch JSON for ${id} ${row["Bezeichnung"]}`);
 					continue;
 				}
-					store.set({
-						id: commonNameToID(row["Bezeichnung"]),
-						data: {
-							id,
-							name: row["Bezeichnung"],
-							info,
-							coords,
-							modernesForschungszentrum: row["Modernes Forschungszentrum"],
-							krankenhaus: row["Krankenhaus"],
-							universitaet: row["Universität"],
-							maezen: row["Mäzen"],
-							bedeutung: row["Bedeutung als Stadt/ Politisch Gelehrtenzirkel"],
-							observatorium: row["Observatorium"],
-							geplanteStadt: row["Geplante Stadt"],
-							bibliotheken: row["Bibliotheken "],
-							skriptorium: row["Übersetzerschulen/ Skriptorium"],
-							architektur: row["Architektur/ Bauwerke"],
-							hafenstadt: row["Hafenstadt"],
-							handelszentrum: row["LANDWEG Handelszentrum/ Seidenstraße "],
-							herstellungstechniken: row["Herstellungstechniken"],
-							grabungen: row["Historische Aufarbeitung/ Grabungshistorie "],
-							misc: row["Andere wichtige Vermerke "]
-						},
-					});
+				store.set({
+					id: commonNameToID(row["Bezeichnung"]),
+					data: {
+						id,
+						name: row["Label"],
+						info,
+						coords,
+						modernesForschungszentrum: row["Modernes Forschungszentrum"],
+						krankenhaus: row["Krankenhaus"],
+						universitaet: row["Universität"],
+						maezen: row["Mäzen"],
+						bedeutung: row["Bedeutung als Stadt/ Politisch Gelehrtenzirkel"],
+						observatorium: row["Observatorium"],
+						geplanteStadt: row["Geplante Stadt"],
+						bibliotheken: row["Bibliotheken "],
+						skriptorium: row["Übersetzerschulen/ Skriptorium"],
+						architektur: row["Architektur/ Bauwerke"],
+						hafenstadt: row["Hafenstadt"],
+						handelszentrum: row["LANDWEG Handelszentrum/ Seidenstraße "],
+						herstellungstechniken: row["Herstellungstechniken"],
+						grabungen: row["Historische Aufarbeitung/ Grabungshistorie "],
+						misc: row["Andere wichtige Vermerke "],
+					},
+				});
 			}
 		},
 

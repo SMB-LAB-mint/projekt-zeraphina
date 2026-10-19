@@ -1,0 +1,106 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "place",
+  "@id" : "https://d-nb.info/gnd/4005044-0",
+  "describedBy" : {
+    "valid" : "2026-10-19T08:04:09Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/4005044-0"
+  },
+  "location" : {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ "11.500000", "49.000000" ]
+    }
+  },
+  "preferredName" : "Bayern",
+  "variantName" : [ "Herzogtum Bayern", "Königreich Bayern", "Churbayern", "Bavaria", "Kurfürstentum Bayern", "Kurbayern", "Freistaat Bayern", "Stammesherzogtum Bayern", "Bavarian State", "Bayerischer Staat", "Baiern", "Volksstaat Bayern", "Bavière", "Bayrn", "BY", "Bayern", "Bayern" ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XA-DE-BY",
+    "preferredName" : "Bayern"
+  } ],
+  "associatedPlace" : [ {
+    "@id" : "https://d-nb.info/gnd/15966-9",
+    "preferredName" : "Pfalz-Bayern"
+  } ],
+  "relatedSubject" : [ {
+    "@id" : "https://d-nb.info/gnd/4454464-9",
+    "preferredName" : "Bayern (Volk)"
+  } ],
+  "biographicalOrHistoricalInformation" : "1255 - 1340 und 1349 - 1392 Teilung in die Herzogtümer Oberbayern und Niederbayern, später Teilung in die Herzogtümer Niederbayern-Straubing-Holland (1353 - 1425/29, die niederländischen Gebiete gingen 1425 an Burgund, Niederbayern-Straubing wurde 1429 zwischen den drei übrigen bayerischen Herzogtümern aufgeteilt), Bayern-Ingolstadt (19.11.1392 - 1447, an Bayern-Landshut), Bayern-Landshut (19.11.1392 - 30.7.1505, mit Bayern-München vereinigt) und Bayern-München (19.11.1392 - 30.7.1505). Die Primogeniturordnung vom 8.7.1506 beendete die Landesteilungen. Kurfürstentum 1623 - 31.12.1805. Königreich 1.1.1806 - 8.11.1918.",
+  "homepage" : [ "https://www.bayern.de/" ],
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/4005044-0/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "https://sws.geonames.org/2951839",
+    "collection" : {
+      "abbr" : "geonames",
+      "name" : "GeoNames",
+      "publisher" : "GeoNames",
+      "icon" : "https://www.geonames.org/geonames.ico"
+    }
+  }, {
+    "@id" : "https://de.wikipedia.org/wiki/Bayern_%28Die-Toten-Hosen-Lied%29",
+    "collection" : {
+      "abbr" : "dewiki",
+      "name" : "Wikipedia (Deutsch)",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://de.wikipedia.org/static/favicon/wikipedia.ico"
+    }
+  }, {
+    "@id" : "https://de.wikisource.org/wiki/Bayern",
+    "collection" : {
+      "abbr" : "WIKISOURCE",
+      "name" : "Wikisource",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://wikisource.org/static/favicon/wikisource.ico"
+    }
+  }, {
+    "@id" : "https://en.wikipedia.org/wiki/Bayern_%28song%29",
+    "collection" : {
+      "abbr" : "enwiki",
+      "name" : "Wikipedia (English)",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://en.wikipedia.org/static/favicon/wikipedia.ico"
+    }
+  }, {
+    "@id" : "https://kalliope-verbund.info/gnd/4005044-0",
+    "collection" : {
+      "abbr" : "DE-611",
+      "name" : "Kalliope Verbundkatalog",
+      "publisher" : "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz",
+      "icon" : "https://kalliope-verbund.info/img/favicon.ico"
+    }
+  }, {
+    "@id" : "https://www.herder-institut.de/bildkatalog/gnd/4005044-0",
+    "collection" : {
+      "abbr" : "ba-herder",
+      "name" : "Bildarchiv / Herder-Institut",
+      "publisher" : "Herder-Institut für historische Ostmitteleuropaforschung – Institut der Leibniz-Gemeinschaft",
+      "icon" : "https://www.herder-institut.de/themes/custom/herder-institut/images/favicons/favicon.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/244058292",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q980",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  } ]
+}

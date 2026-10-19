@@ -1,0 +1,125 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "organisation",
+  "@id" : "https://d-nb.info/gnd/801576-4",
+  "describedBy" : {
+    "valid" : "2026-10-19T08:01:58Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/801576-4"
+  },
+  "preferredName" : "Kloster Lorsch",
+  "variantName" : [ "Abbatia Lorsch", "Abtei Lorsch", "Benediktinerkloster Lorsch", "Reichsabtei Lorsch", "Benediktinerabtei (Lorsch)" ],
+  "dateOfEstablishment" : [ "764" ],
+  "dateOfTermination" : [ "1557" ],
+  "placeOfBusiness" : [ {
+    "@id" : "https://d-nb.info/gnd/4036359-4",
+    "preferredName" : "Lorsch"
+  } ],
+  "associatedPlace" : [ {
+    "@id" : "https://d-nb.info/gnd/4024729-6",
+    "preferredName" : "Hessen"
+  }, {
+    "@id" : "https://d-nb.info/gnd/1045057452",
+    "preferredName" : "Klosteranlage des Klosters Lorsch Lorsch"
+  } ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XA-DXDE",
+    "preferredName" : "Deutsches Reich"
+  }, {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XA-DE-HE",
+    "preferredName" : "Hessen"
+  } ],
+  "isA" : [ {
+    "@id" : "https://d-nb.info/gnd/4199693-8",
+    "preferredName" : "Benediktinerkloster"
+  }, {
+    "@id" : "https://d-nb.info/gnd/4139689-3",
+    "preferredName" : "Zisterzienserkloster"
+  }, {
+    "@id" : "https://d-nb.info/gnd/4201362-8",
+    "preferredName" : "Prämonstratenserstift"
+  } ],
+  "biographicalOrHistoricalInformation" : "764-1232 Reichsabtei der Benediktiner, danach Zisterzienserabtei, ab 1248 Prämonstratenserstift bis zur Aufhebung 1556/57",
+  "homepage" : [ "http://www.kloster-lorsch.de" ],
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/801576-4/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "http://catalogue.bnf.fr/ark:/12148/cb12114706s",
+    "collection" : {
+      "abbr" : "BNF",
+      "name" : "Bibliothèque nationale de France",
+      "publisher" : "Bibliothèque nationale de France",
+      "icon" : "https://www.bnf.fr/themes/custom/bnfsi/favicon.ico"
+    }
+  }, {
+    "@id" : "https://de.wikipedia.org/wiki/Kloster_Lorsch",
+    "collection" : {
+      "abbr" : "dewiki",
+      "name" : "Wikipedia (Deutsch)",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://de.wikipedia.org/static/favicon/wikipedia.ico"
+    }
+  }, {
+    "@id" : "https://en.wikipedia.org/wiki/Lorsch_Abbey",
+    "collection" : {
+      "abbr" : "enwiki",
+      "name" : "Wikipedia (English)",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://en.wikipedia.org/static/favicon/wikipedia.ico"
+    }
+  }, {
+    "@id" : "https://kalliope-verbund.info/gnd/801576-4",
+    "collection" : {
+      "abbr" : "DE-611",
+      "name" : "Kalliope Verbundkatalog",
+      "publisher" : "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz",
+      "icon" : "https://kalliope-verbund.info/img/favicon.ico"
+    }
+  }, {
+    "@id" : "https://www.deutsche-digitale-bibliothek.de/organization/gnd/801576-4",
+    "collection" : {
+      "abbr" : "DDB",
+      "name" : "Deutsche Digitale Bibliothek",
+      "publisher" : "Deutsche Digitale Bibliothek",
+      "icon" : "https://www.deutsche-digitale-bibliothek.de/favicon.ico"
+    }
+  }, {
+    "@id" : "http://id.loc.gov/rwo/agents/n85227962",
+    "collection" : {
+      "abbr" : "LC",
+      "name" : "NACO Authority File",
+      "publisher" : "Library of Congress",
+      "icon" : "https://www.loc.gov/favicon.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/143763943",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q157550",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  }, {
+    "@id" : "https://isni.org/isni/0000000106981127",
+    "collection" : {
+      "abbr" : "ISNI",
+      "name" : "International Standard Name Identifier (ISNI)",
+      "publisher" : "International Standard Name Identifier (ISNI)",
+      "icon" : "https://www.isni.org/sites/default/files/isni_new_favicon.ico"
+    }
+  } ]
+}

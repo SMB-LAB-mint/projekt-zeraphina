@@ -1,0 +1,119 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "organisation",
+  "@id" : "https://d-nb.info/gnd/1036865932",
+  "describedBy" : {
+    "valid" : "2026-10-19T08:02:32Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/1036865932"
+  },
+  "preferredName" : "Alfred-Wegener-Institut",
+  "variantName" : [ "Alfred-Wegener-Institut, Helmholtz-Zentrum für Polar-und Meeresforschung", "Wegener-Institut", "Helmholtz-Zentrum für Polar-und Meeresforschung", "AWI", "Stiftung Alfred-Wegener-Institut für Polar-und Meeresforschung in der Helmholtz-Gemeinschaft", "Hermann-von-Helmholtz-Gemeinschaft Deutscher Forschungszentren. Alfred-Wegener-Institut", "Alfred Wegener Institute", "Alfred Wegener Institute for Polar and Marine Research", "Wegener Institute", "Helmholtz Centre for Polar and Marine Research", "Hermann-von-Helmholtz-Gemeinschaft Deutscher Forschungszentren. Alfred Wegener Institute" ],
+  "dateOfEstablishment" : [ "2012" ],
+  "placeOfBusiness" : [ {
+    "@id" : "https://d-nb.info/gnd/4008144-8",
+    "preferredName" : "Bremerhaven"
+  } ],
+  "associatedPlace" : [ {
+    "@id" : "https://d-nb.info/gnd/4008135-7",
+    "preferredName" : "Bremen"
+  } ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XA-DE-HB",
+    "preferredName" : "Bremen"
+  } ],
+  "isA" : [ {
+    "@id" : "https://d-nb.info/gnd/4017909-6",
+    "preferredName" : "Forschungseinrichtung"
+  } ],
+  "topic" : [ {
+    "@id" : "https://d-nb.info/gnd/4200347-7",
+    "preferredName" : "Polarforschung"
+  }, {
+    "@id" : "https://d-nb.info/gnd/4074685-9",
+    "preferredName" : "Meereskunde"
+  } ],
+  "biographicalOrHistoricalInformation" : "Zum Forschungszentrum gehören Forschungsstelle Potsdam, Biologische Anstalt Helgoland, Wattenmeerstation Sylt",
+  "predecessor" : [ {
+    "@id" : "https://d-nb.info/gnd/2087862-X",
+    "preferredName" : "Alfred-Wegener-Institut für Polar-und Meeresforschung"
+  } ],
+  "relatedOrganisation" : [ {
+    "@id" : "https://d-nb.info/gnd/5165524-X",
+    "preferredName" : "Hermann-von-Helmholtz-Gemeinschaft Deutscher Forschungszentren"
+  } ],
+  "homepage" : [ "https://www.awi.de" ],
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/1036865932/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "https://isni.org/isni/0000000110337684",
+    "collection" : {
+      "abbr" : "ISNI",
+      "name" : "International Standard Name Identifier (ISNI)",
+      "publisher" : "International Standard Name Identifier (ISNI)",
+      "icon" : "https://www.isni.org/sites/default/files/isni_new_favicon.ico"
+    }
+  }, {
+    "@id" : "http://catalogue.bnf.fr/ark:/12148/cb170111047",
+    "collection" : {
+      "abbr" : "BNF",
+      "name" : "Bibliothèque nationale de France",
+      "publisher" : "Bibliothèque nationale de France",
+      "icon" : "https://www.bnf.fr/themes/custom/bnfsi/favicon.ico"
+    }
+  }, {
+    "@id" : "https://de.wikipedia.org/wiki/Alfred-Wegener-Institut",
+    "collection" : {
+      "abbr" : "dewiki",
+      "name" : "Wikipedia (Deutsch)",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://de.wikipedia.org/static/favicon/wikipedia.ico"
+    }
+  }, {
+    "@id" : "https://en.wikipedia.org/wiki/Alfred_Wegener_Institute_for_Polar_and_Marine_Research",
+    "collection" : {
+      "abbr" : "enwiki",
+      "name" : "Wikipedia (English)",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://en.wikipedia.org/static/favicon/wikipedia.ico"
+    }
+  }, {
+    "@id" : "https://www.deutsche-digitale-bibliothek.de/organization/gnd/1036865932",
+    "collection" : {
+      "abbr" : "DDB",
+      "name" : "Deutsche Digitale Bibliothek",
+      "publisher" : "Deutsche Digitale Bibliothek",
+      "icon" : "https://www.deutsche-digitale-bibliothek.de/favicon.ico"
+    }
+  }, {
+    "@id" : "http://id.loc.gov/rwo/agents/nr88011018",
+    "collection" : {
+      "abbr" : "LC",
+      "name" : "NACO Authority File",
+      "publisher" : "Library of Congress",
+      "icon" : "https://www.loc.gov/favicon.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/128510229",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "https://isni.org/isni/0000000110337684",
+    "collection" : {
+      "abbr" : "ISNI",
+      "name" : "International Standard Name Identifier (ISNI)",
+      "publisher" : "International Standard Name Identifier (ISNI)",
+      "icon" : "https://www.isni.org/sites/default/files/isni_new_favicon.ico"
+    }
+  } ]
+}

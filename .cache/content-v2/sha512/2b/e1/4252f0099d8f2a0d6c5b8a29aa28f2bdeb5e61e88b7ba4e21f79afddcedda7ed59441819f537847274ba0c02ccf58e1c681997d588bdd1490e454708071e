@@ -1,0 +1,67 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "organisation",
+  "@id" : "https://d-nb.info/gnd/4074038-9",
+  "describedBy" : {
+    "valid" : "2026-10-19T08:01:57Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/4074038-9"
+  },
+  "preferredName" : "Kloster Sankt Salvator und Bonifatius Fulda",
+  "variantName" : [ "Reichsabtei Fulda", "Sanctus Bonifacius Fulda", "Stift Sankt Salvator und Bonifatius Fulda", "Reichskloster Fulda", "Benediktinerkloster Sankt Salvator und Bonifatius Fulda", "Benediktinerkloster Fulda", "Kloster des Bonifatius Fulda", "Fulda, Benediktinerkloster", "Conventus Fuldensis ad St. Salvatorem", "Conventus Fuldensis ad Sanctum Salvatorem" ],
+  "dateOfEstablishment" : [ "744" ],
+  "dateOfTermination" : [ "1803" ],
+  "placeOfBusiness" : [ {
+    "@id" : "https://d-nb.info/gnd/4018859-0",
+    "preferredName" : "Fulda"
+  } ],
+  "associatedPlace" : [ {
+    "@id" : "https://d-nb.info/gnd/4024729-6",
+    "preferredName" : "Hessen"
+  }, {
+    "@id" : "https://d-nb.info/gnd/4086566-6",
+    "preferredName" : "Hochstift Fulda"
+  } ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XA-DE-HE",
+    "preferredName" : "Hessen"
+  } ],
+  "isA" : [ {
+    "@id" : "https://d-nb.info/gnd/4199693-8",
+    "preferredName" : "Benediktinerkloster"
+  } ],
+  "biographicalOrHistoricalInformation" : "seit 765 Reichsabtei",
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/4074038-9/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "https://www.deutsche-digitale-bibliothek.de/organization/gnd/4074038-9",
+    "collection" : {
+      "abbr" : "DDB",
+      "name" : "Deutsche Digitale Bibliothek",
+      "publisher" : "Deutsche Digitale Bibliothek",
+      "icon" : "https://www.deutsche-digitale-bibliothek.de/favicon.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/237710601",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q661240",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  } ]
+}

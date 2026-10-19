@@ -1,0 +1,133 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "organisation",
+  "@id" : "https://d-nb.info/gnd/10194361-1",
+  "describedBy" : {
+    "valid" : "2026-10-19T08:02:13Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/10194361-1"
+  },
+  "preferredName" : "HelmholtzZentrum München",
+  "variantName" : [ "Helmholtz-Zentrum München", "Helmholtz Zentrum München", "Deutsches Forschungszentrum für Gesundheit und Umwelt", "Forschungszentrum für Gesundheit und Umwelt (Deutschland)", "German Research Center for Environmental Health", "Research Center for Environmental Health (Deutschland)", "Hermann-von-Helmholtz-Gemeinschaft Deutscher Forschungszentren. HelmholtzZentrum München", "Helmholtz Zentrum München -Deutsches Forschungszentrum für Gesundheit und Umwelt (GmbH)", "Helmholtz Munich" ],
+  "dateOfEstablishment" : [ "2008" ],
+  "placeOfBusiness" : [ {
+    "@id" : "https://d-nb.info/gnd/4115374-1",
+    "preferredName" : "Oberschleißheim-Neuherberg"
+  } ],
+  "associatedPlace" : [ {
+    "@id" : "https://d-nb.info/gnd/4005044-0",
+    "preferredName" : "Bayern"
+  } ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XA-DE-BY",
+    "preferredName" : "Bayern"
+  } ],
+  "isA" : [ {
+    "@id" : "https://d-nb.info/gnd/4017909-6",
+    "preferredName" : "Forschungseinrichtung"
+  } ],
+  "topic" : [ {
+    "@id" : "https://d-nb.info/gnd/4121810-3",
+    "preferredName" : "Umweltforschung"
+  } ],
+  "predecessor" : [ {
+    "@id" : "https://d-nb.info/gnd/5032879-7",
+    "preferredName" : "GSF-Forschungszentrum für Umwelt und Gesundheit"
+  } ],
+  "isPartOf" : [ {
+    "@id" : "https://d-nb.info/gnd/5165524-X",
+    "preferredName" : "Hermann-von-Helmholtz-Gemeinschaft Deutscher Forschungszentren"
+  } ],
+  "homepage" : [ "http://www.helmholtz-muenchen.de" ],
+  "depiction" : {
+    "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Helmholtz%20Munich%20Logo.jpg",
+    "publisher" : "Wikimedia Commons",
+    "copyrighted" : "true",
+    "creator" : [ "Ako helmholtz" ],
+    "creditText" : [ "Own work" ],
+    "license" : [ {
+      "@id" : "https://creativecommons.org/licenses/by-sa/4.0",
+      "abbr" : "CC BY-SA 4.0",
+      "name" : "Creative Commons Attribution-Share Alike 4.0",
+      "attributionRequired" : "true",
+      "restrictions" : ""
+    } ],
+    "url" : "https://commons.wikimedia.org/wiki/File:Helmholtz%20Munich%20Logo.jpg?uselang=en",
+    "thumbnail" : {
+      "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Helmholtz%20Munich%20Logo.jpg?width=270"
+    }
+  },
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/10194361-1/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "https://isni.org/isni/000000008720636X",
+    "collection" : {
+      "abbr" : "ISNI",
+      "name" : "International Standard Name Identifier (ISNI)",
+      "publisher" : "International Standard Name Identifier (ISNI)",
+      "icon" : "https://www.isni.org/sites/default/files/isni_new_favicon.ico"
+    }
+  }, {
+    "@id" : "https://de.wikipedia.org/wiki/Helmholtz_Zentrum_M%C3%BCnchen",
+    "collection" : {
+      "abbr" : "dewiki",
+      "name" : "Wikipedia (Deutsch)",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://de.wikipedia.org/static/favicon/wikipedia.ico"
+    }
+  }, {
+    "@id" : "https://en.wikipedia.org/wiki/Helmholtz_Zentrum_M%C3%BCnchen",
+    "collection" : {
+      "abbr" : "enwiki",
+      "name" : "Wikipedia (English)",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://en.wikipedia.org/static/favicon/wikipedia.ico"
+    }
+  }, {
+    "@id" : "https://www.deutsche-digitale-bibliothek.de/organization/gnd/10194361-1",
+    "collection" : {
+      "abbr" : "DDB",
+      "name" : "Deutsche Digitale Bibliothek",
+      "publisher" : "Deutsche Digitale Bibliothek",
+      "icon" : "https://www.deutsche-digitale-bibliothek.de/favicon.ico"
+    }
+  }, {
+    "@id" : "http://id.loc.gov/rwo/agents/nb2009022806",
+    "collection" : {
+      "abbr" : "LC",
+      "name" : "NACO Authority File",
+      "publisher" : "Library of Congress",
+      "icon" : "https://www.loc.gov/favicon.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/143059047",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q878592",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  }, {
+    "@id" : "https://isni.org/isni/000000008720636X",
+    "collection" : {
+      "abbr" : "ISNI",
+      "name" : "International Standard Name Identifier (ISNI)",
+      "publisher" : "International Standard Name Identifier (ISNI)",
+      "icon" : "https://www.isni.org/sites/default/files/isni_new_favicon.ico"
+    }
+  } ]
+}

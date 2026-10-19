@@ -1,0 +1,45 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "place",
+  "@id" : "https://d-nb.info/gnd/4230778-8",
+  "describedBy" : {
+    "valid" : "2026-10-19T08:01:14Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/4230778-8"
+  },
+  "preferredName" : "Charism",
+  "variantName" : [ "Chorezm", "Choresm", "Chwaresm", "Chwarism", "Choresmien", "Chorasmien", "Khanat Chiwa", "Khorezm", "Hwārizm", "Ḫwārazm", "Khwarezm", "Xorazm", "Chorasmia", "خوارزم" ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XB-UZ",
+    "preferredName" : "Usbekistan"
+  }, {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XB-IR",
+    "preferredName" : "Iran"
+  } ],
+  "biographicalOrHistoricalInformation" : "Zentralasiatisches Reich, das schon in der Antike eine bedeutende Rolle spielte",
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/4230778-8/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/243517042",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q182647",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  } ]
+}

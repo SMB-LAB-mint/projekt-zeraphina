@@ -1,0 +1,68 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "place",
+  "@id" : "https://d-nb.info/gnd/6075739-5",
+  "describedBy" : {
+    "valid" : "2026-10-19T08:02:03Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/6075739-5"
+  },
+  "preferredName" : "Türkistan",
+  "variantName" : [ "Turkestan", "Turkistan", "Hazrat-e Turkestan", "Yasi" ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XB-KZ",
+    "preferredName" : "Kasachstan"
+  } ],
+  "biographicalOrHistoricalInformation" : "Im 19. Jahrhundert \"Teil des Generalgouvernements Turkestan ...gehörte zur Verwaltungseinheit Syrdarja. ...Mit dem Zusammenbruch des Russischen Reiches (1917/18) war die Stadt Teil der kurzlebigen Autonomen SSR Turkestan, bevor sie 1924 in das Kasak-Kirgisische Gebiet und ab 1936 in die neu gegründete SSR Kasachstan eingegliedert wurde. ... Die Stadt ist heute allgemein als Türkistan (Land der Türken) bekannt, gegründet wurde sie jedoch unter dem Namen Yasi. Die Bezeichnung Hazrat-e Turkestan bedeutet Heilige Stadt Turkestans ; Seit dem 19. Juni 2018 ist Türkistan Hauptstadt und Namensgeberin des gleichnamigen Gebiets, das vorher „Südkasachstan“ hieß und Schymkent als Hauptstadt hatte",
+  "depiction" : {
+    "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Turk22.jpg",
+    "publisher" : "Wikimedia Commons",
+    "copyrighted" : "true",
+    "creator" : [ "User Otebig on en.wikipedia" ],
+    "creditText" : [ "created by Otebig" ],
+    "license" : [ {
+      "@id" : "http://creativecommons.org/licenses/by-sa/3.0/",
+      "abbr" : "CC BY-SA 3.0",
+      "name" : "Creative Commons Attribution-Share Alike 3.0",
+      "attributionRequired" : "true",
+      "restrictions" : ""
+    } ],
+    "url" : "https://commons.wikimedia.org/wiki/File:Turk22.jpg?uselang=en",
+    "thumbnail" : {
+      "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Turk22.jpg?width=270"
+    }
+  },
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/6075739-5/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "https://en.wikipedia.org/wiki/Turkistan",
+    "collection" : {
+      "abbr" : "enwiki",
+      "name" : "Wikipedia (English)",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://en.wikipedia.org/static/favicon/wikipedia.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/159319247",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q848638",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  } ]
+}

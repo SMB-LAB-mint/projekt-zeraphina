@@ -1,0 +1,78 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "place",
+  "@id" : "https://d-nb.info/gnd/4028586-8",
+  "describedBy" : {
+    "valid" : "2026-10-19T07:47:22Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/4028586-8"
+  },
+  "location" : {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ "35.216329", "31.769040" ]
+    }
+  },
+  "preferredName" : "Jerusalem",
+  "variantName" : [ "Aelia Capitolina", "Hierosolyma", "Hierusalem", "Jeruschalajim", "Jerūšālajīm", "al-Jerūšālajīm", "Ierusalim", "Yerûšālayim", "Yerushalayim", "Gerusalemme", "Erowsaġêm", "Ūrušalīm", "Jerusalén", "Jeruzalem (Jerusalem)", "Qudüs", "Kudüs", "al-Quds", "al-Quds", "Al-Quds As-̌Sǎrif̄", "Elkuds", "El-Ḳuds", "el-Kudüs", "Kudüs", "Bait al-Maqdis", "Bayt al-Maqdis", "Beytülmakdis", "Yerušalayim", "بيت المقدس", "القدس", "Jerusalem", "Jerusalem", "ירושלים", "ال قدس" ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XB-IL",
+    "preferredName" : "Israel"
+  } ],
+  "associatedPlace" : [ {
+    "@id" : "https://d-nb.info/gnd/5210105-8",
+    "preferredName" : "al-Quds (1948 -1967)"
+  } ],
+  "depiction" : {
+    "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Dome%20of%20the%20Rock%20seen%20from%20the%20Mount%20of%20Olives%20%2812395649153%29%20%28cropped%29.jpg",
+    "publisher" : "Wikimedia Commons",
+    "copyrighted" : "true",
+    "creator" : [ "askii" ],
+    "creditText" : [ "Dome of the Rock seen from the Mount of Olives" ],
+    "license" : [ {
+      "@id" : "https://creativecommons.org/licenses/by-sa/2.0",
+      "abbr" : "CC BY-SA 2.0",
+      "name" : "Creative Commons Attribution-Share Alike 2.0",
+      "attributionRequired" : "true",
+      "restrictions" : ""
+    } ],
+    "url" : "https://commons.wikimedia.org/wiki/File:Dome%20of%20the%20Rock%20seen%20from%20the%20Mount%20of%20Olives%20%2812395649153%29%20%28cropped%29.jpg?uselang=en",
+    "thumbnail" : {
+      "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Dome%20of%20the%20Rock%20seen%20from%20the%20Mount%20of%20Olives%20%2812395649153%29%20%28cropped%29.jpg?width=270"
+    }
+  },
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/4028586-8/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "https://sws.geonames.org/281184",
+    "collection" : {
+      "abbr" : "geonames",
+      "name" : "GeoNames",
+      "publisher" : "GeoNames",
+      "icon" : "https://www.geonames.org/geonames.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/23147121724526391653",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q1218",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  } ]
+}

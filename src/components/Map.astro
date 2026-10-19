@@ -30,7 +30,7 @@ const props = Astro.props;
 	import { Map, setWorkerUrl, type LngLatLike } from "maplibre-gl";
 	import "maplibre-gl/dist/maplibre-gl.css";
 	import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url";
-	import { commonNameToID } from "../nameHandling";
+	import { commonNameToID } from "../content/nameHandling";
 
 	setWorkerUrl(workerUrl);
 
@@ -65,7 +65,7 @@ const props = Astro.props;
 			type: "symbol",
 			source: "test",
 			layout: {
-				"text-field": ["get", "name"],
+				"text-field": ["get", "label"],
 				"text-font": ["MI Grotesk"],
 				"text-offset": [0, -1.5],
 				"text-anchor": "top",
