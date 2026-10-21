@@ -1,0 +1,14 @@
+---
+interface Props {
+	caption?: string | HTMLElement;
+}
+
+const props = Astro.props;
+---
+
+<figure class="md:max-w-96">
+	<slot />
+	{props.caption ? (
+		<figcaption class="text-sm">{props.caption}</figcaption>
+	) : null}
+</figure>

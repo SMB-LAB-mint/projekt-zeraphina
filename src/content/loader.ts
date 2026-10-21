@@ -16,7 +16,7 @@ export function gelehrteLoader() {
 		load: async ({ config, store, logger, watcher }) => {
 			const sheet = await loadSheet(
 				"1wOtVYqerMXV6lofngYYXtOWv8YN5Hn_n9FXsOvs6W9U",
-				"A1:AA60"
+				"A1:AC60"
 			);
 			const row0: any = sheet![0];
 			store.clear();
@@ -24,8 +24,8 @@ export function gelehrteLoader() {
 			for (let i = 1; i < sheet!.length; i++) {
 				let row_raw: any = sheet![i];
 
-				// @ts-ignore
 				const row = Object.assign(
+					// @ts-ignore
 					...row0.map((k, i) => ({ [k]: row_raw[i] ? row_raw[i] : "" })),
 				);
 
@@ -43,7 +43,7 @@ export function gelehrteLoader() {
 						latinName: row["Name (latinisiert)"],
 						arabicName: row["Name (arabisch, langform, Umschrift)"],
 						gndId: id.startsWith("GND:") ? id.replace("GND:", "") : null,
-						wdId: id.startsWith("WD:") ? id.replace("GND:", "") : null,
+						wdId: id.startsWith("WD:") ? id.replace("WD:", "") : null,
 						lifeInfo: {
 							birthDate: row["Geburtsdatum"],
 							birthPlace: row["Geburtsort"],
@@ -120,8 +120,8 @@ export function orteLoader() {
 				"1HRmAVE7p1ZytdiEesXuSxhEgCJO98je_7ZMFiuXILA4",
 				"A1:U300"
 			);
-			const row0: any = sheet![0];
 
+			const row0: any = sheet![0];
 			store.clear();
 
 			for (let i = 1; i < sheet!.length; i++) {
@@ -213,6 +213,48 @@ export function orteLoader() {
 			herstellungstechniken: z.string().optional(),
 			grabungen: z.string().optional(),
 			misc: z.string().optional(),
+		}),
+	} satisfies Loader;
+}
+
+export function glossarLoader() {
+	return {
+		name: "glossar-loader",
+		load: async ({ config, store, logger, watcher }) => {
+			const sheet = await loadSheet(
+				"115A-JeUujpEqYscmYoWE5bKSIziOc6v43zyKWiAKLrk",
+				"A1:B200"
+			);
+			const row0: any = sheet![0];
+			store.clear();
+
+			for (let i = 1; i < sheet!.length; i++) {
+				let row_raw: any = sheet![i];
+
+				const row = Object.assign(
+					// @ts-ignore
+					...row0.map((k, i) => ({ [k]: row_raw[i] ? row_raw[i] : "" })),
+				);
+
+				const id: string = row["ID"];
+				if (!id) {
+					logger.error(`Could not assign an ID to row ${i + 1}: ${row_raw.length} keys found`)
+					continue;
+				}
+
+				store.set({
+					id: commonNameToID(row["Name (bekannte Form)"]),
+					data: {
+						term: row["Begriff"],
+						explanation: row["Erklärung"]
+					},
+				});
+			}
+		},
+
+		schema: z.object({
+			term: z.string().nonoptional(),
+			explanation: z.string().nonoptional()
 		}),
 	} satisfies Loader;
 }

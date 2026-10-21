@@ -1,18 +1,28 @@
 ---
 import { getCollection } from "astro:content";
+import { commonNameToID } from "../../../content/nameHandling";
 
 export async function getStaticPaths() {
-	const gelehrte = await getCollection("gelehrte");
-
-	return gelehrte
+	const gelehrte = (await getCollection("gelehrte"))
 		.filter((g) => g.data.gndId)
 		.map((gelehrter) => ({
 			params: { resolver: "gnd", id: gelehrter.data.gndId },
-			props: { gelehrter },
+			props: {
+				path: `/gelehrte/${commonNameToID(gelehrter.data.commonName)}`,
+			},
 		}));
+
+	const orte = (await getCollection("orte"))
+		.filter((o) => o.data.id)
+		.map((ort) => ({
+			params: { resolver: "gnd", id: ort.data.id },
+			props: { path: `/orte/${commonNameToID(ort.data.name)}` },
+		}));
+
+	return [...gelehrte, ...orte];
 }
 // 2. For your template, you can get the entry directly from the prop
-const { gelehrter } = Astro.props;
+const { path } = Astro.props;
 
-return Astro.redirect(`/gelehrte/${gelehrter.id}`, 301);
+return Astro.redirect(path, 301);
 ---

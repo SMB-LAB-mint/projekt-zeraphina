@@ -1,7 +1,9 @@
 import { getCollection } from "astro:content";
 export async function GET() {
 	const orte = await getCollection("orte");
-	const features = orte.map((ort) => {return {
+	const features = orte.filter((ort) => {
+		return !(ort.data.coords.every((n) => n == 0))
+	}).map((ort) => {return {
 		type: "Feature",
 		properties: { name: ort.id, label: ort.data.name  },
 		geometry: {

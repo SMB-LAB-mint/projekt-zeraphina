@@ -4,10 +4,11 @@ import APLogo from "../assets/AP-logo.png?url";
 import BKMLogo from "../assets/BKM.svg?url";
 ---
 
-<div class="bg-gray-800 lg:grid lg:grid-cols-4 flex flex-col items-start w-full p-2 gap-5 lg:items-center">
+<div class="bg-gray-800 lg:grid lg:grid-cols-4 flex flex-col items-start w-full p-2 gap-5 lg:items-center print:hidden *:max-h-36">
 	<a
 		class="block text-white"
 		href="https://www.smb.museum/museen-einrichtungen/museum-fuer-islamische-kunst/home/"
+		target="_blank"
 	>
 		<img src={SMBLogo} alt="Logo der staatliche Museen zu Berlin" />
 	</a>
@@ -15,6 +16,7 @@ import BKMLogo from "../assets/BKM.svg?url";
 	<a
 		href="https://alwaleedphilanthropies.org/en"
 		class="block text-white m-4"
+		target="_blank"
 	>
 		<img
 			src={APLogo}
@@ -23,7 +25,11 @@ import BKMLogo from "../assets/BKM.svg?url";
 		/>
 	</a>
 
-	<a href="https://kulturstaatsminister.de/" class="block text-white m-4">
+	<a
+		href="https://kulturstaatsminister.de/"
+		class="block text-white m-4"
+		target="_blank"
+	>
 		<img
 			src={BKMLogo}
 			alt="Logo des Beauftragten der Bundesregierung für Kultur und Medien"

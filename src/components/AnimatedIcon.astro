@@ -1,0 +1,18 @@
+---
+interface Props {
+	alt?: string;
+	static: string;
+	animated: string;
+}
+
+const props = Astro.props;
+---
+
+<div class="w-15 mr-4">
+	<img
+		class="hover:opacity-0 absolute w-14 bg-white border-white"
+		src={props.static}
+		alt={props.alt ?? ""}
+	/>
+	<img class="w-13" src={props.animated} alt={props.alt ?? ""} />
+</div>

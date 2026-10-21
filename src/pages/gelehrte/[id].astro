@@ -7,16 +7,18 @@ import { escapeIDs } from "../../content/linking";
 
 // 1. Generate a new path for every collection entry
 export async function getStaticPaths() {
-	const posts = await getCollection("gelehrte");
-	return posts.map((gelehrter) => ({
+	const gelehrte = await getCollection("gelehrte");
+	return gelehrte.map((gelehrter) => ({
 		params: { id: gelehrter.id },
 		props: { gelehrter },
 	}));
 }
+
 // 2. For your template, you can get the entry directly from the prop
 const { gelehrter } = Astro.props;
-
 const data = gelehrter.data;
+
+console.log(await escapeIDs(data.places.join(",")));
 ---
 
 <style is:global>
@@ -29,13 +31,13 @@ const data = gelehrter.data;
 
 <GelehrterLayout>
 	<main vocab="https://schema.org" typeof="Person">
-		<h1 class="font-sans font-normal">
+		<h2 class="font-sans font-normal" property="name">
 			{[data.arabicName, data.commonName]
 				.filter((s) => {
 					return s!.trim() != "";
 				})
 				.join(": ")}
-		</h1>
+		</h2>
 
 		<ol>
 			<li>
@@ -49,7 +51,11 @@ const data = gelehrter.data;
 				</OptionalProperty>
 
 				<OptionalProperty key=" in" RDFa="birthPlace">
-					{data.lifeInfo.birthPlace}
+					<Fragment
+						set:html={await escapeIDs(
+							data.lifeInfo.birthPlace ?? "",
+						)}
+					/>
 				</OptionalProperty>
 
 				<span> </span>
@@ -59,12 +65,18 @@ const data = gelehrter.data;
 				</OptionalProperty>
 
 				<OptionalProperty key=" in" RDFa="deathPlace">
-					{data.lifeInfo.deathPlace}
+					<Fragment
+						set:html={await escapeIDs(
+							data.lifeInfo.deathPlace ?? "",
+						)}
+					/>
 				</OptionalProperty>
 			</li>
 			<li>
 				<OptionalProperty key="Orte">
-					{data.places.join(", ")}
+					<Fragment
+						set:html={await escapeIDs(data.places.join(","))}
+					/>
 				</OptionalProperty>
 			</li>
 			<li>
@@ -122,7 +134,7 @@ const data = gelehrter.data;
 			<li>
 				<OptionalProperty key="Einfluss">
 					<Fragment
-						set:html={escapeIDs(data.influenceOn.join(", "))}
+						set:html={await escapeIDs(data.influenceOn.join(", "))}
 					/>
 				</OptionalProperty>
 			</li>
@@ -130,7 +142,7 @@ const data = gelehrter.data;
 			<li>
 				<OptionalProperty key="Beeinflusst durch">
 					<Fragment
-						set:html={escapeIDs(data.influencedBy.join(", "))}
+						set:html={await escapeIDs(data.influencedBy.join(", "))}
 					/>
 				</OptionalProperty>
 			</li>
@@ -138,8 +150,16 @@ const data = gelehrter.data;
 			<li>
 				<OptionalProperty key="Zeitgleich mit">
 					<Fragment
-						set:html={escapeIDs(data.contemporaries.join(","))}
+						set:html={await escapeIDs(
+							data.contemporaries.join(","),
+						)}
 					/>
+				</OptionalProperty>
+			</li>
+
+			<li>
+				<OptionalProperty key="Bedeutende Werke">
+					{data.works.join(",")}
 				</OptionalProperty>
 			</li>
 
@@ -151,6 +171,7 @@ const data = gelehrter.data;
 						data.gndId?.replace("GND:", "")
 					}
 					rel="nofollow"
+					target="_blank"
 				>
 					&RightArrow;{data.commonName} im Katalog der Deutschen
 					Nationalbibliothek
@@ -163,6 +184,7 @@ const data = gelehrter.data;
 						"/relations"
 					}
 					rel="nofollow"
+					target="_blank"
 				>
 					&RightArrow;{data.commonName} im GND-Explorer
 				</a>

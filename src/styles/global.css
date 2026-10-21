@@ -64,7 +64,6 @@
 	--color-technik: #1cef38;
 	--color-geschichte: #fd5533;
 
-
 	--color-gelehrte: #f977db;
 	--color-orte: #efaa21;
 	--color-themenfelder: #2196ef;
@@ -93,5 +92,11 @@ html {
 	h2 {
 		font-size: var(--text-2xl);
 		font-weight: bold;
+	}
+
+	h3 {
+		font-size: var(--text-xl);
+		font-weight: bold;
+		margin: 1em 0;
 	}
 }

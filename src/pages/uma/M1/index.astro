@@ -1,0 +1,150 @@
+---
+import Layout from "../../../layouts/Layout.astro";
+import Figure from "../../../components/Figure.astro";
+import img_astrolabium from "./astrolabium.jpg?url";
+import img_beschlag from "./beschlag.jpg?url";
+---
+
+<Layout>
+	<main class="p-3 md:px-20 lg:px-40">
+		<h1>M1: Metalle</h1>
+		<p>
+			Lorem ipsum dolor, sit amet consectetur adipisicing elit. Libero
+			necessitatibus impedit nam, quo veritatis quia vel id, voluptates
+			minima, velit repudiandae laudantium! Ullam labore quasi reiciendis
+			praesentium ab rem nam?
+		</p>
+		<hr />
+
+		<h2 class="my-3">Geschichten</h2>
+
+		<details open>
+			<summary class="text-xl font-bold">
+				Alles Gold, was glänzt? &ndash; Legierungen im Museum
+			</summary>
+			<article>
+				<i>
+					<p>
+						Schau dir mal die beiden Objekte aus dem Museum für
+						islamische Kunst an! Was denkst du, aus welchen Material
+						sie gefertigt wurden?
+					</p>
+					<br />
+					<div class="flex md:flex-row flex-col w-full justify-center gap-3">
+						<Figure caption="Abbildung 1: Astrolabium, 1119-1120, Kupferlegierung, gegossen, graviert, ziseliert, Ident. Nr.: MIK I 1611">
+							<img src={img_astrolabium} width="390px" />
+						</Figure>
+
+						<Figure caption="Abbildung 2: Beschlag, 836-892, Kupferlegierung, gegossen, Samarra (Irak),  Ident. Nr.: Sam 860">
+							<img src={img_beschlag} width="370px" />
+						</Figure>
+					</div>
+
+					<br />
+					<p>
+						Gut, wir haben einen Tipp für euch: Was glänzt, ist in
+						seiner Form nur bei hohen Temperaturen veränderbar und
+						kann Wärme gut leiten?
+					</p>
+
+					<p>Richtig, Metalle!</p>
+				</i>
+				<p>
+					Kannst du dir vorstellen, dass ihre Zusammensetzung gar
+					nicht so unterschiedlich ist?
+				</p>
+				<p>
+					Das Astrolabium aus dem 12. Jahrhundert sieht im ersten
+					Moment so aus, als wäre es aus Gold gearbeitet worden. Der
+					Beschlag hat hingegen an der Oberfläche einen leicht
+					rötlichen Schimmer. Ihr denkt euch: Das ist doch Kupfer –
+					sieht man doch! Tatsächlich bestehen beide Objekte aus einer
+					sogenannten Kupferlegierung.
+				</p>
+				<h3>Gold &ndash; überall?</h3>
+				<p>
+					Überleg mal, warum nutzte man Legierungen, wenn man die
+					Objekte auch hätte aus Gold herstellen können?
+				</p>
+				<p>
+					Zum einen gab es auch schon früher nur wenige Goldvorkommen.
+					Das Reinmetall Gold wurde nicht einfach so gefunden. Man
+					musste danach suchen. Zudem war ein Metall wie Gold der
+					höheren Elite oder Menschen, die es sich leisten konnten,
+					vorbehalten.
+				</p>
+				<p>
+					Das Astrolabium ist zudem ein Objekt mit einer Funktion.
+					Stell dir vor, dieses Astrolabium wäre verloren gegangen.
+					Das wäre doppelt ärgerlich.
+				</p>
+				<h3>Legierungen und ihre physikalischen Eigenschaften</h3>
+				<p>
+					Als Legierungen werden Mischungen aus mindestens zwei
+					Metallen bezeichnet. Sie werden hauptsächlich verwendet, um
+					die physikalischen Eigenschaften eines Metalls zu verbessern
+					oder zu verändern. Sie weisen unter anderem eine erhöhte
+					Festigkeit, Härte und Korrosionsbeständigkeit auf. Eine hohe
+					oder niedrige Korrosionsbeständigkeit bedeutet in diesem
+					Zusammenhang, dass sich die Oberfläche nicht verändert, wenn
+					das Objekt zum Beispiel mit viel Regen (Wasser), hoher
+					Luftfeuchtigkeit oder dem Sauerstoff aus der Umgebungsluft
+					in Kontakt kommt.
+				</p>
+				<p>
+					Du kannst dir das so vorstellen: Deine Haut an den Händen
+					ist ja relativ robust, doch wenn du zwei Stunden in der
+					Badewanne verbringst, wird sie an den Fingern sehr weich und
+					runzelig. Metalle werden nicht weich, aber ihre Oberfläche
+					kann sich verändern.
+				</p>
+				<h3>Wusstest du?</h3>
+				<p>
+					Die ältesten bekannten Legierungen sind Kupferlegierungen
+					wie Bronze (Cu + Sn &gt; Kupfer + Zinn) und Messing (Cu + Zn
+					&gt; Kupfer + Zink).
+				</p>
+				<p>
+					Dabei ist Bronze eine Mischung aus Kupfer und Zinn und
+					Messing eine Mischung aus Kupfer und Zink. Je nach Anteilen
+					von Zinn bzw. Zink variieren die Eigenschaften der
+					jeweiligen Legierung. Zinn ist auch ein Metall! Mega cool!
+					Zinnbronzen werden vermutlich seit etwa 3.000 v. Chr.
+					gezielt hergestellt. Sie haben ihren Ursprung in
+					Vorderasien, verbreiteten sich aber schnell bis nach
+					Westeuropa. Aufgrund der hohen Verfügbarkeit von Kupfer,
+					seiner leichten Verarbeitbarkeit und seiner guten
+					mechanischen Eigenschaften haben sich Kupferlegierungen über
+					lange Zeit als Werkstoff für Waffen, Alltagsgegenstände
+					sowie Kunstgegenstände durchgesetzt.
+				</p>
+			</article>
+		</details>
+
+		<details>
+			<summary class="text-xl font-bold">
+				Patina &ndash; Grüner wird es nicht!
+			</summary>
+			<article>
+				Oh, warum ist das Objekt aus der Sammlung aus dem Museum für
+				Islamische Kunst so grün? Ist das kaputt, oder was? Nein, kaputt
+				ist das Objekt nicht. Man nennt dieses physikalische Phänomen
+				auch Korrosionsschicht! Moment mal! Die Verfärbung des
+				Museumsobjekts kommt dir vielleicht doch bekannt vor, oder?
+				Achte mal darauf, wenn du draußen unterwegs bist. Auf der
+				Museumsinsel sind Figuren aus Bronze im Garten vor der Alten
+				Nationalgalerie zu finden. Manchmal sind solche Figuren leicht
+				grün angelaufen. Überleg mal wie lange es ungefähr braucht, bis
+				sich ein Metall mit Kupfer verfärbt? Als kleine Hilfe haben wir
+				dir mal eine Übersicht mitgebracht. Schau sie dir doch mal
+				genauer an! Unsere kleine Fabelfigur, auch Skulptur genannt,
+				stellt eine hockende Sphinx dar und stammt aus dem Iran. Die
+				Forschenden bei uns im Haus denken, dass die Figur schon sehr
+				alt ist: 13. Jahrhundert - also etwa 800 Jahre! Eins haben alle
+				diese alten Metallfunde, Statuen und Dächer gemeinsam: Sie sind
+				aus Kupfer oder Kupferlegierungen, insbesondere Bronze. Das
+				erkennt man an der Verfärbung!
+			</article>
+		</details>
+	</main>
+</Layout>

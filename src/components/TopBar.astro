@@ -4,7 +4,7 @@ import SMBLogo from "../assets/SMB_ISL_Logo_sm.avif?url";
 const url = Astro.url.pathname;
 
 let accent;
-if (url.startsWith("/themenfelder")) {
+if (url.startsWith("/uma")) {
 	accent = "var(--color-themenfelder)";
 } else if (url.startsWith("/gelehrte")) {
 	accent = "var(--color-gelehrte)";
@@ -36,6 +36,7 @@ if (url.startsWith("/themenfelder")) {
 	<a
 		href="https://www.smb.museum/museen-einrichtungen/museum-fuer-islamische-kunst/home/"
 		class="not-md:hidden w-full"
+		target="_blank"
 	>
 		<img
 			src={SMBLogo}

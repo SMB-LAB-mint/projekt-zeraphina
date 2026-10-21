@@ -1,12 +1,18 @@
 ---
+import illustration from "../assets/tiere_404_illustration.png?url";
 import Layout from "../layouts/Layout.astro";
 ---
 
 <Layout>
-	<main class="w-full h-full flex flex-col items-center justify-center">
-		<h1>Nicht gefunden</h1>
+	<main class="w-full h-full flex flex-col items-center justify-center text-center p-5">
+		<h1>
+			<span class="text-6xl">404</span>
+			<br />
+			Die Seite wurde leider nicht gefunden...
+		</h1>
+		<img src={illustration} role="complementary" class="md:w-[30dvw]" />
 		<a href="/" class="text-2xl font-mi-grotesk font-bold">
-			&RightArrow;Home
+			&RightArrow;Zur Startseite
 		</a>
 	</main>
 </Layout>

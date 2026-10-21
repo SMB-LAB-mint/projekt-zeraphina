@@ -2,10 +2,24 @@
 import Layout from "../layouts/Layout.astro";
 import Map from "../components/Map.astro";
 import BigButton from "../components/BigButton.astro";
-import icon_scroll from "../assets/icons/fi-scroll.png?url";
-import icon_world from "../assets/icons/fi-world.png?url";
-import icon_timeline from "../assets/icons/fi-timeline.png?url";
-import icon_fields from "../assets/icons/fi-fields.png?url";
+import AnimatedIcon from "../components/AnimatedIcon.astro";
+
+import StIconBuch from "../assets/icons/buch.svg?url";
+import AnIconBuch from "../assets/icons/buch.gif?url";
+
+import StIconGlobus from "../assets/icons/globus-erde.svg?url";
+import AnIconGlobus from "../assets/icons/globus-erde.gif?url";
+
+import StIconSanduhr from "../assets/icons/sanduhr.svg?url";
+import AnIconSanduhr from "../assets/icons/sanduhr.gif?url";
+
+import StIconPrisma from "../assets/icons/prisma.svg?url";
+import AnIconPrisma from "../assets/icons/prisma.gif?url";
+
+import workshopAIArch from "../assets/marketing/002_MEuK_AK.png?url";
+import workshopMetall from "../assets/marketing/J_a.b._Lmint_ISL_2025_MG_8545.jpg?url";
+import workshopIpad from "../assets/marketing/J_LAYOUT_a.b._ISL_Ki_2022_SK_MG_3878 Kopie.jpg?url";
+import workshopSchach from "../assets/marketing/Nils_Rohde-SchachPopUP.png?url";
 ---
 
 <Layout>
@@ -14,7 +28,7 @@ import icon_fields from "../assets/icons/fi-fields.png?url";
 		<hr class="border-2" />
 		<main class="m-10 flex flex-row text-center align-middle justify-center leading-normal">
 			<article class="lg:max-w-[50dvw] lg:text-justify text-left">
-				<h2 class="w-full text-center">Über das Projekt</h2>
+				<h1 class="w-full text-center">Über das Projekt</h1>
 				<p>
 					Lorem ipsum dolor sit amet consectetur, adipisicing elit.
 					Quidem reprehenderit odit recusandae eum officia facere
@@ -23,39 +37,41 @@ import icon_fields from "../assets/icons/fi-fields.png?url";
 				</p>
 			</article>
 		</main>
-		<nav class="flex flex-row gap-5 w-full px-5 py-10 md:max-h-[30dvh] whitespace-nowrap scrollbar-none items-center not-md:flex-col">
+		<nav class="grid xl:grid-cols-4 lg:grid-cols-2 grid-cols-1 gap-5 w-full px-5 py-10 xl:max-h-[10lh] lg:max-h-[16lh]">
 			<BigButton href="/gelehrte" accent="gelehrte">
-				<img
-					width="50px"
-					src={icon_scroll}
-					style="margin: 0 0.5em 0 0;"
-				/>
+				<AnimatedIcon static={StIconBuch} animated={AnIconBuch} />
 				Gelehrte A&ndash;Z
 			</BigButton>
 			<BigButton href="/orte" accent="orte">
-				<img
-					width="50px"
-					style="margin: 0 0.5em 0 0;"
-					src={icon_world}
-				/>
+				<AnimatedIcon static={StIconGlobus} animated={AnIconGlobus} />
 				Orte
 			</BigButton>
-			<BigButton href="/themenfelder" accent="themenfelder">
-				<img
-					width="50px"
-					style="margin: 0 0.5em 0 0;"
-					src={icon_fields}
-				/>
+			<BigButton href="/uma" accent="themenfelder">
+				<AnimatedIcon static={StIconPrisma} animated={AnIconPrisma} />
 				Themenfelder
 			</BigButton>
 			<BigButton href="/zeitstrahl" accent="zeitstrahl">
-				<img
-					width="50px"
-					style="margin: 0 0.5em 0 0;"
-					src={icon_timeline}
-				/>
+				<AnimatedIcon static={StIconSanduhr} animated={AnIconSanduhr} />
 				Zeitstrahl
 			</BigButton>
 		</nav>
+	</div>
+
+	<div class="m-10 flex flex-row text-center align-middle justify-center leading-normal">
+		<article class="lg:max-w-[50dvw] lg:text-justify text-left">
+			<h1 class="w-full text-center">Workshops</h1>
+			<p>
+				Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quidem
+				reprehenderit odit recusandae eum officia facere totam,
+				assumenda explicabo illum! Eum nostrum dolorum totam nisi illum
+				dolorem quos impedit vero veniam?
+			</p>
+		</article>
+	</div>
+	<div class="grid lg:grid-cols-4 md:grid-cols-2 grid-cols-1 p-3 gap-4 *:rounded-lg justify-center">
+		<img src={workshopSchach} alt="" />
+		<img src={workshopAIArch} alt="" />
+		<img src={workshopIpad} alt="" />
+		<img src={workshopMetall} alt="" />
 	</div>
 </Layout>
