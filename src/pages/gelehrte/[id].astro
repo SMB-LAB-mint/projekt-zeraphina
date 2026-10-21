@@ -17,8 +17,6 @@ export async function getStaticPaths() {
 // 2. For your template, you can get the entry directly from the prop
 const { gelehrter } = Astro.props;
 const data = gelehrter.data;
-
-console.log(await escapeIDs(data.places.join(",")));
 ---
 
 <style is:global>
@@ -159,7 +157,9 @@ console.log(await escapeIDs(data.places.join(",")));
 
 			<li>
 				<OptionalProperty key="Bedeutende Werke">
-					{data.works.join(",")}
+					<Fragment
+						set:html={await escapeIDs(data.works.join(","))}
+					/>
 				</OptionalProperty>
 			</li>
 

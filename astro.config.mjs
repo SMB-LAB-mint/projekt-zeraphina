@@ -22,7 +22,7 @@ export default defineConfig({
 			options: {
 				variants: [
 					{
-						src: ["./src/assets/fonts/MIGrotesk-Regular.otf"],
+						src: ["./src/assets/fonts/MIGrotesk-Extended.ttf"],
 						weight: "normal",
 						style: "normal",
 					},
@@ -37,7 +37,7 @@ export default defineConfig({
 						style: "normal",
 					},
 					{
-						src: ["./src/assets/fonts/MIGrotesk-Light.otf"],
+						src: ["./src/assets/fonts/MIGrotesk-Extended-Light.ttf"],
 						weight: "Light",
 						style: "normal",
 					},
