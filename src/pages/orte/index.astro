@@ -5,7 +5,10 @@ import { getCollection } from "astro:content";
 
 const orte = await getCollection("orte");
 const list = orte.map((o) => {
-	return { name: o.data.name, id: o.id };
+	return {
+		name: o.data.name,
+		id: o.id,
+	};
 });
 ---
 

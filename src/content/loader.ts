@@ -44,6 +44,8 @@ export function gelehrteLoader() {
 						arabicName: row["Name (arabisch, langform, Umschrift)"],
 						gndId: id.startsWith("GND:") ? id.replace("GND:", "") : null,
 						wdId: id.startsWith("WD:") ? id.replace("WD:", "") : null,
+
+						quote: row["Zitate"],
 						lifeInfo: {
 							birthDate: row["Geburtsdatum"],
 							birthPlace: row["Geburtsort"],
@@ -86,6 +88,7 @@ export function gelehrteLoader() {
 				deathDate: z.string().optional(),
 				deathPlace: z.string().optional(),
 			}),
+			quote: z.string().optional(),
 			areas: z.array(z.string()),
 			places: z.array(z.string()),
 
@@ -112,6 +115,212 @@ export function gelehrteLoader() {
 	} satisfies Loader;
 }
 
+export function antikeGelehrteLoader() {
+	return {
+		name: "antike-gelehrte-loader",
+		load: async ({ config, store, logger, watcher }) => {
+			const sheet = await loadSheet(
+				"1aUhqiXMj6QG7ak6Fvhn1X6racrz8Y3ynmcVttuENDlI",
+				"A1:AD60"
+			);
+			const row0: any = sheet![0];
+			store.clear();
+
+			for (let i = 1; i < sheet!.length; i++) {
+				let row_raw: any = sheet![i];
+
+				const row = Object.assign(
+					// @ts-ignore
+					...row0.map((k, i) => ({ [k]: row_raw[i] ? row_raw[i] : "" })),
+				);
+
+				const id: string = row["ID"];
+				if (!id) {
+					logger.error(`Could not assign an ID to row ${i + 1}: ${row_raw.length} keys found`)
+					continue;
+				}
+
+				store.set({
+					id: commonNameToID(row["Name (bekannte Form)"]),
+					data: {
+						id: row["ID"],
+						commonName: row["Name (bekannte Form)"] ?? "",
+						latinName: row["Name (lateinisch)"]?? "",
+						arabicName: row["Name (arabisch, langform, Umschrift)"],
+						gndId: id.startsWith("GND:") ? id.replace("GND:", "") : null,
+						wdId: id.startsWith("WD:") ? id.replace("WD:", "") : null,
+						lifeInfo: {
+							birthDate: row["Geburtsdatum"],
+							birthPlace: row["Geburtsort"],
+							deathDate: row["Sterbedatum"],
+							deathPlace: row["Sterbeort"],
+						},
+						areas: row["Fachgebiete"].split(";"),
+						places: row["Orte"].split(";"),
+						quote: row["Zitate"],
+
+						accomplishments: {
+							general: row["Errungenschaften (allgemein)"].split(";"),
+							metal: row["M1 Metalle"].split(";"),
+							ceramics: row["M2 Glas / Keramik"].split(";"),
+							cartography: row["M3 Nautik"].split(";"),
+							maths: row["M4-1 Dreiecke und Zahlen"].split(";"),
+							medicine: row["M5-1 Medizin und Körper"].split(";"),
+							biology: row["M5-2 Biologie  Flora und Fauna"].split(";"),
+							pharmaceutics: row["M5-3 Botanik und Pharmazie"].split(";"),
+						},
+
+						works: row["Bedeutende Werke"].split(";"),
+						contemporaries: row["Weggefährten / zeitgleich mit"].split(";"),
+						influencedBy: row["Beeinflusst durch"].split(";"),
+						influenceOn: row["Einfluss"].split(";"),
+					},
+				});
+			}
+		},
+
+		schema: z.object({
+			id: z.string(),
+			commonName: z.string(),
+			latinName: z.string().optional(),
+			arabicName: z.string().optional(),
+			gndId: z.string().optional(),
+			wdId: z.string().optional(),
+			lifeInfo: z.object({
+				birthDate: z.string().optional(),
+				birthPlace: z.string().optional(),
+				deathDate: z.string().optional(),
+				deathPlace: z.string().optional(),
+			}),
+			areas: z.array(z.string()),
+			places: z.array(z.string()),
+			quote: z.string().optional(),
+
+			accomplishments: z.object({
+				general: z.array(z.string()).optional(),
+				metal: z.array(z.string()).optional(),
+				ceramics: z.array(z.string()).optional(),
+				cartography: z.array(z.string()).optional(),
+				maths: z.array(z.string()).optional(),
+				medicine: z.array(z.string()).optional(),
+				biology: z.array(z.string()).optional(),
+				pharmaceutics: z.array(z.string()).optional(),
+				psychology: z.array(z.string()).optional(),
+				optics: z.array(z.string()).optional(),
+				astronomy: z.array(z.string()).optional(),
+				engineering: z.array(z.string()).optional(),
+			}),
+
+			works: z.array(z.string()),
+			contemporaries: z.array(z.string()),
+			influencedBy: z.array(z.string()),
+			influenceOn: z.array(z.string()),
+		}),
+	} satisfies Loader;
+}
+
+export function neuzeitlicheGelehrteLoader() {
+	return {
+		name: "neuzeitliche-gelehrte-loader",
+		load: async ({ config, store, logger, watcher }) => {
+			const sheet = await loadSheet(
+				"1ohwkwdnja_-0XAgMUSbjgyd9fzOocdPtvB6CUVMGfY0",
+				"A1:AC60"
+			);
+			const row0: any = sheet![0];
+			store.clear();
+
+			for (let i = 1; i < sheet!.length; i++) {
+				let row_raw: any = sheet![i];
+
+				const row = Object.assign(
+					// @ts-ignore
+					...row0.map((k, i) => ({ [k]: row_raw[i] ? row_raw[i] : "" })),
+				);
+
+				const id: string = row["ID"];
+				if (!id) {
+					logger.error(`Could not assign an ID to row ${i + 1}: ${row_raw.length} keys found`)
+					continue;
+				}
+
+				store.set({
+					id: commonNameToID(row["Name (bekannte Form)"]),
+					data: {
+						id: row["ID"],
+						commonName: row["Name (bekannte Form)"] ?? "",
+						latinName: row["Name (lateinisch)"]?? "",
+						gndId: id.startsWith("GND:") ? id.replace("GND:", "") : null,
+						wdId: id.startsWith("WD:") ? id.replace("WD:", "") : null,
+						lifeInfo: {
+							birthDate: row["Geburtsdatum"],
+							birthPlace: row["Geburtsort"],
+							deathDate: row["Sterbedatum"],
+							deathPlace: row["Sterbeort"],
+						},
+						areas: row["Fachgebiete"].split(";"),
+						places: row["Orte"].split(";"),
+						quote: row["Zitate"],
+
+						accomplishments: {
+							general: row["Errungenschaften (allgemein)"].split(";"),
+							metal: row["M1 Metalle"].split(";"),
+							ceramics: row["M2 Glas / Keramik"].split(";"),
+							cartography: row["M3 Nautik"].split(";"),
+							maths: row["M4-1 Dreiecke und Zahlen"].split(";"),
+							medicine: row["M5-1 Medizin und Körper"].split(";"),
+							biology: row["M5-2 Biologie  Flora und Fauna"].split(";"),
+							pharmaceutics: row["M5-3 Botanik und Pharmazie"].split(";"),
+						},
+
+						works: row["Bedeutende Werke"].split(";"),
+						contemporaries: row["Weggefährten / zeitgleich mit"].split(";"),
+						influencedBy: row["Beeinflusst durch"].split(";"),
+						influenceOn: row["Einfluss"].split(";"),
+					},
+				});
+			}
+		},
+
+		schema: z.object({
+			id: z.string(),
+			commonName: z.string(),
+			latinName: z.string().optional(),
+			arabicName: z.string().optional(),
+			gndId: z.string().optional(),
+			wdId: z.string().optional(),
+			lifeInfo: z.object({
+				birthDate: z.string().optional(),
+				birthPlace: z.string().optional(),
+				deathDate: z.string().optional(),
+				deathPlace: z.string().optional(),
+			}),
+			areas: z.array(z.string()),
+			places: z.array(z.string()),
+			quote: z.string().optional(),
+
+			accomplishments: z.object({
+				general: z.array(z.string()).optional(),
+				metal: z.array(z.string()).optional(),
+				ceramics: z.array(z.string()).optional(),
+				cartography: z.array(z.string()).optional(),
+				maths: z.array(z.string()).optional(),
+				medicine: z.array(z.string()).optional(),
+				biology: z.array(z.string()).optional(),
+				pharmaceutics: z.array(z.string()).optional(),
+				psychology: z.array(z.string()).optional(),
+				optics: z.array(z.string()).optional(),
+				astronomy: z.array(z.string()).optional(),
+				engineering: z.array(z.string()).optional(),
+			}),
+
+			works: z.array(z.string()),
+			contemporaries: z.array(z.string()),
+			influencedBy: z.array(z.string()),
+			influenceOn: z.array(z.string()),
+		}),
+	} satisfies Loader;
+}
 export function orteLoader() {
 	return {
 		name: "orte-loader",

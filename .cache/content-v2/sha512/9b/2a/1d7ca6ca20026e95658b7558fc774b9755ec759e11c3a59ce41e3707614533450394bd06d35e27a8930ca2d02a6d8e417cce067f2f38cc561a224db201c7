@@ -1,0 +1,87 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "place",
+  "@id" : "https://d-nb.info/gnd/4109106-1",
+  "describedBy" : {
+    "valid" : "2026-10-26T14:58:24Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/4109106-1"
+  },
+  "location" : {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ "75.787809", "26.919619" ]
+    }
+  },
+  "preferredName" : "Jaipur",
+  "variantName" : [ "Jayapur", "Jainager", "Jaypur", "Jeypore (Jaipur)", "Jayapura (Indien)", "Jaipur (India)", "जयपुर" ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XB-IN",
+    "preferredName" : "Indien"
+  } ],
+  "isPartOf" : [ {
+    "@id" : "https://d-nb.info/gnd/4408580-1",
+    "preferredName" : "Distrikt Jaipur"
+  } ],
+  "biographicalOrHistoricalInformation" : "Hauptstadt des Bundesstaates Rajasthan, Indien; 1727 gegründet",
+  "depiction" : {
+    "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Jaipur%20Montage.png",
+    "publisher" : "Wikimedia Commons",
+    "copyrighted" : "true",
+    "creator" : [ "see above. Compilation: Indianhilbilly" ],
+    "creditText" : [ "You may select the license of your choice." ],
+    "license" : [ {
+      "@id" : "https://creativecommons.org/licenses/by-sa/4.0",
+      "abbr" : "CC BY-SA 4.0",
+      "name" : "Creative Commons Attribution-Share Alike 4.0",
+      "attributionRequired" : "true",
+      "restrictions" : ""
+    } ],
+    "url" : "https://commons.wikimedia.org/wiki/File:Jaipur%20Montage.png?uselang=en",
+    "thumbnail" : {
+      "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Jaipur%20Montage.png?width=270"
+    }
+  },
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/4109106-1/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "https://sws.geonames.org/1269515",
+    "collection" : {
+      "abbr" : "geonames",
+      "name" : "GeoNames",
+      "publisher" : "GeoNames",
+      "icon" : "https://www.geonames.org/geonames.ico"
+    }
+  }, {
+    "@id" : "http://id.loc.gov/rwo/agents/n80019671",
+    "collection" : {
+      "abbr" : "LC",
+      "name" : "NACO Authority File",
+      "publisher" : "Library of Congress",
+      "icon" : "https://www.loc.gov/favicon.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/8479152200804414400007",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q66485",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  } ]
+}

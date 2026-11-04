@@ -1,0 +1,47 @@
+---
+import Layout from "./Layout.astro";
+import BigButton from "../components/BigButton.astro";
+import dracheIcon from "../assets/icons/drachen.svg?url";
+import dracheIconAn from "../assets/icons/drachen_Buch.gif?url";
+
+import glossarIcon from "../assets/icons/buch-2.svg?url";
+import glossarIconAn from "../assets/icons/buch-2.gif?url";
+
+import experimentIcon from "../assets/icons/reagenzglas.svg?url";
+import experimentIconAn from "../assets/icons/reagenzglas.gif?url";
+
+import downloadIcon from "../assets/icons/download.svg?url";
+import downloadIconAn from "../assets/icons/download.gif?url";
+import AnimatedIcon from "../components/AnimatedIcon.astro";
+
+interface Props {
+	id: string;
+	name: string;
+}
+const props = Astro.props;
+const url = Astro.url.pathname;
+---
+
+<Layout>
+	<h1 class="mx-3">{props.name}</h1>
+	<slot />
+	<hr />
+	<nav class="flex flex-col md:flex-row m-3 gap-3 *:h-full">
+		<BigButton href={url + "/stories"} accent="black">
+			<AnimatedIcon static={dracheIcon} animated={dracheIconAn} />
+			Stories
+		</BigButton>
+		<BigButton href={url + "/glossar"} accent="black">
+			<AnimatedIcon static={glossarIcon} animated={glossarIconAn} />
+			Glossar
+		</BigButton>
+		<BigButton href={url + "/experimente"} accent="black">
+			<AnimatedIcon static={experimentIcon} animated={experimentIconAn} />
+			Experimente
+		</BigButton>
+		<BigButton href={"/" + props.id + ".pdf"} download accent="black">
+			<AnimatedIcon static={downloadIcon} animated={downloadIconAn} />
+			Unterrichtsmaterial
+		</BigButton>
+	</nav>
+</Layout>

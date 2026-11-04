@@ -13,7 +13,7 @@ if (url.startsWith("/uma")) {
 } else if (url.startsWith("/zeitstrahl")) {
 	accent = "var(--color-zeitstrahl)";
 } else {
-	accent = "var(--color-gray-800)";
+	accent = "var(--color-mist-800)";
 }
 ---
 
@@ -21,7 +21,6 @@ if (url.startsWith("/uma")) {
 	nav {
 		align-content: space-between;
 		align-items: center;
-		background-color: var(--color-gray-800);
 
 		border-bottom-width: 5pt;
 		border-color: var(--accent);
@@ -32,7 +31,7 @@ if (url.startsWith("/uma")) {
 	}
 </style>
 
-<nav class="md:sticky z-10 top-0 w-full px-4 flex flex-row">
+<nav class="md:sticky z-10 top-0 w-full px-4 flex flex-row bg-mist-900">
 	<a
 		href="https://www.smb.museum/museen-einrichtungen/museum-fuer-islamische-kunst/home/"
 		class="not-md:hidden w-full"
@@ -49,23 +48,39 @@ if (url.startsWith("/uma")) {
 		<h1 class="font-mi-grotesk font-bold text-center justify-center not-md:w-full w-full text-white">
 			<a href="/">Projekt Zeraphina</a>
 		</h1>
-		<br />
-		<div>
-			<a href="." class="text-2xl">
-				DE
+		<div
+			class="flex flex-row flex-wrap gap-2 justify-center *:border-2 *:rounded-md *:px-2 *:py-1 *:h-full *:text-sm mb-1"
+			hidden={url == "/"}
+		>
+			<a class="border-gelehrte" href="/gelehrte">
+				Gelehrte A&ndash;Z
 			</a>
-			<span> </span>
+			<a class="border-orte" href="/orte">
+				Orte
+			</a>
+			<a class="border-themenfelder" href="/uma">
+				Themen
+			</a>
+			<a class="border-zeitstrahl" href="/zeitstrahl">
+				Zeitstrahl
+			</a>
+		</div>
+		<div
+			hidden={url != "/"}
+			class="flex flex-row gap-1 justify-center *:text-2xl"
+		>
+			<a href=".">DE</a>
 			<a
-				href="."
-				class="text-2xl text-gray-300"
-				onclick="alert('English translation is not available yet')"
+				href=""
+				onclick="alert('English translation is not yet available')"
+				class="text-gray-400"
 			>
 				EN
 			</a>
 		</div>
 	</div>
 
-	<h1 class="text-3xl font-mi-grotesk font-bold not-md:hidden w-full text-right text-white">
+	<span class="text-5xl font-mi-grotesk font-bold not-md:hidden w-full text-right text-white">
 		<span class="select-none">LAB.mint</span>
-	</h1>
+	</span>
 </nav>

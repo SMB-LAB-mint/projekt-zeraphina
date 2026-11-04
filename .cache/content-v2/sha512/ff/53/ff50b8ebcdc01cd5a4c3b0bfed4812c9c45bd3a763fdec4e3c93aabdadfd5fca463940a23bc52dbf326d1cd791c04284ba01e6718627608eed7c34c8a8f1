@@ -1,0 +1,110 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "place",
+  "@id" : "https://d-nb.info/gnd/4074987-3",
+  "describedBy" : {
+    "valid" : "2026-10-26T14:57:11Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/4074987-3"
+  },
+  "location" : {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ "37.615555", "55.752222" ]
+    }
+  },
+  "preferredName" : "Moskau",
+  "variantName" : [ "Moskva", "Moskwa (Stadt)", "Moscow (Stadt)", "Moscow", "Moskovskij Gorodskoj Sovet Deputatov Trudjaščichsja", "Mosgorsovet", "Gorodskoj Sovet Narodnych Deputatov (Moskau)", "Mossovet", "Mosca", "Moskovskij Sovet Rabočich, Krestʹjanskich i Krasnoarmejskich Deputatov", "Pravitelʹstvo Moskvy", "Moscú", "Moscou", "Gorodskoj Sovet Narodnych Deputatov (Moskva)", "Moscovia", "Moskau", "Москва" ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XA-SUHH",
+    "preferredName" : "Sowjetunion"
+  }, {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XA-RU",
+    "preferredName" : "Russland"
+  } ],
+  "biographicalOrHistoricalInformation" : "Hauptstadt von Rußland seit 1918, 1147 urkundl. erwähnt",
+  "depiction" : {
+    "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Saint%20Basil%27s%20Cathedral%20and%20the%20Red%20Square.jpg",
+    "publisher" : "Wikimedia Commons",
+    "copyrighted" : "false",
+    "creator" : [ "U.S. Department of State" ],
+    "creditText" : [ "Russia" ],
+    "license" : [ {
+      "@id" : "https://creativecommons.org/publicdomain/mark/1.0/",
+      "abbr" : "PD",
+      "name" : "Public Domain",
+      "attributionRequired" : "false",
+      "restrictions" : ""
+    } ],
+    "url" : "https://commons.wikimedia.org/wiki/File:Saint%20Basil%27s%20Cathedral%20and%20the%20Red%20Square.jpg?uselang=en",
+    "thumbnail" : {
+      "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Saint%20Basil%27s%20Cathedral%20and%20the%20Red%20Square.jpg?width=270"
+    }
+  },
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/4074987-3/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "https://sws.geonames.org/524901",
+    "collection" : {
+      "abbr" : "geonames",
+      "name" : "GeoNames",
+      "publisher" : "GeoNames",
+      "icon" : "https://www.geonames.org/geonames.ico"
+    }
+  }, {
+    "@id" : "https://de.wikipedia.org/wiki/Moskau",
+    "collection" : {
+      "abbr" : "dewiki",
+      "name" : "Wikipedia (Deutsch)",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://de.wikipedia.org/static/favicon/wikipedia.ico"
+    }
+  }, {
+    "@id" : "https://en.wikipedia.org/wiki/Moscow",
+    "collection" : {
+      "abbr" : "enwiki",
+      "name" : "Wikipedia (English)",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://en.wikipedia.org/static/favicon/wikipedia.ico"
+    }
+  }, {
+    "@id" : "https://www.herder-institut.de/bildkatalog/gnd/4074987-3",
+    "collection" : {
+      "abbr" : "ba-herder",
+      "name" : "Bildarchiv / Herder-Institut",
+      "publisher" : "Herder-Institut für historische Ostmitteleuropaforschung – Institut der Leibniz-Gemeinschaft",
+      "icon" : "https://www.herder-institut.de/themes/custom/herder-institut/images/favicons/favicon.ico"
+    }
+  }, {
+    "@id" : "http://id.loc.gov/rwo/agents/n79076156",
+    "collection" : {
+      "abbr" : "LC",
+      "name" : "NACO Authority File",
+      "publisher" : "Library of Congress",
+      "icon" : "https://www.loc.gov/favicon.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/142519565",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q649",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  } ]
+}

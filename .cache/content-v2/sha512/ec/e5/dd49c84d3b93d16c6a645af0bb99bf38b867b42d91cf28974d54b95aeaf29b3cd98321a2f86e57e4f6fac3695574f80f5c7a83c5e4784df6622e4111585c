@@ -1,0 +1,108 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "place",
+  "@id" : "https://d-nb.info/gnd/4023118-5",
+  "describedBy" : {
+    "valid" : "2026-10-26T14:59:01Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/4023118-5"
+  },
+  "location" : {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ "10.000000", "53.583329" ]
+    }
+  },
+  "preferredName" : "Hamburg",
+  "variantName" : [ "Großhamburg", "Hamburgischer Staat", "Groß-Hamburg", "Hampuri", "Hamborg", "Wolne i Hanzeatyckie Miasto Hamburg", "Hanbao", "Freistaat Hamburg", "FHH", "Gamburg (Hamburg)", "Hamburgh", "Bundesstaat Hamburg", "Kayserliche Freye Reichs-Stadt Hamburg", "Kaiserliche Freie Reichsstadt Hamburg", "Hamburgisches Staatsgebiet", "HH", "Freie und Hansestadt Hamburg", "Hansestadt Hamburg", "Free and Hanseatic City of Hamburg", "Ville Libre et Hanséatique de Hambourg", "Hambourg", "Amburgo", "Hamburgo", "Freie Hansestadt Hamburg", "Hamburgum", "Hammonia (Hamburg)", "Hammipolis", "Augusta Gambriviorum", "Hamburg", "Hamburg" ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XA-DE-HH",
+    "preferredName" : "Hamburg"
+  } ],
+  "biographicalOrHistoricalInformation" : "Stadtstaat; um 820 Festung Hammaburg erbaut, 1806 Freie Hansestadt, 1949 Bundesland (Verfassung 6.6.1952)",
+  "homepage" : [ "https://www.hamburg.de" ],
+  "depiction" : {
+    "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Hamburg%20view%20St.%20Nikolai.jpg",
+    "publisher" : "Wikimedia Commons",
+    "copyrighted" : "true",
+    "creator" : [ "kallerna" ],
+    "creditText" : [ "Own work" ],
+    "license" : [ {
+      "@id" : "https://creativecommons.org/licenses/by-sa/4.0",
+      "abbr" : "CC BY-SA 4.0",
+      "name" : "Creative Commons Attribution-Share Alike 4.0",
+      "attributionRequired" : "true",
+      "restrictions" : ""
+    } ],
+    "url" : "https://commons.wikimedia.org/wiki/File:Hamburg%20view%20St.%20Nikolai.jpg?uselang=en",
+    "thumbnail" : {
+      "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Hamburg%20view%20St.%20Nikolai.jpg?width=270"
+    }
+  },
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/4023118-5/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "https://sws.geonames.org/2911297",
+    "collection" : {
+      "abbr" : "geonames",
+      "name" : "GeoNames",
+      "publisher" : "GeoNames",
+      "icon" : "https://www.geonames.org/geonames.ico"
+    }
+  }, {
+    "@id" : "https://de.wikisource.org/wiki/Hamburg",
+    "collection" : {
+      "abbr" : "WIKISOURCE",
+      "name" : "Wikisource",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://wikisource.org/static/favicon/wikisource.ico"
+    }
+  }, {
+    "@id" : "https://en.wikipedia.org/wiki/Hamburg_%28surname%29",
+    "collection" : {
+      "abbr" : "enwiki",
+      "name" : "Wikipedia (English)",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://en.wikipedia.org/static/favicon/wikipedia.ico"
+    }
+  }, {
+    "@id" : "https://kalliope-verbund.info/gnd/4023118-5",
+    "collection" : {
+      "abbr" : "DE-611",
+      "name" : "Kalliope Verbundkatalog",
+      "publisher" : "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz",
+      "icon" : "https://kalliope-verbund.info/img/favicon.ico"
+    }
+  }, {
+    "@id" : "https://www.herder-institut.de/bildkatalog/gnd/4023118-5",
+    "collection" : {
+      "abbr" : "ba-herder",
+      "name" : "Bildarchiv / Herder-Institut",
+      "publisher" : "Herder-Institut für historische Ostmitteleuropaforschung – Institut der Leibniz-Gemeinschaft",
+      "icon" : "https://www.herder-institut.de/themes/custom/herder-institut/images/favicons/favicon.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/235463392",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q1055",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  } ]
+}

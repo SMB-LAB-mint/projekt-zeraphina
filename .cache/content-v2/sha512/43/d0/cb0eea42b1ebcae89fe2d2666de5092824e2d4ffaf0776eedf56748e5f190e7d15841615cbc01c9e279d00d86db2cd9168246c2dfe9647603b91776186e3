@@ -1,0 +1,73 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "place",
+  "@id" : "https://d-nb.info/gnd/4086583-6",
+  "describedBy" : {
+    "valid" : "2026-10-26T14:57:39Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/4086583-6"
+  },
+  "preferredName" : "Tadsch Mahal (Agra)",
+  "variantName" : [ "Taj Mahal (Agra)", "Tāǧ Maḥal (Agra)" ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XB-IN",
+    "preferredName" : "Indien"
+  } ],
+  "dateOfProduction" : [ "1630–1648" ],
+  "relatedPerson" : [ {
+    "@id" : "https://d-nb.info/gnd/120968452",
+    "preferredName" : "Mumtaz-Mahal, Mogulreich, Begum"
+  } ],
+  "associatedPlace" : [ {
+    "@id" : "https://d-nb.info/gnd/4000745-5",
+    "preferredName" : "Agra"
+  } ],
+  "isA" : [ {
+    "@id" : "https://d-nb.info/gnd/4021732-2",
+    "preferredName" : "Grabmal"
+  } ],
+  "biographicalOrHistoricalInformation" : "Grabanlage der Gemahlin Arjuman-Banu Begum (+1631) des Mogulkaisers Shah Jahan, 1630/48 in weißem Marmor erbaut; seit 1983 UNESCO-Weltkulturerbe",
+  "depiction" : {
+    "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Taj%20Mahal%2C%20Agra%2C%20India%20edit3.jpg",
+    "publisher" : "Wikimedia Commons",
+    "copyrighted" : "true",
+    "creator" : [ "Taj_Mahal,_Agra,_India_edit2.jpg: Yann; edited by King of Hearts derivative work: Jbarta (talk)" ],
+    "creditText" : [ "Taj_Mahal,_Agra,_India_edit2.jpg" ],
+    "license" : [ {
+      "@id" : "https://creativecommons.org/licenses/by-sa/3.0",
+      "abbr" : "CC BY-SA 3.0",
+      "name" : "Creative Commons Attribution-Share Alike 3.0",
+      "attributionRequired" : "true",
+      "restrictions" : ""
+    } ],
+    "url" : "https://commons.wikimedia.org/wiki/File:Taj%20Mahal%2C%20Agra%2C%20India%20edit3.jpg?uselang=en",
+    "thumbnail" : {
+      "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Taj%20Mahal%2C%20Agra%2C%20India%20edit3.jpg?width=270"
+    }
+  },
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/4086583-6/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/172481610",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q9141",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  } ]
+}

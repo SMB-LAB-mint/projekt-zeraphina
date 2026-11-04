@@ -12,6 +12,23 @@ export async function getStaticPaths() {
 			},
 		}));
 
+	const nzGelehrte = (await getCollection("neuzeitlicheGelehrte"))
+		.filter((g) => g.data.gndId)
+		.map((gelehrter) => ({
+			params: { resolver: "gnd", id: gelehrter.data.gndId },
+			props: {
+				path: `/gelehrte/${commonNameToID(gelehrter.data.commonName)}`,
+			},
+		}));
+
+	const antikeGelehrte = (await getCollection("antikeGelehrte"))
+		.filter((g) => g.data.gndId)
+		.map((gelehrter) => ({
+			params: { resolver: "gnd", id: gelehrter.data.gndId },
+			props: {
+				path: `/gelehrte/${commonNameToID(gelehrter.data.commonName)}`,
+			},
+		}));
 	const orte = (await getCollection("orte"))
 		.filter((o) => o.data.id)
 		.map((ort) => ({
@@ -19,7 +36,7 @@ export async function getStaticPaths() {
 			props: { path: `/orte/${commonNameToID(ort.data.name)}` },
 		}));
 
-	return [...gelehrte, ...orte];
+	return [...gelehrte, ...antikeGelehrte, ...nzGelehrte, ...orte];
 }
 // 2. For your template, you can get the entry directly from the prop
 const { path } = Astro.props;

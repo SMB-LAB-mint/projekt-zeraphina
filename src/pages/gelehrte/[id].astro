@@ -8,10 +8,23 @@ import { escapeIDs } from "../../content/linking";
 // 1. Generate a new path for every collection entry
 export async function getStaticPaths() {
 	const gelehrte = await getCollection("gelehrte");
-	return gelehrte.map((gelehrter) => ({
-		params: { id: gelehrter.id },
-		props: { gelehrter },
-	}));
+	const antikeGelehrte = await getCollection("antikeGelehrte");
+	const neuzeitlicheGelehrte = await getCollection("neuzeitlicheGelehrte");
+	return [
+		...gelehrte.map((gelehrter) => ({
+			params: { id: gelehrter.id },
+			props: { gelehrter },
+		})),
+		...antikeGelehrte.map((gelehrter) => ({
+			params: { id: gelehrter.id },
+			props: { gelehrter },
+		})),
+
+		...neuzeitlicheGelehrte.map((gelehrter) => ({
+			params: { id: gelehrter.id },
+			props: { gelehrter },
+		})),
+	];
 }
 
 // 2. For your template, you can get the entry directly from the prop
@@ -30,7 +43,7 @@ const data = gelehrter.data;
 <GelehrterLayout>
 	<main vocab="https://schema.org" typeof="Person">
 		<h2 class="font-sans font-normal" property="name">
-			{[data.arabicName, data.commonName]
+			{[data.arabicName ?? "", data.commonName]
 				.filter((s) => {
 					return s!.trim() != "";
 				})
@@ -84,6 +97,12 @@ const data = gelehrter.data;
 			</li>
 
 			<br />
+
+			<li>
+				<OptionalProperty key="Zitat">
+					{data.quote ?? ""}
+				</OptionalProperty>
+			</li>
 
 			<li>
 				<OptionalProperty key="Errungenschaften (allgemein)">

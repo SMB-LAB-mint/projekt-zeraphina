@@ -4,7 +4,8 @@ import Layout from "../../layouts/Layout.astro";
 import { getCollection } from "astro:content";
 
 const gelehrte = await getCollection("gelehrte");
-const list = gelehrte.map((g) => {
+
+const arabischeGelehrteList = gelehrte.map((g) => {
 	let latinNameRendered = "";
 
 	if (g.data.latinName) {
@@ -14,6 +15,26 @@ const list = gelehrte.map((g) => {
 	return {
 		name: g.data.commonName,
 		latinNameRendered,
+		id: g.id,
+		fields: g.data.areas.map((f) => f.toLowerCase()).join(","),
+	};
+});
+
+const antikeGelehrte = await getCollection("antikeGelehrte");
+
+const antikeGelehrteList = antikeGelehrte.map((g) => {
+	return {
+		name: g.data.commonName,
+		id: g.id,
+		fields: g.data.areas.map((f) => f.toLowerCase()).join(","),
+	};
+});
+
+const neuzeitlicheGelehrte = await getCollection("neuzeitlicheGelehrte");
+
+const neuzeitlicheGelehrteList = neuzeitlicheGelehrte.map((g) => {
+	return {
+		name: g.data.commonName,
 		id: g.id,
 		fields: g.data.areas.map((f) => f.toLowerCase()).join(","),
 	};
@@ -38,7 +59,7 @@ const list = gelehrte.map((g) => {
 	filter.set("technikgeschichte", true);
 
 	function renderFilters() {
-		for (const li of document.querySelectorAll("#filter-body > li")) {
+		for (const li of document.querySelectorAll(".filter-body > li")) {
 			(li as HTMLElement).hidden = true;
 			for (let [category, value] of filter) {
 				if (
@@ -202,12 +223,36 @@ const list = gelehrte.map((g) => {
 			</button>
 		</nav>
 		<hr />
-		<ul id="filter-body" class="text-xl md:columns-2">
-			{list.map((g) => (
+
+		<h2>Antike</h2>
+		<ul class="text-xl md:columns-2 filter-body">
+			{antikeGelehrteList.map((g) => (
+				<li data-scientific-fields={g.fields}>
+					<a href={"/gelehrte/" + g.id}>{g.name}</a>
+				</li>
+			))}
+		</ul>
+
+		<hr />
+
+		<h2>Mittelalter</h2>
+		<ul class="text-xl md:columns-2 filter-body">
+			{arabischeGelehrteList.map((g) => (
 				<li data-scientific-fields={g.fields}>
 					<a href={"/gelehrte/" + g.id}>
 						{g.name} {g.latinNameRendered}{" "}
 					</a>
+				</li>
+			))}
+		</ul>
+
+		<hr />
+
+		<h2>Frühe Neuzeit und Gegenwart</h2>
+		<ul class="text-xl md:columns-2 filter-body">
+			{neuzeitlicheGelehrteList.map((g) => (
+				<li data-scientific-fields={g.fields}>
+					<a href={"/gelehrte/" + g.id}>{g.name}</a>
 				</li>
 			))}
 		</ul>

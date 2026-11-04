@@ -22,7 +22,7 @@ const props = Astro.props;
 >
 	<img
 		src={LabMintLogo}
-		class="absolute left-0 bottom-0 z-1 w-[10%] not-md:hidden"
+		class="absolute left-0 bottom-0 z-1 w-[15%] not-md:hidden"
 	/>
 </div>
 
@@ -58,6 +58,180 @@ const props = Astro.props;
 		m.addSource("test", {
 			type: "geojson",
 			data: "/orte.geojson",
+		});
+
+		m.addSource("handelsrouten", {
+			type: "geojson",
+			data: {
+				type: "FeatureCollection",
+				features: [
+					{
+						type: "Feature",
+						properties: {},
+						geometry: {
+							type: "LineString",
+							coordinates: [
+								[39.2053402, -6.1656038],
+								[48.8087205, -13.0736996],
+							],
+						},
+					},
+					{
+						type: "Feature",
+						properties: {},
+						geometry: {
+							type: "LineString",
+							coordinates: [
+								[45.4065126, 2.157424],
+								[42.3284505, -2.0243894],
+								[39.2250329, -6.0735274],
+							],
+						},
+					},
+					{
+						type: "Feature",
+						properties: {},
+						geometry: {
+							type: "LineString",
+							coordinates: [
+								[39.1826233, -6.1081248],
+								[39.2565023, -6.5250808],
+								[39.5358581, -6.703034],
+								[39.7088111, -6.956335],
+								[39.7393698, -7.3223953],
+								[39.6415705, -7.5559162],
+								[39.5793948, -7.8150406],
+								[39.5206689, -7.9502372],
+								[39.4219212, -8.3076901],
+								[39.491913, -8.7274486],
+								[39.6037074, -8.8027802],
+								[39.6640155, -9.0093878],
+								[39.7579822, -9.3026694],
+								[39.8123738, -9.5267545],
+								[39.932451, -9.9008226],
+								[40.0362971, -9.9711865],
+								[40.1816236, -10.0626944],
+								[40.3692601, -10.2145852],
+								[40.7626239, -10.6743398],
+								[40.6063087, -11.8874756],
+								[40.6649567, -12.3986056],
+								[40.727298, -12.7693773],
+								[40.7106659, -13.0939156],
+								[40.7274669, -13.55393],
+								[40.8729492, -13.9604402],
+								[40.9415346, -14.456387],
+								[40.8897179, -14.8989112],
+								[40.8512765, -15.2733959],
+								[40.6925041, -15.4937349],
+								[40.1902025, -15.9956432],
+								[40.0918381, -16.2599458],
+								[40.0354066, -16.5606926],
+								[39.9003798, -16.6955704],
+								[39.5526769, -16.8719743],
+								[38.9592179, -17.2409963],
+								[38.3949952, -17.3765337],
+								[37.5222903, -17.7043027],
+								[37.0144251, -18.1329401],
+								[36.8831006, -18.3651583],
+								[36.7473932, -18.7897817],
+								[36.4656041, -18.9827154],
+								[36.1446135, -19.1269786],
+								[34.7503173, -20.1583841],
+							],
+						},
+					},
+					{
+						type: "Feature",
+						properties: {},
+						geometry: {
+							type: "LineString",
+							coordinates: [
+								[76.5273911, 8.9132478],
+								[45.3174521, 2.0108427],
+							],
+						},
+					},
+					{
+						type: "Feature",
+						properties: {},
+						geometry: {
+							type: "LineString",
+							coordinates: [
+								[51.2321331, 11.7093271],
+								[67.0105602, 24.8509128],
+							],
+						},
+					},
+					{
+						type: "Feature",
+						properties: {},
+						geometry: {
+							type: "LineString",
+							coordinates: [
+								[51.2328315, 11.7080484],
+								[51.4420045, 11.1345216],
+								[51.5355281, 10.2489926],
+								[50.7980446, 8.5888565],
+								[50.4311093, 8.0815332],
+								[49.9026339, 7.0603845],
+								[49.7433284, 6.8284556],
+								[49.020598, 5.4327929],
+								[48.6258437, 4.9163294],
+								[48.2337199, 4.4065788],
+								[46.6001943, 2.9455781],
+								[46.3382363, 2.5671532],
+								[46.0838339, 2.3807473],
+								[45.3409521, 2.051136],
+							],
+						},
+					},
+					{
+						type: "Feature",
+						properties: {},
+						geometry: {
+							type: "LineString",
+							coordinates: [
+								[39.1071525, -6.0991516],
+								[49.1464278, -4.9674287],
+								[53.6607419, -2.1586336],
+								[56.3873669, -0.6245267],
+								[59.2477892, 1.6079433],
+								[63.163679, 6.0344105],
+							],
+						},
+					},
+					{
+						type: "Feature",
+						properties: {},
+						geometry: {
+							type: "LineString",
+							coordinates: [
+								[51.2136123, 11.7186097],
+								[76.2341767, 8.8199421],
+							],
+						},
+					},
+					{
+						type: "Feature",
+						properties: {},
+						geometry: {
+							type: "LineString",
+							coordinates: [
+								[51.2401691, 11.7014661],
+								[70.6389906, 5.5219368],
+								[74.8518488, 5.1037429],
+								[79.4146849, 9.0455706],
+							],
+						},
+					},
+				],
+			},
+		});
+
+		m.addLayer({
+			id: "handelsrouten",
+			type: "line",
+			source: "handelsrouten",
 		});
 
 		m.addLayer({
@@ -96,6 +270,33 @@ const props = Astro.props;
 		// Change it back to a pointer when it leaves.
 		m.on("mouseleave", "test-layer", () => {
 			m.getCanvas().style.cursor = "";
+		});
+
+		const shipImage = await m.loadImage("/schiff.png");
+		m.addImage("cat", shipImage.data);
+		m.addSource("point", {
+			type: "geojson",
+			data: {
+				type: "FeatureCollection",
+				features: [
+					{
+						type: "Feature",
+						geometry: {
+							type: "Point",
+							coordinates: [74.8518488, 5.1037429],
+						},
+					},
+				],
+			},
+		});
+		m.addLayer({
+			id: "points",
+			type: "symbol",
+			source: "point",
+			layout: {
+				"icon-image": "cat",
+				"icon-size": 0.1,
+			},
 		});
 	});
 </script>

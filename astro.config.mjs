@@ -13,6 +13,9 @@ const setLayout = () => {
 export default defineConfig({
 	vite: {
 		plugins: [tailwindcss()],
+		server: {
+			ws: false
+		}
 	},
 	fonts: [
 		{

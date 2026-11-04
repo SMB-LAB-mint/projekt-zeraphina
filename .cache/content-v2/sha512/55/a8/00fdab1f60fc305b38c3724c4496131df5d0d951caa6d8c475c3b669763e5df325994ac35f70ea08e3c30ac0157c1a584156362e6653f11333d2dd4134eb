@@ -1,0 +1,92 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "place",
+  "@id" : "https://d-nb.info/gnd/4030481-4",
+  "describedBy" : {
+    "valid" : "2026-10-26T14:59:04Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/4030481-4"
+  },
+  "location" : {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ "10.134722", "54.321111" ]
+    }
+  },
+  "preferredName" : "Kiel",
+  "variantName" : [ "Gross-Kiel", "Landeshauptstadt Kiel", "Kiel (Holstein)", "Kilia Holsatorum", "Kilonum Holsatorum", "Chilonium", "Chilomium", "Kilia", "Kiliae Holsatorum", "Kilonia", "Kylis", "Ķīle", "Kiel" ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XA-DE-SH",
+    "preferredName" : "Schleswig-Holstein"
+  } ],
+  "biographicalOrHistoricalInformation" : "Landeshauptstadt von Schleswig-Holstein seit 23.8.1946, 1233 gegründet, 1242 Stadtrecht",
+  "homepage" : [ "https://www.kiel.de" ],
+  "depiction" : {
+    "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/KielerStadtzentrumLuftaufnahme.jpg",
+    "publisher" : "Wikimedia Commons",
+    "copyrighted" : "true",
+    "creator" : [ "Klaas Ole Kürtz (Drbashir117)" ],
+    "creditText" : [ "Own work" ],
+    "license" : [ {
+      "@id" : "https://creativecommons.org/licenses/by-sa/2.5",
+      "abbr" : "CC BY-SA 2.5",
+      "name" : "Creative Commons Attribution-Share Alike 2.5",
+      "attributionRequired" : "true",
+      "restrictions" : ""
+    } ],
+    "url" : "https://commons.wikimedia.org/wiki/File:KielerStadtzentrumLuftaufnahme.jpg?uselang=en",
+    "thumbnail" : {
+      "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/KielerStadtzentrumLuftaufnahme.jpg?width=270"
+    }
+  },
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/4030481-4/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "https://sws.geonames.org/2891122",
+    "collection" : {
+      "abbr" : "geonames",
+      "name" : "GeoNames",
+      "publisher" : "GeoNames",
+      "icon" : "https://www.geonames.org/geonames.ico"
+    }
+  }, {
+    "@id" : "https://de.wikisource.org/wiki/Kiel",
+    "collection" : {
+      "abbr" : "WIKISOURCE",
+      "name" : "Wikisource",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://wikisource.org/static/favicon/wikisource.ico"
+    }
+  }, {
+    "@id" : "https://www.herder-institut.de/bildkatalog/gnd/4030481-4",
+    "collection" : {
+      "abbr" : "ba-herder",
+      "name" : "Bildarchiv / Herder-Institut",
+      "publisher" : "Herder-Institut für historische Ostmitteleuropaforschung – Institut der Leibniz-Gemeinschaft",
+      "icon" : "https://www.herder-institut.de/themes/custom/herder-institut/images/favicons/favicon.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/152984665",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q1707",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  } ]
+}

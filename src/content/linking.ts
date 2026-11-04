@@ -2,15 +2,23 @@ import { getCollection } from "astro:content"
 
 async function getNameFromID(id: string): Promise<string> {
 	const gelehrte = await getCollection("gelehrte");
+	const antikeGelehrte = await getCollection("antikeGelehrte");
+	const nzGelehrte = await getCollection("neuzeitlicheGelehrte");
 	const orte = await getCollection("orte");
 	const gName = gelehrte.find((g) => g.data.gndId == id)?.data.commonName;
+	const agName = antikeGelehrte.find((g) => g.data.gndId == id)?.data.commonName;
+	const nzgName = nzGelehrte.find((g) => g.data.gndId == id)?.data.commonName;
 	const oName = orte.find((g) => g.data.id == id)?.data.name;
 	if (gName) {
 		return gName
+	} else if (agName) {
+		return agName
 	}
 	else if(oName) {
 		return oName
-	} else {
+	}	else if(nzgName) {
+		return nzgName
+	}	else {
 		throw new Error(`Could not find an entry for ${id}`)
 	}
 }

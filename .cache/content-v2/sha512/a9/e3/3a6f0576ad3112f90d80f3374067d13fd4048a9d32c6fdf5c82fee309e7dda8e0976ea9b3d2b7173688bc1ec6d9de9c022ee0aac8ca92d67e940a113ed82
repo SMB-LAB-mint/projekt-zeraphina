@@ -1,0 +1,76 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "place",
+  "@id" : "https://d-nb.info/gnd/4095673-8",
+  "describedBy" : {
+    "valid" : "2026-10-26T14:58:40Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/4095673-8"
+  },
+  "location" : {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ "-95.363270", "29.763280" ]
+    }
+  },
+  "preferredName" : "Houston, Tex.",
+  "variantName" : [ "Houston, Texas", "Ch'juston, Tex.", "Houston (Tex.)" ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XD-US",
+    "preferredName" : "USA"
+  } ],
+  "dateOfEstablishment" : [ "1836" ],
+  "biographicalOrHistoricalInformation" : "Stadt 1836 gegründet",
+  "depiction" : {
+    "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Houston%20montage.jpg",
+    "publisher" : "Wikimedia Commons",
+    "copyrighted" : "true",
+    "creator" : [ "Hequals2henry" ],
+    "creditText" : [ "Montage created from six images on Wikimedia Commons: File:Sam Houston monument, Hermann Park.jpg, by Another Believer (CC-BY-SA-3.0) File:Panoramic Houston skyline.jpg, by Henry Han (CC-BY-SA-3.0) File:Mission control center.jpg, by Cjosefy (Public Domain) File:Houston Ship Channel Galena.jpg, by U.S. Army Corps of Engineers (Public Domain) File:Lovett Hall.jpg, by AniRaptor2001 (CC-BY-SA-3.0) File:GalleriaOne.jpg, by Postoak (CC-BY-SA-3.0)" ],
+    "license" : [ {
+      "@id" : "https://creativecommons.org/licenses/by-sa/3.0",
+      "abbr" : "CC BY-SA 3.0",
+      "name" : "Creative Commons Attribution-Share Alike 3.0",
+      "attributionRequired" : "true",
+      "restrictions" : ""
+    } ],
+    "url" : "https://commons.wikimedia.org/wiki/File:Houston%20montage.jpg?uselang=en",
+    "thumbnail" : {
+      "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Houston%20montage.jpg?width=270"
+    }
+  },
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/4095673-8/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "https://sws.geonames.org/4699066",
+    "collection" : {
+      "abbr" : "geonames",
+      "name" : "GeoNames",
+      "publisher" : "GeoNames",
+      "icon" : "https://www.geonames.org/geonames.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/1338166172264390800008",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q16555",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  } ]
+}

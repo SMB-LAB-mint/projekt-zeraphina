@@ -1,60 +1,110 @@
 ---
 import BigButton from "../../components/BigButton.astro";
 import Layout from "../../layouts/Layout.astro";
+import AnimatedIcon from "../../components/AnimatedIcon.astro";
+
+import medizinIcon from "../../assets/icons/kapsel.svg?url";
+import medizinIconAn from "../../assets/icons/kapsel.gif?url";
+
+import metalIcon from "../../assets/icons/pokal.svg?url";
+import metalIconAn from "../../assets/icons/pokal.gif?url";
+
+import glasIcon from "../../assets/icons/vase.svg?url";
+import glasIconAn from "../../assets/icons/vase.gif?url";
+
+import geoIcon from "../../assets/icons/globus-erde.svg?url";
+import geoIconAn from "../../assets/icons/globus-erde.gif?url";
+
+import matheIcon from "../../assets/icons/mathematik.svg?url";
+import matheIconAn from "../../assets/icons/mathematik.gif?url";
+
+import bioIcon from "../../assets/icons/blätter.svg?url";
+import bioIconAn from "../../assets/icons/blätter.gif?url";
+
+import optikIcon from "../../assets/icons/prisma.svg?url";
+import optikIconAn from "../../assets/icons/prisma.gif?url";
+
+import astroIcon from "../../assets/icons/uranus.svg?url";
+import astroIconAn from "../../assets/icons/uranus.gif?url";
+
+import archIcon from "../../assets/icons/architektur-2.svg?url";
+import archIconAn from "../../assets/icons/architektur-2.gif?url";
+
+import robotIcon from "../../assets/icons/chatbot.svg?url";
+import robotIconAn from "../../assets/icons/chatbot.gif?url";
+
+import psychologieIcon from "../../assets/icons/gehirn-fragezeichen.svg?url";
+import psychologieIconAn from "../../assets/icons/gehirn-fragezeichen.gif?url";
 ---
 
 <Layout>
 	<h1 class="mx-3">Themenfelder: Material</h1>
 	<div class="grid sm:grid-cols-1 lg:grid-cols-3 lg:py-8 p-5 gap-5">
 		<BigButton href="/uma/M1" accent="metalle">
+			<AnimatedIcon animated={metalIconAn} static={metalIcon} />
 			Chemie: Metalle
 		</BigButton>
 
 		<BigButton href="/uma/M2" accent="glas-keramik">
+			<AnimatedIcon animated={glasIconAn} static={glasIcon} />
 			Chemie: Glas und Keramik
 		</BigButton>
 
 		<BigButton href="/uma/M3" accent="nautik">
+			<AnimatedIcon animated={geoIconAn} static={geoIcon} />
 			Geografie / Nautik
 		</BigButton>
 
 		<BigButton href="/uma/M4-1" accent="mathe">
+			<AnimatedIcon animated={matheIconAn} static={matheIcon} />
 			Mathematik: Dreiecke und Zahlen
 		</BigButton>
 
 		<BigButton href="/uma/M4-2" accent="mathe">
+			<AnimatedIcon animated={matheIconAn} static={matheIcon} />
 			Mathematik: Größen und Gewichte
 		</BigButton>
 
 		<BigButton href="/uma/M5-1" accent="medizin">
+			<AnimatedIcon animated={medizinIconAn} static={medizinIcon} />
 			Medizin
 		</BigButton>
 
 		<BigButton href="/uma/M5-2" accent="biologie">
+			<AnimatedIcon animated={bioIconAn} static={bioIcon} />
 			Biologie: Flora und Fauna
 		</BigButton>
 
 		<BigButton href="/uma/M5-3" accent="medizin">
+			<AnimatedIcon animated={bioIconAn} static={bioIcon} />
 			Biologie: Pharmazie und Botanik
 		</BigButton>
 
 		<BigButton href="/uma/M5-4" accent="psychologie">
+			<AnimatedIcon
+				animated={psychologieIconAn}
+				static={psychologieIcon}
+			/>
 			Psychologie
 		</BigButton>
 
 		<BigButton href="/uma/M6" accent="physik">
+			<AnimatedIcon animated={optikIconAn} static={optikIcon} />
 			Physik: Optik
 		</BigButton>
 
 		<BigButton href="/uma/M7" accent="astro">
+			<AnimatedIcon animated={astroIconAn} static={astroIcon} />
 			Physik: Astronomie
 		</BigButton>
 
 		<BigButton href="/uma/M8-1" accent="technik">
+			<AnimatedIcon animated={archIconAn} static={archIcon} />
 			Technikgeschichte: Architektur
 		</BigButton>
 
 		<BigButton href="/uma/M8-2" accent="technik">
+			<AnimatedIcon animated={robotIconAn} static={robotIcon} />
 			Technikgeschichte: Automaten
 		</BigButton>
 	</div>

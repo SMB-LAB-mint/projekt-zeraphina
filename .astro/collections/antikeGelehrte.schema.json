@@ -49,6 +49,9 @@
         "type": "string"
       }
     },
+    "quote": {
+      "type": "string"
+    },
     "accomplishments": {
       "type": "object",
       "properties": {

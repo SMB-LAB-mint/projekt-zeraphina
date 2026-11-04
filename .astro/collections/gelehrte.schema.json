@@ -37,6 +37,9 @@
         }
       }
     },
+    "quote": {
+      "type": "string"
+    },
     "areas": {
       "type": "array",
       "items": {

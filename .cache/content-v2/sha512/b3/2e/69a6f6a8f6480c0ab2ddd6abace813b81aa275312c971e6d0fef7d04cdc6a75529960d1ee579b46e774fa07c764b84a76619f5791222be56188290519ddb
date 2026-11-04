@@ -1,0 +1,79 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "place",
+  "@id" : "https://d-nb.info/gnd/4010558-1",
+  "describedBy" : {
+    "valid" : "2026-10-26T14:56:28Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/4010558-1"
+  },
+  "location" : {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ "-4.767222", "37.891666" ]
+    }
+  },
+  "preferredName" : "Córdoba (Spanien)",
+  "variantName" : [ "Córdova", "Corduba", "Colonia Patricia", "Karta Tuba", "Cordova", "Cordoue", "Qurṭuba", "قرطبة" ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XA-ES",
+    "preferredName" : "Spanien"
+  } ],
+  "isPartOf" : [ {
+    "@id" : "https://d-nb.info/gnd/4055964-6",
+    "preferredName" : "Spanien"
+  } ],
+  "biographicalOrHistoricalInformation" : "Hauptstadt der gleichnamigen Provinz, Niederandalusien, iber. Gründung, antik Corduba, röm. Colonia Patricia (152 v.Chr.)",
+  "depiction" : {
+    "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Centro%20Hist%C3%B3rico%2C%2016.9%20--%202023%20--%20C%C3%B3rdoba%2C%20Espa%C3%B1a.jpg",
+    "publisher" : "Wikimedia Commons",
+    "copyrighted" : "true",
+    "creator" : [ "Jose María Ligero Loarte" ],
+    "creditText" : [ "Own work" ],
+    "license" : [ {
+      "@id" : "https://creativecommons.org/licenses/by-sa/4.0",
+      "abbr" : "CC BY-SA 4.0",
+      "name" : "Creative Commons Attribution-Share Alike 4.0",
+      "attributionRequired" : "true",
+      "restrictions" : ""
+    } ],
+    "url" : "https://commons.wikimedia.org/wiki/File:Centro%20Hist%C3%B3rico%2C%2016.9%20--%202023%20--%20C%C3%B3rdoba%2C%20Espa%C3%B1a.jpg?uselang=en",
+    "thumbnail" : {
+      "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Centro%20Hist%C3%B3rico%2C%2016.9%20--%202023%20--%20C%C3%B3rdoba%2C%20Espa%C3%B1a.jpg?width=270"
+    }
+  },
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/4010558-1/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "https://sws.geonames.org/2519240",
+    "collection" : {
+      "abbr" : "geonames",
+      "name" : "GeoNames",
+      "publisher" : "GeoNames",
+      "icon" : "https://www.geonames.org/geonames.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/264149106001468490102",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q5818",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  } ]
+}

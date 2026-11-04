@@ -1,0 +1,11 @@
+---
+import BigButton from "../../../components/BigButton.astro";
+import UMALayout from "../../../layouts/UMALayout.astro";
+
+const url = Astro.url.pathname;
+---
+
+<UMALayout id="M7" name="Astronomie">
+	<BigButton href={url + "/planeten/mars"}>&RightArrow; Mars</BigButton>
+	<iframe class="w-full h-dvh" src="https://stellarium-web.org/"></iframe>
+</UMALayout>

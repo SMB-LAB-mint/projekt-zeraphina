@@ -1,0 +1,108 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "place",
+  "@id" : "https://d-nb.info/gnd/4001783-7",
+  "describedBy" : {
+    "valid" : "2026-10-26T14:58:54Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/4001783-7"
+  },
+  "location" : {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ "4.889689", "52.374029" ]
+    }
+  },
+  "preferredName" : "Amsterdam",
+  "variantName" : [ "Amstelredam", "Amsteldam", "Amstelodam", "Amstelodamum", "Amstelaedamum", "Gemeente Amsterdam", "Amstelredamum", "Amsterodamum", "Amisterdam", "Ambsterdam", "Amsterdam" ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XA-NL",
+    "preferredName" : "Niederlande"
+  } ],
+  "biographicalOrHistoricalInformation" : "Hauptstadt der Niederlande (nicht Regierungssitz) in der Provinz Nordholland, um 1270 gegründet, um 1300 Stadtrecht",
+  "homepage" : [ "https://www.amsterdam.nl" ],
+  "depiction" : {
+    "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Amsterdam%20airphoto.jpg",
+    "publisher" : "Wikimedia Commons",
+    "copyrighted" : "true",
+    "creator" : [ "Amsterdam Municipal Department for the Preservation and Restoration of Historic Buildings and Sites (bMA). The author is BMZ (Bureau Monumentenzorg). Original uploader was Siebrand at nl.wikipedia Later version(s) were uploaded by Eriksw at nl.wikipedia." ],
+    "creditText" : [ "nl:Afbeelding:AmsterdamLuchtfotoBmz.jpg. High quality version: Het Stadsarchief Amsterdam: https://archief.amsterdam/beeldbank/detail/70517c16-8527-11e4-8f5d-83c1b1244059/media/03e22cc4-5616-6ed3-99e2-d197d99bf64f . Image filename: BMAB00013000003_004 . Collection: Collectie Bureau Monumentenzorg: negatiefvellen." ],
+    "license" : [ {
+      "@id" : "https://www.gesetze-im-internet.de/urhg/",
+      "abbr" : "",
+      "name" : "Urheberrechtlich geschützt",
+      "attributionRequired" : "true",
+      "restrictions" : ""
+    } ],
+    "url" : "https://commons.wikimedia.org/wiki/File:Amsterdam%20airphoto.jpg?uselang=en",
+    "thumbnail" : {
+      "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Amsterdam%20airphoto.jpg?width=270"
+    }
+  },
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/4001783-7/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "https://sws.geonames.org/2759794",
+    "collection" : {
+      "abbr" : "geonames",
+      "name" : "GeoNames",
+      "publisher" : "GeoNames",
+      "icon" : "https://www.geonames.org/geonames.ico"
+    }
+  }, {
+    "@id" : "http://catalogue.bnf.fr/ark:/12148/cb11862238n",
+    "collection" : {
+      "abbr" : "BNF",
+      "name" : "Bibliothèque nationale de France",
+      "publisher" : "Bibliothèque nationale de France",
+      "icon" : "https://www.bnf.fr/themes/custom/bnfsi/favicon.ico"
+    }
+  }, {
+    "@id" : "https://de.wikisource.org/wiki/Amsterdam",
+    "collection" : {
+      "abbr" : "WIKISOURCE",
+      "name" : "Wikisource",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://wikisource.org/static/favicon/wikisource.ico"
+    }
+  }, {
+    "@id" : "https://en.wikipedia.org/wiki/Government_of_Amsterdam",
+    "collection" : {
+      "abbr" : "enwiki",
+      "name" : "Wikipedia (English)",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://en.wikipedia.org/static/favicon/wikipedia.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/158824135",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q727",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  }, {
+    "@id" : "https://isni.org/isni/0000000106754901",
+    "collection" : {
+      "abbr" : "ISNI",
+      "name" : "International Standard Name Identifier (ISNI)",
+      "publisher" : "International Standard Name Identifier (ISNI)",
+      "icon" : "https://www.isni.org/sites/default/files/isni_new_favicon.ico"
+    }
+  } ]
+}

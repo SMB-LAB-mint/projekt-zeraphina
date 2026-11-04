@@ -1,0 +1,53 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "organisation",
+  "@id" : "https://d-nb.info/gnd/4300676-0",
+  "describedBy" : {
+    "valid" : "2026-10-26T14:58:21Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/4300676-0"
+  },
+  "preferredName" : "Kloster Saint-Denis",
+  "variantName" : [ "Abtei Saint-Denis" ],
+  "placeOfBusiness" : [ {
+    "@id" : "https://d-nb.info/gnd/4051311-7",
+    "preferredName" : "Saint-Denis"
+  } ],
+  "associatedPlace" : [ {
+    "@id" : "https://d-nb.info/gnd/4018145-5",
+    "preferredName" : "Frankreich"
+  } ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XA-FR",
+    "preferredName" : "Frankreich"
+  } ],
+  "isA" : [ {
+    "@id" : "https://d-nb.info/gnd/4199693-8",
+    "preferredName" : "Benediktinerkloster"
+  } ],
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/4300676-0/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "https://www.deutsche-digitale-bibliothek.de/organization/gnd/4300676-0",
+    "collection" : {
+      "abbr" : "DDB",
+      "name" : "Deutsche Digitale Bibliothek",
+      "publisher" : "Deutsche Digitale Bibliothek",
+      "icon" : "https://www.deutsche-digitale-bibliothek.de/favicon.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/242678954",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  } ]
+}

@@ -1,0 +1,76 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "place",
+  "@id" : "https://d-nb.info/gnd/4068495-7",
+  "describedBy" : {
+    "valid" : "2026-10-26T14:57:37Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/4068495-7"
+  },
+  "preferredName" : "Akko",
+  "variantName" : [ "ʿAko", "ʿAkkō", "'Akko", "Akka", "ʿAkkā", "Acco", "Ptolemais (Israel)", "Colonia Ptolemais", "Tell el-Fuhhar", "Akkon", "Acre (Israel)", "Saint Jean d'Acre", "עכו", "عكا" ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XB-IL",
+    "preferredName" : "Israel"
+  } ],
+  "biographicalOrHistoricalInformation" : "Hafenstadt am Mittelmeer nördlich von Haifa, Anfang des 2. Jahrtausends v. Chr. als Tell el-Fuhhar gegründet",
+  "depiction" : {
+    "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20view%20of%20Acre%201.jpg",
+    "publisher" : "Wikimedia Commons",
+    "copyrighted" : "true",
+    "creator" : [ "israeltourism from Israel" ],
+    "creditText" : [ "AERIAL VIEW OF ACRE" ],
+    "license" : [ {
+      "@id" : "https://creativecommons.org/licenses/by-sa/2.0",
+      "abbr" : "CC BY-SA 2.0",
+      "name" : "Creative Commons Attribution-Share Alike 2.0",
+      "attributionRequired" : "true",
+      "restrictions" : ""
+    } ],
+    "url" : "https://commons.wikimedia.org/wiki/File:Aerial%20view%20of%20Acre%201.jpg?uselang=en",
+    "thumbnail" : {
+      "@id" : "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20view%20of%20Acre%201.jpg?width=270"
+    }
+  },
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/4068495-7/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "https://sws.geonames.org/295721",
+    "collection" : {
+      "abbr" : "geonames",
+      "name" : "GeoNames",
+      "publisher" : "GeoNames",
+      "icon" : "https://www.geonames.org/geonames.ico"
+    }
+  }, {
+    "@id" : "https://de.wikisource.org/wiki/Akkon",
+    "collection" : {
+      "abbr" : "WIKISOURCE",
+      "name" : "Wikisource",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://wikisource.org/static/favicon/wikisource.ico"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/235916713",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  }, {
+    "@id" : "http://www.wikidata.org/entity/Q126084",
+    "collection" : {
+      "abbr" : "WIKIDATA",
+      "name" : "Wikidata",
+      "publisher" : "Wikimedia Foundation Inc.",
+      "icon" : "https://www.wikidata.org/static/favicon/wikidata.ico"
+    }
+  } ]
+}

@@ -124,7 +124,16 @@ declare module 'astro:content' {
 		: any;
 
 	type DataEntryMap = {
-		"gelehrte": Record<string, {
+		"antikeGelehrte": Record<string, {
+  id: string;
+  body?: string;
+  collection: "antikeGelehrte";
+  data: InferLoaderSchema<"antikeGelehrte">;
+  rendered?: RenderedContent;
+  filePath?: string;
+  digest?: string | number;
+}>;
+"gelehrte": Record<string, {
   id: string;
   body?: string;
   collection: "gelehrte";
@@ -138,6 +147,15 @@ declare module 'astro:content' {
   body?: string;
   collection: "glossar";
   data: InferLoaderSchema<"glossar">;
+  rendered?: RenderedContent;
+  filePath?: string;
+  digest?: string | number;
+}>;
+"neuzeitlicheGelehrte": Record<string, {
+  id: string;
+  body?: string;
+  collection: "neuzeitlicheGelehrte";
+  data: InferLoaderSchema<"neuzeitlicheGelehrte">;
   rendered?: RenderedContent;
   filePath?: string;
   digest?: string | number;
