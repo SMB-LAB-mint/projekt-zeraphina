@@ -7,5 +7,10 @@ const url = Astro.url.pathname;
 
 <UMALayout id="M7" name="Astronomie">
 	<BigButton href={url + "/planeten/mars"}>&RightArrow; Mars</BigButton>
+	<BigButton href={url + "/planeten/erde"}>&RightArrow; Erde</BigButton>
+	<BigButton href={url + "/planeten/venus"}>&RightArrow; Venus</BigButton>
+	<BigButton href={url + "/planeten/merkur"}>&RightArrow; Merkur</BigButton>
+	<BigButton href={url + "/planeten/uranus"}>&RightArrow; Uranus</BigButton>
+	<BigButton href={url + "/planeten/saturn"}>&RightArrow; Saturn</BigButton>
 	<iframe class="w-full h-dvh" src="https://stellarium-web.org/"></iframe>
 </UMALayout>

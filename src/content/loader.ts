@@ -321,13 +321,14 @@ export function neuzeitlicheGelehrteLoader() {
 		}),
 	} satisfies Loader;
 }
+
 export function orteLoader() {
 	return {
 		name: "orte-loader",
 		load: async ({ config, store, logger, watcher }) => {
 			const sheet = await loadSheet(
 				"1HRmAVE7p1ZytdiEesXuSxhEgCJO98je_7ZMFiuXILA4",
-				"A1:U300"
+				"A1:V300"
 			);
 
 			const row0: any = sheet![0];
@@ -397,6 +398,7 @@ export function orteLoader() {
 						herstellungstechniken: row["Herstellungstechniken"],
 						grabungen: row["Historische Aufarbeitung/ Grabungshistorie "],
 						misc: row["Andere wichtige Vermerke "],
+						objekte: row["Objekte"].split(";")
 					},
 				});
 			}
@@ -422,6 +424,7 @@ export function orteLoader() {
 			herstellungstechniken: z.string().optional(),
 			grabungen: z.string().optional(),
 			misc: z.string().optional(),
+			objekte: z.array(z.string()),
 		}),
 	} satisfies Loader;
 }

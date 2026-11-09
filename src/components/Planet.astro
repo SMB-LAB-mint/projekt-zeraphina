@@ -1,6 +1,12 @@
 ---
+interface Props {
+	name: string;
+}
+
+const props = Astro.props;
 ---
 
+<div id="planetName" data-name={props.name} />
 <div id="renderer" class="w-full h-full" />
 
 <script>
@@ -30,8 +36,10 @@
 	controls.enableZoom = false;
 	const loader = new GLTFLoader();
 
+	const planetName = document.getElementById("planetName")!.dataset["name"]!;
+
 	loader.load(
-		"/mars.glb",
+		"/" + planetName + ".glb",
 		function (gltf) {
 			scene.add(gltf.scene);
 		},

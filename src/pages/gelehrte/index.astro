@@ -1,5 +1,6 @@
 ---
 import Layout from "../../layouts/Layout.astro";
+import kaliniSuchen from "../../assets/kalini_suchen.png?url";
 
 import { getCollection } from "astro:content";
 
@@ -222,6 +223,7 @@ const neuzeitlicheGelehrteList = neuzeitlicheGelehrte.map((g) => {
 				Technikgeschichte
 			</button>
 		</nav>
+
 		<hr />
 
 		<h2>Antike</h2>
@@ -233,6 +235,7 @@ const neuzeitlicheGelehrteList = neuzeitlicheGelehrte.map((g) => {
 			))}
 		</ul>
 
+		<img src={kaliniSuchen} class="w-40 ml-auto mr-10" />
 		<hr />
 
 		<h2>Mittelalter</h2>

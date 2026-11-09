@@ -64,6 +64,12 @@
     "misc": {
       "type": "string"
     },
+    "objekte": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
     "$schema": {
       "type": "string"
     }
@@ -72,6 +78,7 @@
     "id",
     "name",
     "info",
-    "coords"
+    "coords",
+    "objekte"
   ]
 }
