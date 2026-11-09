@@ -1,5 +1,6 @@
 ---
 import LabMintLogo from "../assets/LAB.mint_Wortmarke_rgb.svg?url";
+import handIcon from "../assets/icons/nach-links-wischen.gif?url";
 
 interface Props {
 	mode: "illustration" | "content";
@@ -24,6 +25,13 @@ const props = Astro.props;
 		src={LabMintLogo}
 		class="absolute left-0 bottom-0 z-1 w-[15%] not-md:hidden"
 	/>
+
+	<div
+		class="absolute top-0 right-0 z-1 overflow-clip rounded-bl-4xl w-15"
+		id="hand-icon"
+	>
+		<img src={handIcon} />
+	</div>
 </div>
 
 <script>
