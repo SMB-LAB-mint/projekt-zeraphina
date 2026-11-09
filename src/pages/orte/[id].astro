@@ -3,7 +3,6 @@ import Layout from "../../layouts/Layout.astro";
 import { getCollection } from "astro:content";
 import OptionalProperty from "../../components/properties/OptionalProperty.astro";
 import Map from "../../components/Map.astro";
-import ListView from "../../components/properties/ListView.astro";
 import { commonNameToID } from "../../content/nameHandling";
 import { escapeIDs } from "../../content/linking";
 
@@ -142,20 +141,8 @@ const relevanteGelehrte = gelehrte
 				</li>
 
 				<li>
-					<OptionalProperty key="Objekte in der Sammlung des Museums für Islamische Kunst">
-						<Fragment
-							set:html={data.objekte
-								.map(
-									(id) =>
-										`<a href="https://id.smb.museum/object/${id.trim()}">${id.trim()}</a>`,
-								)
-								.join(",")}
-						/>
-					</OptionalProperty>
-				</li>
-
-				<li>
-					<strong>Weitere Informationen: </strong>{" "}
+					<strong>Weitere Informationen: </strong> <br />
+					<br />
 					<a
 						href={"https://explore.gnd.network/gnd/" + data.id}
 						rel="nofollow"
@@ -170,6 +157,12 @@ const relevanteGelehrte = gelehrte
 			src={"/orte_img/" + ort.id + ".jpg"}
 			onerror="this.style.display='none'"
 			class="max-h-[50%]"
+		/>
+
+		<iframe
+			width="100%"
+			height="500px"
+			src={`https://search.smb.museum/?sammlungen=Museum+für+Islamische+Kunst&has_images=true&q=${data.name}`}
 		/>
 	</main>
 </Layout>

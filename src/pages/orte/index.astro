@@ -14,9 +14,9 @@ const list = orte.map((o) => {
 
 <Layout>
 	<Map mode="content" />
-	<main class="p-3">
+	<main class="p-3 px-5">
 		<h1>Orte</h1>
-		<ul>
+		<ul class="*:mb-1">
 			{list.map((o) => (
 				<li>
 					<a href={"/orte/" + o.id}>{o.name}</a>

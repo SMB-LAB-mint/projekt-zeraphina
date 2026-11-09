@@ -8,6 +8,9 @@
     "name": {
       "type": "string"
     },
+    "kontinent": {
+      "type": "string"
+    },
     "info": {
       "type": "string"
     },
@@ -77,6 +80,7 @@
   "required": [
     "id",
     "name",
+    "kontinent",
     "info",
     "coords",
     "objekte"

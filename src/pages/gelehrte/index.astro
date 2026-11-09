@@ -116,7 +116,7 @@ const neuzeitlicheGelehrteList = neuzeitlicheGelehrte.map((g) => {
 </style>
 
 <Layout>
-	<main class="m-4">
+	<main class="p-3 px-10">
 		<h1>Gelehrte</h1>
 		<nav id="filter-nav" class="overflow-x-auto">
 			<button
@@ -227,7 +227,7 @@ const neuzeitlicheGelehrteList = neuzeitlicheGelehrte.map((g) => {
 		<hr />
 
 		<h2>Antike</h2>
-		<ul class="text-xl md:columns-2 filter-body">
+		<ul class="text-xl md:columns-2 filter-body *:mb-1">
 			{antikeGelehrteList.map((g) => (
 				<li data-scientific-fields={g.fields}>
 					<a href={"/gelehrte/" + g.id}>{g.name}</a>
@@ -239,7 +239,7 @@ const neuzeitlicheGelehrteList = neuzeitlicheGelehrte.map((g) => {
 		<hr />
 
 		<h2>Mittelalter</h2>
-		<ul class="text-xl md:columns-2 filter-body">
+		<ul class="text-xl md:columns-2 filter-body *:mb-1">
 			{arabischeGelehrteList.map((g) => (
 				<li data-scientific-fields={g.fields}>
 					<a href={"/gelehrte/" + g.id}>
@@ -252,7 +252,7 @@ const neuzeitlicheGelehrteList = neuzeitlicheGelehrte.map((g) => {
 		<hr />
 
 		<h2>Frühe Neuzeit und Gegenwart</h2>
-		<ul class="text-xl md:columns-2 filter-body">
+		<ul class="text-xl md:columns-2 filter-body *:mb-1">
 			{neuzeitlicheGelehrteList.map((g) => (
 				<li data-scientific-fields={g.fields}>
 					<a href={"/gelehrte/" + g.id}>{g.name}</a>

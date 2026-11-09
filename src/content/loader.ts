@@ -376,6 +376,7 @@ export function orteLoader() {
 					logger.error(`Failed to fetch JSON for ${id} ${row["Bezeichnung"]}`);
 					continue;
 				}
+
 				store.set({
 					id: commonNameToID(row["Bezeichnung"]),
 					data: {
@@ -407,6 +408,7 @@ export function orteLoader() {
 		schema: z.object({
 			id: z.string(),
 			name: z.string(),
+			kontinent: z.string(),
 			info: z.string(),
 			coords: z.array(z.number()).length(2),
 			modernesForschungszentrum: z.string().optional(),
