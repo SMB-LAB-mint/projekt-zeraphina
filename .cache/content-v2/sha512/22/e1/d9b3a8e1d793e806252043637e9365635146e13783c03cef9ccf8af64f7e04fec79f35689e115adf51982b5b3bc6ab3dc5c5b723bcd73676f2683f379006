@@ -1,0 +1,42 @@
+{
+  "@context" : "http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld",
+  "@type" : "place",
+  "@id" : "https://d-nb.info/gnd/4663265-7",
+  "describedBy" : {
+    "valid" : "2026-11-10T14:38:51Z",
+    "license" : "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id" : "https://hub.culturegraph.org/entityfacts/4663265-7"
+  },
+  "preferredName" : "Palacio del Partal Alto (Granada)",
+  "variantName" : [ "Alhambra Granada / Palacio del Partal Alto" ],
+  "associatedCountry" : [ {
+    "@id" : "https://d-nb.info/standards/vocab/gnd/geographic-area-code#XA-ES",
+    "preferredName" : "Spanien"
+  } ],
+  "associatedPlace" : [ {
+    "@id" : "https://d-nb.info/gnd/4021815-6",
+    "preferredName" : "Granada"
+  } ],
+  "isA" : [ {
+    "@id" : "https://d-nb.info/gnd/4044394-2",
+    "preferredName" : "Palast"
+  } ],
+  "biographicalOrHistoricalInformation" : "Ehem. Palast in den Jardines del Partal, Ende 13. Jh. unter Muhammad II erbaut, Anfang 18. Jh. aufgegeben, Reste 1929 ausgegraben",
+  "sameAs" : [ {
+    "@id" : "https://d-nb.info/gnd/4663265-7/about",
+    "collection" : {
+      "abbr" : "DNB",
+      "name" : "Gemeinsame Normdatei (GND) im Katalog der Deutschen Nationalbibliothek",
+      "publisher" : "Deutsche Nationalbibliothek",
+      "icon" : "https://www.dnb.de/SiteGlobals/Frontend/DNBWeb/Images/favicon.png?__blob=normal&v=4"
+    }
+  }, {
+    "@id" : "http://viaf.org/viaf/244296769",
+    "collection" : {
+      "abbr" : "VIAF",
+      "name" : "Virtual International Authority File (VIAF)",
+      "publisher" : "OCLC",
+      "icon" : "https://viaf.org/viaf/images/viaf.ico"
+    }
+  } ]
+}

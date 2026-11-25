@@ -5,6 +5,7 @@ import OptionalProperty from "../../components/properties/OptionalProperty.astro
 import Map from "../../components/Map.astro";
 import { commonNameToID } from "../../content/nameHandling";
 import { escapeIDs } from "../../content/linking";
+import ThreeDPlace from "../../components/3DPlace.astro";
 
 import "../../styles/prose.css";
 
@@ -33,7 +34,7 @@ const gelehrte = [
 ];
 
 const relevanteGelehrte = gelehrte
-	.filter((g) => g.data.places.some((ort) => ort == `!${data.id}`))
+	.filter((g) => g.data.places.some((o) => o.includes(data.id)))
 	.map(
 		(g) =>
 			`<a href="/gelehrte/${commonNameToID(g.data.commonName)}">${g.data.commonName}</a>`,
@@ -41,11 +42,20 @@ const relevanteGelehrte = gelehrte
 	.join(", ");
 ---
 
+<style is:global>
+	ol * a {
+		color: var(--color-accent-3);
+		font-weight: bold;
+		text-decoration: underline;
+	}
+</style>
+
 <Layout>
+	<h1 class="mx-3 -mb-4">{data.name}</h1>
 	<main class="p-3 md:grid-cols-2 gap-3 md:grid flex flex-col">
-		<Map mode="illustration" focus={data.coords} />
-		<div>
-			<h1>{data.name}</h1>
+		<!-- <Map mode="illustration" focus={data.coords} /> -->
+		<ThreeDPlace focus={data.coords} />
+		<div role="article">
 			<ol>
 				<li>
 					<i>{data.info}</i>
@@ -141,11 +151,23 @@ const relevanteGelehrte = gelehrte
 				</li>
 
 				<li>
+					<OptionalProperty key="Modernes Forschungszentrum">
+						{data.modernesForschungszentrum}
+					</OptionalProperty>
+				</li>
+
+				<li>
+					<OptionalProperty key="Forschungsstandort u.a. für">
+						{data.forschungsstandortFuer}
+					</OptionalProperty>
+				</li>
+
+				<li>
 					<strong>Weitere Informationen: </strong> <br />
-					<br />
 					<a
 						href={"https://explore.gnd.network/gnd/" + data.id}
 						rel="nofollow"
+						target="_blank"
 					>
 						&RightArrow; {data.name} im GND-Explorer
 					</a>

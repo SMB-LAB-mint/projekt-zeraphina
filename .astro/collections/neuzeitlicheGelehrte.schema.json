@@ -52,6 +52,12 @@
     "quote": {
       "type": "string"
     },
+    "externalInformation": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
     "accomplishments": {
       "type": "object",
       "properties": {
@@ -135,6 +141,12 @@
         "type": "string"
       }
     },
+    "externalImage": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
     "contemporaries": {
       "type": "array",
       "items": {
@@ -158,13 +170,14 @@
     }
   },
   "required": [
-    "id",
     "commonName",
     "lifeInfo",
     "areas",
     "places",
+    "externalInformation",
     "accomplishments",
     "works",
+    "externalImage",
     "contemporaries",
     "influencedBy",
     "influenceOn"

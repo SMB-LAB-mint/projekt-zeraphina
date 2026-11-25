@@ -8,20 +8,78 @@ const list = orte.map((o) => {
 	return {
 		name: o.data.name,
 		id: o.id,
+		kontinent: o.data.kontinent,
 	};
 });
 ---
 
 <Layout>
 	<Map mode="content" />
-	<main class="p-3 px-5">
+	<main class="p-3 px-5 text-xl">
 		<h1>Orte</h1>
-		<ul class="*:mb-1">
-			{list.map((o) => (
-				<li>
-					<a href={"/orte/" + o.id}>{o.name}</a>
-				</li>
-			))}
+		<h2>Afrika</h2>
+		<ul class="*:mb-1 md:columns-2">
+			{list
+				.filter((o) => o.kontinent == "Afrika")
+				.map((o) => (
+					<li>
+						<a href={"/orte/" + o.id}>{o.name}</a>
+					</li>
+				))}
+		</ul>
+
+		<hr />
+		<h2>Amerika</h2>
+		<ul class="*:mb-1 md:columns-2">
+			{list
+				.filter((o) => o.kontinent == "Amerika")
+				.map((o) => (
+					<li>
+						<a href={"/orte/" + o.id}>{o.name}</a>
+					</li>
+				))}
+		</ul>
+
+		<hr />
+		<h2>Asien</h2>
+		<ul class="*:mb-1 md:columns-2">
+			{list
+				.filter((o) => o.kontinent == "Asien")
+				.map((o) => (
+					<li>
+						<a href={"/orte/" + o.id}>{o.name}</a>
+					</li>
+				))}
+		</ul>
+
+		<hr />
+		<h2>Australien und Ozeanien</h2>
+		<ul class="*:mb-1 md:columns-2">
+			{list
+				.filter((o) => o.kontinent == "Australien und Ozeanien")
+				.map((o) => (
+					<li>
+						<a href={"/orte/" + o.id}>{o.name}</a>
+					</li>
+				))}
+		</ul>
+
+		<hr />
+		<h2>Europa</h2>
+		<ul class="*:mb-1 md:columns-2">
+			{list
+				.filter((o) => o.kontinent == "Europa")
+				.map((o) => (
+					<li>
+						<a href={"/orte/" + o.id}>{o.name}</a>
+					</li>
+				))}
 		</ul>
 	</main>
 </Layout>
+
+<style>
+	hr {
+		margin-top: 1em;
+	}
+</style>

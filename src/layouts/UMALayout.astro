@@ -24,9 +24,7 @@ const url = Astro.url.pathname;
 
 <Layout>
 	<h1 class="mx-3">{props.name}</h1>
-	<slot />
-	<hr />
-	<nav class="flex flex-col md:flex-row m-3 gap-3 *:h-full">
+	<nav class="grid xl:grid-cols-2 lg:grid-cols-2 grid-cols-1 gap-5 w-full px-5 py-10 xl:max-h-[10lh] lg:max-h-[16lh] mt-0 mb-5">
 		<BigButton href={url + "/stories"} accent="black">
 			<AnimatedIcon static={dracheIcon} animated={dracheIconAn} />
 			Stories
@@ -44,4 +42,6 @@ const url = Astro.url.pathname;
 			Unterrichtsmaterial
 		</BigButton>
 	</nav>
+	<hr />
+	<slot />
 </Layout>

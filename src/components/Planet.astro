@@ -22,7 +22,9 @@ const props = Astro.props;
 		1000,
 	);
 
-	const renderer = new THREE.WebGLRenderer();
+	const renderer = new THREE.WebGLRenderer({
+		antialias: true,
+	});
 
 	renderer.setClearAlpha(0);
 

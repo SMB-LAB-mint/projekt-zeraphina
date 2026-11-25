@@ -1,0 +1,19 @@
+---
+import Layout from "../../../../layouts/Layout.astro";
+import BigButton from "../../../../components/BigButton.astro";
+
+const url = Astro.url.pathname;
+---
+
+<Layout>
+	<main class="p-3">
+		<h1>M1: Metalle &ndash; Stories</h1>
+		<BigButton href={url + "/patina"}>
+			&rightarrow; Patina – Grüner wird es nicht!
+		</BigButton>
+
+		<BigButton href="/M1_Tauschierung.pdf#page=2">
+			&rightarrow; Tauschierung
+		</BigButton>
+	</main>
+</Layout>

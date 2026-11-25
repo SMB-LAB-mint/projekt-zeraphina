@@ -47,9 +47,11 @@ const neuzeitlicheGelehrteList = neuzeitlicheGelehrte.map((g) => {
 	filter.set("medizin", true);
 	filter.set("architektur", true);
 	filter.set("astronomie", true);
+	filter.set("astrologie", true);
 	filter.set("automaten", true);
 	filter.set("biologie", true);
 	filter.set("chemie", true);
+	filter.set("alchemie", true);
 	filter.set("mathematik", true);
 	filter.set("nautik", true);
 	filter.set("pharmazie", true);
@@ -57,6 +59,7 @@ const neuzeitlicheGelehrteList = neuzeitlicheGelehrte.map((g) => {
 	filter.set("physik", true);
 	filter.set("psychologie", true);
 	filter.set("geschichte", true);
+	filter.set("übersetzung", true);
 	filter.set("technikgeschichte", true);
 
 	function renderFilters() {
@@ -112,6 +115,10 @@ const neuzeitlicheGelehrteList = neuzeitlicheGelehrte.map((g) => {
 		* {
 			font-weight: bold;
 		}
+	}
+
+	h2 {
+		margin-top: 1lh;
 	}
 </style>
 
@@ -221,6 +228,30 @@ const neuzeitlicheGelehrteList = neuzeitlicheGelehrte.map((g) => {
 				class="bg-technik"
 			>
 				Technikgeschichte
+			</button>
+
+			<button
+				data-scientific-field="alchemie"
+				data-filter-active="true"
+				class="bg-chemie"
+			>
+				Alchemie
+			</button>
+
+			<button
+				data-scientific-field="astrologie"
+				data-filter-active="true"
+				class="bg-astro"
+			>
+				Astrologie
+			</button>
+
+			<button
+				data-scientific-field="übersetzung"
+				data-filter-active="true"
+				class="bg-geschichte"
+			>
+				Übersetzung
 			</button>
 		</nav>
 

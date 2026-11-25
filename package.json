@@ -12,15 +12,17 @@
     "astro": "astro"
   },
   "dependencies": {
+    "3d-tiles-renderer": "^0.5.4",
     "@tailwindcss/vite": "^4.3.3",
     "any-ascii": "^0.3.3",
     "astro": "^7.3.3",
     "cesium": "^1.146.0",
     "googleapis": "^185.0.0",
     "maplibre-gl": "^6.10.0",
+    "maplibre-gl-three": "^3.0.2",
     "node-fetch-cache": "^5.1.1",
     "tailwindcss": "^4.3.3",
-    "three": "^0.186.1"
+    "three": "^0.187.0"
   },
   "allowScripts": {
     "esbuild": true

@@ -16,7 +16,7 @@ export function gelehrteLoader() {
 		load: async ({ config, store, logger, watcher }) => {
 			const sheet = await loadSheet(
 				"1wOtVYqerMXV6lofngYYXtOWv8YN5Hn_n9FXsOvs6W9U",
-				"A1:AC60"
+				"A1:AZ200"
 			);
 			const row0: any = sheet![0];
 			store.clear();
@@ -29,11 +29,7 @@ export function gelehrteLoader() {
 					...row0.map((k, i) => ({ [k]: row_raw[i] ? row_raw[i] : "" })),
 				);
 
-				const id: string = row["ID"];
-				if (!id) {
-					logger.error(`Could not assign an ID to row ${i + 1}: ${row_raw.length} keys found`)
-					continue;
-				}
+				const id = row["ID"];
 
 				store.set({
 					id: commonNameToID(row["Name (bekannte Form)"]),
@@ -42,10 +38,12 @@ export function gelehrteLoader() {
 						commonName: row["Name (bekannte Form)"],
 						latinName: row["Name (latinisiert)"],
 						arabicName: row["Name (arabisch, langform, Umschrift)"],
+						otherNames: row["Andere Namen"].split(";"),
 						gndId: id.startsWith("GND:") ? id.replace("GND:", "") : null,
 						wdId: id.startsWith("WD:") ? id.replace("WD:", "") : null,
 
 						quote: row["Zitate"],
+
 						lifeInfo: {
 							birthDate: row["Geburtsdatum"],
 							birthPlace: row["Geburtsort"],
@@ -64,9 +62,13 @@ export function gelehrteLoader() {
 							medicine: row["M5-1 Medizin und Körper"].split(";"),
 							biology: row["M5-2 Biologie  Flora und Fauna"].split(";"),
 							pharmaceutics: row["M5-3 Botanik und Pharmazie"].split(";"),
+							optics: row["M6 Optik"].split(";"),
+							astronomy: row["M7 Astronomie"].split(";"),
 						},
 
 						works: row["Bedeutende Werke"].split(";"),
+						externalImage: row["Externe Abbildung"].split(";"),
+
 						contemporaries: row["Weggefährten / zeitgleich mit"].split(";"),
 						influencedBy: row["Beeinflusst durch"].split(";"),
 						influenceOn: row["Einfluss"].split(";"),
@@ -76,10 +78,11 @@ export function gelehrteLoader() {
 		},
 
 		schema: z.object({
-			id: z.string(),
+			id: z.string().optional(),
 			commonName: z.string(),
 			latinName: z.string().optional(),
 			arabicName: z.string().optional(),
+			otherNames: z.array(z.string()),
 			gndId: z.string().optional(),
 			wdId: z.string().optional(),
 			lifeInfo: z.object({
@@ -108,6 +111,7 @@ export function gelehrteLoader() {
 			}),
 
 			works: z.array(z.string()),
+			externalImage: z.array(z.string()),
 			contemporaries: z.array(z.string()),
 			influencedBy: z.array(z.string()),
 			influenceOn: z.array(z.string()),
@@ -121,7 +125,7 @@ export function antikeGelehrteLoader() {
 		load: async ({ config, store, logger, watcher }) => {
 			const sheet = await loadSheet(
 				"1aUhqiXMj6QG7ak6Fvhn1X6racrz8Y3ynmcVttuENDlI",
-				"A1:AD60"
+				"A1:AZ100"
 			);
 			const row0: any = sheet![0];
 			store.clear();
@@ -134,11 +138,7 @@ export function antikeGelehrteLoader() {
 					...row0.map((k, i) => ({ [k]: row_raw[i] ? row_raw[i] : "" })),
 				);
 
-				const id: string = row["ID"];
-				if (!id) {
-					logger.error(`Could not assign an ID to row ${i + 1}: ${row_raw.length} keys found`)
-					continue;
-				}
+				const id = row["ID"];
 
 				store.set({
 					id: commonNameToID(row["Name (bekannte Form)"]),
@@ -168,9 +168,13 @@ export function antikeGelehrteLoader() {
 							medicine: row["M5-1 Medizin und Körper"].split(";"),
 							biology: row["M5-2 Biologie  Flora und Fauna"].split(";"),
 							pharmaceutics: row["M5-3 Botanik und Pharmazie"].split(";"),
+							optics: row["M6 Optik"].split(";"),
+							astronomy: row["M7 Astronomie"].split(";"),
 						},
 
 						works: row["Bedeutende Werke"].split(";"),
+						externalImage: row["Externe Abbildung"].split(";"),
+
 						contemporaries: row["Weggefährten / zeitgleich mit"].split(";"),
 						influencedBy: row["Beeinflusst durch"].split(";"),
 						influenceOn: row["Einfluss"].split(";"),
@@ -180,7 +184,7 @@ export function antikeGelehrteLoader() {
 		},
 
 		schema: z.object({
-			id: z.string(),
+			id: z.string().optional(),
 			commonName: z.string(),
 			latinName: z.string().optional(),
 			arabicName: z.string().optional(),
@@ -192,6 +196,7 @@ export function antikeGelehrteLoader() {
 				deathDate: z.string().optional(),
 				deathPlace: z.string().optional(),
 			}),
+
 			areas: z.array(z.string()),
 			places: z.array(z.string()),
 			quote: z.string().optional(),
@@ -212,6 +217,7 @@ export function antikeGelehrteLoader() {
 			}),
 
 			works: z.array(z.string()),
+			externalImage: z.array(z.string()),
 			contemporaries: z.array(z.string()),
 			influencedBy: z.array(z.string()),
 			influenceOn: z.array(z.string()),
@@ -225,7 +231,7 @@ export function neuzeitlicheGelehrteLoader() {
 		load: async ({ config, store, logger, watcher }) => {
 			const sheet = await loadSheet(
 				"1ohwkwdnja_-0XAgMUSbjgyd9fzOocdPtvB6CUVMGfY0",
-				"A1:AC60"
+				"A1:AZ100"
 			);
 			const row0: any = sheet![0];
 			store.clear();
@@ -238,11 +244,7 @@ export function neuzeitlicheGelehrteLoader() {
 					...row0.map((k, i) => ({ [k]: row_raw[i] ? row_raw[i] : "" })),
 				);
 
-				const id: string = row["ID"];
-				if (!id) {
-					logger.error(`Could not assign an ID to row ${i + 1}: ${row_raw.length} keys found`)
-					continue;
-				}
+				const id = row["ID"];
 
 				store.set({
 					id: commonNameToID(row["Name (bekannte Form)"]),
@@ -261,6 +263,7 @@ export function neuzeitlicheGelehrteLoader() {
 						areas: row["Fachgebiete"].split(";"),
 						places: row["Orte"].split(";"),
 						quote: row["Zitate"],
+						externalInformation: row["Externe Informationen"].split(";"),
 
 						accomplishments: {
 							general: row["Errungenschaften (allgemein)"].split(";"),
@@ -271,9 +274,12 @@ export function neuzeitlicheGelehrteLoader() {
 							medicine: row["M5-1 Medizin und Körper"].split(";"),
 							biology: row["M5-2 Biologie  Flora und Fauna"].split(";"),
 							pharmaceutics: row["M5-3 Botanik und Pharmazie"].split(";"),
+							optics: row["M6 Optik"].split(";"),
+							astronomy: row["M7 Astronomie"].split(";"),
 						},
 
 						works: row["Bedeutende Werke"].split(";"),
+						externalImage: row["Externe Abbildung"].split(";"),
 						contemporaries: row["Weggefährten / zeitgleich mit"].split(";"),
 						influencedBy: row["Beeinflusst durch"].split(";"),
 						influenceOn: row["Einfluss"].split(";"),
@@ -283,7 +289,7 @@ export function neuzeitlicheGelehrteLoader() {
 		},
 
 		schema: z.object({
-			id: z.string(),
+			id: z.string().optional(),
 			commonName: z.string(),
 			latinName: z.string().optional(),
 			arabicName: z.string().optional(),
@@ -298,6 +304,7 @@ export function neuzeitlicheGelehrteLoader() {
 			areas: z.array(z.string()),
 			places: z.array(z.string()),
 			quote: z.string().optional(),
+			externalInformation: z.array(z.string()),
 
 			accomplishments: z.object({
 				general: z.array(z.string()).optional(),
@@ -315,6 +322,7 @@ export function neuzeitlicheGelehrteLoader() {
 			}),
 
 			works: z.array(z.string()),
+			externalImage: z.array(z.string()),
 			contemporaries: z.array(z.string()),
 			influencedBy: z.array(z.string()),
 			influenceOn: z.array(z.string()),
@@ -328,7 +336,7 @@ export function orteLoader() {
 		load: async ({ config, store, logger, watcher }) => {
 			const sheet = await loadSheet(
 				"1HRmAVE7p1ZytdiEesXuSxhEgCJO98je_7ZMFiuXILA4",
-				"A1:V300"
+				"A1:X300"
 			);
 
 			const row0: any = sheet![0];
@@ -341,7 +349,6 @@ export function orteLoader() {
 					// @ts-ignore
 					...row0.map((k, i) => ({ [k]: row_raw[i] ? row_raw[i] : "" })),
 				);
-
 
 				const id: string = row["GND-Nummer"];
 				if (!id) {
@@ -385,6 +392,9 @@ export function orteLoader() {
 						info,
 						coords,
 						modernesForschungszentrum: row["Modernes Forschungszentrum"],
+						forschungsstandortFuer: row["Forschungsstandort"],
+						kontinent: row["Kontinent"],
+						externeLinks: row["Links"],
 						krankenhaus: row["Krankenhaus"],
 						universitaet: row["Universität"],
 						maezen: row["Mäzen"],
@@ -399,19 +409,21 @@ export function orteLoader() {
 						herstellungstechniken: row["Herstellungstechniken"],
 						grabungen: row["Historische Aufarbeitung/ Grabungshistorie "],
 						misc: row["Andere wichtige Vermerke "],
-						objekte: row["Objekte"].split(";")
+						objekte: row["Objekte"]
 					},
 				});
 			}
 		},
 
 		schema: z.object({
-			id: z.string(),
+			id: z.string().optional(),
 			name: z.string(),
 			kontinent: z.string(),
 			info: z.string(),
 			coords: z.array(z.number()).length(2),
 			modernesForschungszentrum: z.string().optional(),
+			externeLinks: z.string().optional(),
+			forschungsstandortFuer: z.array(z.string()),
 			krankenhaus: z.string().optional(),
 			universitaet: z.string().optional(),
 			maezen: z.string().optional(),
@@ -427,48 +439,6 @@ export function orteLoader() {
 			grabungen: z.string().optional(),
 			misc: z.string().optional(),
 			objekte: z.array(z.string()),
-		}),
-	} satisfies Loader;
-}
-
-export function glossarLoader() {
-	return {
-		name: "glossar-loader",
-		load: async ({ config, store, logger, watcher }) => {
-			const sheet = await loadSheet(
-				"115A-JeUujpEqYscmYoWE5bKSIziOc6v43zyKWiAKLrk",
-				"A1:B200"
-			);
-			const row0: any = sheet![0];
-			store.clear();
-
-			for (let i = 1; i < sheet!.length; i++) {
-				let row_raw: any = sheet![i];
-
-				const row = Object.assign(
-					// @ts-ignore
-					...row0.map((k, i) => ({ [k]: row_raw[i] ? row_raw[i] : "" })),
-				);
-
-				const id: string = row["ID"];
-				if (!id) {
-					logger.error(`Could not assign an ID to row ${i + 1}: ${row_raw.length} keys found`)
-					continue;
-				}
-
-				store.set({
-					id: commonNameToID(row["Name (bekannte Form)"]),
-					data: {
-						term: row["Begriff"],
-						explanation: row["Erklärung"]
-					},
-				});
-			}
-		},
-
-		schema: z.object({
-			term: z.string().nonoptional(),
-			explanation: z.string().nonoptional()
 		}),
 	} satisfies Loader;
 }

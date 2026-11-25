@@ -25,6 +25,15 @@
     "modernesForschungszentrum": {
       "type": "string"
     },
+    "externeLinks": {
+      "type": "string"
+    },
+    "forschungsstandortFuer": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
     "krankenhaus": {
       "type": "string"
     },
@@ -78,11 +87,11 @@
     }
   },
   "required": [
-    "id",
     "name",
     "kontinent",
     "info",
     "coords",
+    "forschungsstandortFuer",
     "objekte"
   ]
 }

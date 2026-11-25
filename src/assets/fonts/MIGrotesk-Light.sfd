@@ -22,7 +22,7 @@ OS2Version: 4
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 1
 CreationTime: 1729530994
-ModificationTime: 1792578571
+ModificationTime: 1794301169
 PfmFamily: 17
 TTFWeight: 300
 TTFWidth: 5
@@ -197,17 +197,17 @@ ChainSub2: glyph "'locl' Localized Forms in Latin lookup 3 subtable" 0 0 0 2
 EndFPST
 LangName: 1033 "Copyright +AKkA 2012 - 2024 by Hanno Bennert. All rights reserved." "" "Regular" "2.024;PTYP;MIGrotesk-Light" "" "Version 2.024" "" "MI Grotesk is a trademark of Hanno Bennert." "Ingo Preuss" "Hanno Bennert" "Copyright (c) 2012 - 2024 by Hanno Bennert. All rights reserved." "www.preusstype.com" "https://hn2o.cargo.site/" "You may use this font as permitted by the EULA for the product in which this font is included to display and print content. You may only (i) embed this font in content as permitted by the embedding restrictions included in this font; and (ii) temporarily download this font to a printer or other output device to help print content." "https://hn2o.cargo.site/" "" "MI Grotesk" "Light"
 DesignSize: 120
-OtfFeatName: 'ss04' 1033 "Alternative f+APwA-r Kleinbuchstaben a und g"
-OtfFeatName: 'ss03' 1033 "Alternative f+APwA-r Kleinbuchstabe l"
-OtfFeatName: 'ss02' 1033 "Alternative f+APwA-r Kleinbuchstaben i und j"
 OtfFeatName: 'ss01' 1033 "Alternative f+APwA-r Grossbuchstabe I"
+OtfFeatName: 'ss02' 1033 "Alternative f+APwA-r Kleinbuchstaben i und j"
+OtfFeatName: 'ss03' 1033 "Alternative f+APwA-r Kleinbuchstabe l"
+OtfFeatName: 'ss04' 1033 "Alternative f+APwA-r Kleinbuchstaben a und g"
 Encoding: UnicodeBmp
 UnicodeInterp: none
 NameList: AGL For New Fonts
 DisplaySize: -128
 AntiAlias: 1
 FitToEm: 0
-WinInfo: 7672 14 7
+WinInfo: 361 19 8
 BeginPrivate: 8
 BlueValues 31 [-12 0 512 524 692 704 724 736]
 OtherBlues 11 [-212 -200]
@@ -225,7 +225,7 @@ Grid
  237 -700 l 1024
 EndSplineSet
 AnchorClass2: "Anchor-0" "'mark' Mark Positioning in Latin lookup 3 subtable" "Anchor-1" "'mark' Mark Positioning in Latin lookup 3 subtable" "Anchor-2" "'mark' Mark Positioning in Latin lookup 4 subtable" "Anchor-3" "'mark' Mark Positioning in Latin lookup 5 subtable" "Anchor-4" "'mark' Mark Positioning in Latin lookup 6 subtable"
-BeginChars: 65581 440
+BeginChars: 65581 442
 
 StartChar: .notdef
 Encoding: 65536 -1 0
@@ -494,22 +494,22 @@ SplineSet
  404 10 l 2
  404 2 402 0 394 0 c 2
  64 0 l 2
-225 596 m 2
- 221 596 219 597 215 599 c 2
- 94 667 l 2
- 90 669 88 672 90 678 c 2
- 96 698 l 2
- 97 702 100 704 106 701 c 2
- 226 643 l 1
- 230 643 l 1
- 350 701 l 2
- 356 704 359 702 360 698 c 2
- 366 678 l 2
- 367 676 367 675 367 674 c 0
- 367 670 365 668 362 667 c 2
- 241 599 l 2
- 237 597 235 596 231 596 c 2
- 225 596 l 2
+225 596 m 6
+ 221 596 219 597 215 599 c 6
+ 94 667 l 6
+ 90 669 88 672 90 678 c 6
+ 96 698 l 6
+ 97 702 100 704 106 701 c 6
+ 226 643 l 5
+ 230 643 l 5
+ 350 701 l 6
+ 356 704 359 702 360 698 c 6
+ 366 678 l 6
+ 367 676 367 675 367 674 c 4
+ 367 670 365 668 362 667 c 6
+ 241 599 l 6
+ 237 597 235 596 231 596 c 6
+ 225 596 l 6
 EndSplineSet
 Validated: 1
 EndChar
@@ -3361,7 +3361,7 @@ SplineSet
  163 700 179 684 179 664 c 0xf0
  179 644 163 628 143 628 c 0
 EndSplineSet
-Validated: 1048577
+Validated: 1
 Substitution2: "Single Substitution lookup 19 subtable" uni0237
 Substitution2: "'ss02' Style Set 2 in Latin lookup 11 subtable" j.ss02
 AlternateSubs2: "'aalt' Access All Alternates in Latin lookup 0 subtable" j.ss02
@@ -3607,7 +3607,7 @@ SplineSet
  130 196 l 2
  130 108 180 30 288 30 c 0
 EndSplineSet
-Validated: 1048577
+Validated: 1
 Kerns2: 94 -5 "'kern' Horizontal Kerning in Latin lookup 2 per glyph data 0"
 EndChar
 
@@ -3649,7 +3649,7 @@ SplineSet
  108 172 l 2
  108 84 144 30 242 30 c 0
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: r
@@ -3973,7 +3973,7 @@ SplineSet
  245 -84 l 2
  215 -165 191 -206 120 -206 c 0
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: z
@@ -9451,7 +9451,7 @@ SplineSet
  372 662 370 660 366 659 c 2
  186 604 l 2
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: thorn
@@ -9537,7 +9537,7 @@ SplineSet
  170 691 186 675 186 655 c 0
  186 635 170 619 150 619 c 0
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: abreve
@@ -10039,7 +10039,7 @@ SplineSet
  166 -88 l 2
  166 -170 126 -206 62 -206 c 0
 EndSplineSet
-Validated: 1048577
+Validated: 1
 Substitution2: "'ss02' Style Set 2 in Latin lookup 11 subtable" uni0237.ss02
 AlternateSubs2: "'aalt' Access All Alternates in Latin lookup 0 subtable" uni0237.ss02
 EndChar
@@ -11037,7 +11037,7 @@ SplineSet
  140 663 l 1
  20 605 l 2
 EndSplineSet
-Validated: 1048577
+Validated: 1
 Substitution2: "'ss02' Style Set 2 in Latin lookup 11 subtable" jcircumflex.ss02
 AlternateSubs2: "'aalt' Access All Alternates in Latin lookup 0 subtable" jcircumflex.ss02
 EndChar
@@ -12819,7 +12819,7 @@ SplineSet
  313 604 310 602 304 604 c 2
  124 659 l 2
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: ycircumflex
@@ -12872,7 +12872,7 @@ SplineSet
  244 663 l 1
  124 605 l 2
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: zacute
@@ -18413,7 +18413,7 @@ SplineSet
  138 -88 l 2
  138 -170 98 -206 34 -206 c 0
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: j.ss02
@@ -18446,7 +18446,7 @@ SplineSet
  137 700 153 684 153 664 c 0xf0
  153 644 137 628 117 628 c 0
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: jcircumflex.ss02
@@ -18490,7 +18490,7 @@ SplineSet
  114 663 l 1
  -6 605 l 2
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: l.ss03
@@ -19018,7 +19018,7 @@ SplineSet
  108 207 l 2xf4
  108 137 128 66 241 66 c 0
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: gbreve.ss04
@@ -19080,7 +19080,7 @@ SplineSet
  386 624 338 598 270 598 c 2
  212 598 l 2
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: gcircumflex.ss04
@@ -19143,7 +19143,7 @@ SplineSet
  239 663 l 1
  119 605 l 2
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni0123.ss04
@@ -19198,7 +19198,7 @@ SplineSet
  269 638 284 622 284 601 c 0
  284 579 265 559 243 559 c 0
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: gdotaccent.ss04
@@ -19250,7 +19250,7 @@ SplineSet
  262 700 278 684 278 664 c 0
  278 644 262 628 242 628 c 0
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: arrowdown
@@ -19615,7 +19615,7 @@ SplineSet
  417 117 l 2xed
  417 35 358 -12 236 -12 c 0
 EndSplineSet
-Validated: 524289
+Validated: 1
 EndChar
 
 StartChar: uni1E62
@@ -19742,7 +19742,7 @@ SplineSet
     0 0 z
   EndSpiro
 EndSplineSet
-Validated: 524289
+Validated: 1
 EndChar
 
 StartChar: uni1E25
@@ -20174,6 +20174,138 @@ SplineSet
  136 10 l 2
  136 2 134 0 126 0 c 2
  98 0 l 2
+EndSplineSet
+EndChar
+
+StartChar: Gcaron
+Encoding: 486 486 440
+Width: 588
+Flags: HW
+HStem: -12 45<187.362 420.304> 293 46<305 470> 512 21G<472 507> 659 45<187.362 399.354>
+VStem: 70 48<103.176 588.824> 470 48<67.2768 293 513.862 588.627>
+AnchorPoint: "Anchor-1" 294 692 basechar 0
+AnchorPoint: "Anchor-0" 294 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+278 753 m 6
+ 274 753 272 754 268 756 c 6
+ 147 824 l 6
+ 143 826 141 829 143 835 c 6
+ 149 855 l 6
+ 150 859 153 861 159 858 c 6
+ 279 800 l 5
+ 283 800 l 5
+ 403 858 l 6
+ 409 861 412 859 413 855 c 6
+ 419 835 l 6
+ 420 833 420 832 420 831 c 4
+ 420 827 418 825 415 824 c 6
+ 294 756 l 6
+ 290 754 288 753 284 753 c 6
+ 278 753 l 6
+292 -12 m 0
+ 140 -12 70 68 70 192 c 2
+ 70 500 l 2
+ 70 624 140 704 292 704 c 0
+ 440 704 503 636 515 528 c 1
+ 515 522 l 2
+ 515 518 514 516 507 515 c 2
+ 479 512 l 1
+ 475 512 l 2
+ 469 512 468 514 467 522 c 0
+ 458 603 420 659 292 659 c 0
+ 162 659 118 594 118 492 c 2
+ 118 200 l 2
+ 118 98 162 33 292 33 c 0
+ 374 33 433 56 462 75 c 0
+ 468 79 470 83 470 92 c 2
+ 470 287 l 2
+ 470 292 469 293 464 293 c 2
+ 315 293 l 2
+ 307 293 305 295 305 303 c 2
+ 305 329 l 2
+ 305 337 307 339 315 339 c 2
+ 508 339 l 2
+ 516 339 518 337 518 329 c 2
+ 518 72 l 2
+ 518 60 516 54 507 48 c 0
+ 440 5 362 -12 292 -12 c 0
+EndSplineSet
+EndChar
+
+StartChar: gcaron
+Encoding: 487 487 441
+Width: 510
+Flags: HW
+HStem: -212 42<137.014 381.386> 28 42<136.328 386.488> 190 42<150.68 322.858> 468 44<383.094 480> 482 42<142.547 322.755>
+VStem: 50 44<-134.867 -2.35724> 58 46<266.291 444.702> 84 43<80.4776 167.768> 362 46<266.291 445.336> 424 44<-135.674 -3.9688>
+AnchorPoint: "Anchor-1" 234 512 basechar 0
+AnchorPoint: "Anchor-0" 256 -200 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+235 576 m 6
+ 231 576 229 577 225 579 c 6
+ 104 647 l 6
+ 100 649 98 652 100 658 c 6
+ 106 678 l 6
+ 107 682 110 684 116 681 c 6
+ 236 623 l 5
+ 240 623 l 5
+ 360 681 l 6
+ 366 684 369 682 370 678 c 6
+ 376 658 l 6
+ 377 656 377 655 377 654 c 4
+ 377 650 375 648 372 647 c 6
+ 251 579 l 6
+ 247 577 245 576 241 576 c 6
+ 235 576 l 6
+260 -212 m 0xf1c0
+ 124 -212 50 -173 50 -83 c 2
+ 50 -59 l 2xf4c0
+ 50 -15 70 22 116 46 c 1
+ 116 50 l 1
+ 92 69 84 84 84 114 c 0xf1c0
+ 84 146 94 174 138 202 c 1
+ 138 206 l 1
+ 90 227 58 267 58 339 c 2
+ 58 375 l 2
+ 58 469 114 524 234 524 c 0xeac0
+ 283 524 323 515 355 493 c 1
+ 386 503 l 2
+ 406 510 422 512 447 512 c 2
+ 470 512 l 2
+ 478 512 480 510 480 502 c 2
+ 480 478 l 2
+ 480 470 478 468 470 468 c 2
+ 383 468 l 1
+ 383 465 l 1
+ 405 434 408 399 408 371 c 2
+ 408 339 l 2
+ 408 245 352 190 234 190 c 0
+ 217 190 196 190 185 191 c 1
+ 145 175 127 148 127 122 c 0
+ 127 82 154 70 202 70 c 2
+ 280 70 l 2
+ 396 70 468 31 468 -59 c 2
+ 468 -78 l 2
+ 468 -173 394 -212 260 -212 c 0xf1c0
+260 -170 m 0
+ 374 -170 424 -143 424 -78 c 2
+ 424 -61 l 2
+ 424 1 378 28 280 28 c 2
+ 156 28 l 1
+ 118 12 94 -21 94 -61 c 2
+ 94 -81 l 2
+ 94 -143 144 -170 260 -170 c 0
+234 232 m 0
+ 328 232 362 267 362 343 c 2
+ 362 367 l 2
+ 362 443 328 482 234 482 c 0
+ 138 482 104 447 104 371 c 2
+ 104 343 l 2xeac0
+ 104 267 138 232 234 232 c 0
 EndSplineSet
 EndChar
 EndChars

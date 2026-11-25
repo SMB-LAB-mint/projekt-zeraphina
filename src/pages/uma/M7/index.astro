@@ -1,16 +1,25 @@
 ---
 import BigButton from "../../../components/BigButton.astro";
 import UMALayout from "../../../layouts/UMALayout.astro";
+import AnimatedIcon from "../../../components/AnimatedIcon.astro";
+import saturnIconAn from "../../../assets/icons/planet-buch.gif?url";
+import saturnIcon from "../../../assets/icons/planet-buch.svg?url";
+import sterneIconAn from "../../../assets/icons/meteorregen.gif?url";
+import sterneIcon from "../../../assets/icons/meteorregen.svg?url";
 
 const url = Astro.url.pathname;
 ---
 
 <UMALayout id="M7" name="Astronomie">
-	<BigButton href={url + "/planeten/mars"}>&RightArrow; Mars</BigButton>
-	<BigButton href={url + "/planeten/erde"}>&RightArrow; Erde</BigButton>
-	<BigButton href={url + "/planeten/venus"}>&RightArrow; Venus</BigButton>
-	<BigButton href={url + "/planeten/merkur"}>&RightArrow; Merkur</BigButton>
-	<BigButton href={url + "/planeten/uranus"}>&RightArrow; Uranus</BigButton>
-	<BigButton href={url + "/planeten/saturn"}>&RightArrow; Saturn</BigButton>
-	<iframe class="w-full h-dvh" src="https://stellarium-web.org/"></iframe>
+	<div class="w-full flex flex-col md:flex-row gap-5 p-5">
+		<BigButton href={url + "/stellarium"} accent="black">
+			<AnimatedIcon animated={sterneIconAn} static={sterneIcon} />
+			Virtueller Sternenhimmel
+		</BigButton>
+
+		<BigButton href={url + "/planeten/mars"} accent="black">
+			<AnimatedIcon animated={saturnIconAn} static={saturnIcon} />
+			3D-Mars
+		</BigButton>
+	</div>
 </UMALayout>

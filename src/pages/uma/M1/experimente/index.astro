@@ -1,0 +1,32 @@
+---
+import Layout from "../../../../layouts/Layout.astro";
+import BigButton from "../../../../components/BigButton.astro";
+
+const url = Astro.url.pathname;
+---
+
+<Layout>
+	<main class="p-3">
+		<h1>M1: Metalle &ndash; Experimente</h1>
+		<BigButton href="/M1_Experimente.pdf#page=1">
+			&rightarrow; Magie! &ndash; Magnetismus
+		</BigButton>
+
+		<BigButton href="/M1_Experimente.pdf#page=2">
+			&rightarrow; Hitze! &ndash; Wärmeleitung
+		</BigButton>
+
+		<BigButton href="/M1_Experimente.pdf#page=3">
+			&rightarrow; Leicht wie eine Feder! &ndash; Leichtmetalle im Alltag
+		</BigButton>
+
+		<BigButton href="/M1_Experimente.pdf#page=5">
+			&rightarrow; Gravur! &ndash; Gravierung auf Metalloberfläche
+		</BigButton>
+
+		<BigButton href="/M1_Experimente.pdf#page=6">
+			&rightarrow; Sein oder nicht sein? &ndash; Oberfläche einer
+			Kupfermünze oxidieren
+		</BigButton>
+	</main>
+</Layout>

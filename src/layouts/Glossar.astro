@@ -1,0 +1,61 @@
+---
+import { loadSheet } from "../content/googleSheets";
+import Layout from "../layouts/Layout.astro";
+
+interface Props {
+	sheetId: string;
+	title: string;
+}
+
+const props = Astro.props;
+
+const data = await loadSheet(props.sheetId, "A1:B300");
+const header = data![0];
+
+let items = [];
+for (let i = 1; i < data!.length; i++) {
+	items.push(data![i]);
+}
+---
+
+<Layout>
+	<main class="p-3 overflow-x-hidden">
+		<h1>Glossar für {props.title}</h1>
+		<table class="md:max-w-[70%]">
+			<thead class="not-md:hidden">
+				<tr>
+					{header.map((h) => (
+						<th>{h}</th>
+					))}
+				</tr>
+			</thead>
+			<tbody>
+				{items.map((i) => (
+					<tr class="not-md:flex not-md:flex-col not-md:*:text-left">
+						<td class="italic text-right">{i[0]}</td>
+						<td>{i[1]}</td>
+					</tr>
+				))}
+			</tbody>
+		</table>
+	</main>
+</Layout>
+
+<style>
+	table {
+		border-collapse: collapse;
+	}
+
+	thead {
+		text-align: left;
+		border-bottom-width: 1pt;
+		font-size: var(--text-xl);
+	}
+
+	th,
+	td {
+		padding: 0.6em;
+		overflow-wrap: break-word;
+		vertical-align: text-top;
+	}
+</style>

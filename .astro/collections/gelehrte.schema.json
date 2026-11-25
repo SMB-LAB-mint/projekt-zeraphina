@@ -14,6 +14,12 @@
     "arabicName": {
       "type": "string"
     },
+    "otherNames": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
     "gndId": {
       "type": "string"
     },
@@ -135,6 +141,12 @@
         "type": "string"
       }
     },
+    "externalImage": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
     "contemporaries": {
       "type": "array",
       "items": {
@@ -158,13 +170,14 @@
     }
   },
   "required": [
-    "id",
     "commonName",
+    "otherNames",
     "lifeInfo",
     "areas",
     "places",
     "accomplishments",
     "works",
+    "externalImage",
     "contemporaries",
     "influencedBy",
     "influenceOn"

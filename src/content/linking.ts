@@ -27,10 +27,22 @@ export async function escapeIDs(text: string) {
 	const regex = new RegExp("!GND:[\\d | X | \\- ]+", "g")
 	const matches = text.matchAll(regex)
 
+	const comment_regex = new RegExp("\\*.*\\*", "g")
+
+	text = text.replaceAll(comment_regex, "")
+
 	for (let match of matches) {
 		let id_cleaned = match[0].replace("!GND:", "").trim()
 		let name = await getNameFromID(id_cleaned);
 		text = text.replaceAll(match[0], `<a href='/resolve/gnd/${id_cleaned}'>${name}</a>`)
+	}
+
+	const italic_regex = new RegExp("#.*#", "g")
+	const italics_matches = text.matchAll(italic_regex)
+
+	for (let match of italics_matches) {
+		let text_cleaned = match[0].replaceAll("#", "").trim()
+		text = text.replaceAll(match[0], `<i>${text_cleaned}</i>`)
 	}
 
 	return text

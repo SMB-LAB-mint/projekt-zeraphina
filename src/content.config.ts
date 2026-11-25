@@ -1,5 +1,5 @@
 import { defineCollection } from "astro:content";
-import { antikeGelehrteLoader, gelehrteLoader, glossarLoader, neuzeitlicheGelehrteLoader, orteLoader } from "./content/loader"
+import { antikeGelehrteLoader, gelehrteLoader, neuzeitlicheGelehrteLoader, orteLoader } from "./content/loader"
 
 const gelehrte = defineCollection({
 	loader: gelehrteLoader()
@@ -17,8 +17,4 @@ const orte = defineCollection({
 	loader: orteLoader()
 })
 
-const glossar = defineCollection({
-	loader: glossarLoader()
-})
-
-export const collections = {gelehrte, antikeGelehrte, neuzeitlicheGelehrte, orte, glossar}
+export const collections = {gelehrte, antikeGelehrte, neuzeitlicheGelehrte, orte}

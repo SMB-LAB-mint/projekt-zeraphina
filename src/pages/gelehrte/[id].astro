@@ -30,11 +30,23 @@ export async function getStaticPaths() {
 // 2. For your template, you can get the entry directly from the prop
 const { gelehrter } = Astro.props;
 const data = gelehrter.data;
+
+let externalInfo: string[] = [];
+
+if (gelehrter.collection == "neuzeitlicheGelehrte") {
+	externalInfo = gelehrter.data.externalInformation;
+}
+
+let otherNames: string[] = [];
+
+if (gelehrter.collection == "gelehrte") {
+	otherNames = gelehrter.data.otherNames;
+}
 ---
 
 <style is:global>
 	ol * a {
-		color: var(--color-accent);
+		color: var(--color-accent-3);
 		font-weight: bold;
 		text-decoration: underline;
 	}
@@ -42,7 +54,7 @@ const data = gelehrter.data;
 
 <GelehrterLayout>
 	<main vocab="https://schema.org" typeof="Person">
-		<h2 class="font-sans font-normal" property="name">
+		<h2 class="font-sans font-normal mb-2" property="name">
 			{[data.arabicName ?? "", data.commonName]
 				.filter((s) => {
 					return s!.trim() != "";
@@ -54,6 +66,12 @@ const data = gelehrter.data;
 			<li>
 				<OptionalProperty key="Name (latinisiert)" RDFa="name">
 					{data.latinName}
+				</OptionalProperty>
+			</li>
+
+			<li>
+				<OptionalProperty key="Andere Namen">
+					{otherNames.join(",")}
 				</OptionalProperty>
 			</li>
 			<li>
@@ -96,13 +114,13 @@ const data = gelehrter.data;
 				</OptionalProperty>
 			</li>
 
-			<br />
-
 			<li>
 				<OptionalProperty key="Zitat">
 					{data.quote ?? ""}
 				</OptionalProperty>
 			</li>
+
+			<br />
 
 			<li>
 				<OptionalProperty key="Errungenschaften (allgemein)">
@@ -111,13 +129,13 @@ const data = gelehrter.data;
 			</li>
 
 			<li>
-				<OptionalProperty key="Beiträge zur Metallverarbeitung">
+				<OptionalProperty key="Beiträge zur Chemie (Metallverarbeitung)">
 					<ListView data={data.accomplishments.metal!} />
 				</OptionalProperty>
 			</li>
 
 			<li>
-				<OptionalProperty key="Beiträge zur Glas- und Keramikherstellung">
+				<OptionalProperty key="Beiträge zur Chemie (Glas- und Keramikherstellung)">
 					<ListView data={data.accomplishments.ceramics!} />
 				</OptionalProperty>
 			</li>
@@ -143,6 +161,18 @@ const data = gelehrter.data;
 			<li>
 				<OptionalProperty key="Beiträge zur Medizin">
 					<ListView data={data.accomplishments.medicine!} />
+				</OptionalProperty>
+			</li>
+
+			<li>
+				<OptionalProperty key="Beiträge zur Optik">
+					<ListView data={data.accomplishments.optics!} />
+				</OptionalProperty>
+			</li>
+
+			<li>
+				<OptionalProperty key="Beiträge zur Astronomie">
+					<ListView data={data.accomplishments.astronomy!} />
 				</OptionalProperty>
 			</li>
 
@@ -184,6 +214,14 @@ const data = gelehrter.data;
 
 			<li>
 				<strong>Weitere Informationen: </strong> <br />
+				{externalInfo.map((link) => (
+					<>
+						<a rel="nofollow" target="_blank" href={link}>
+							&RightArrow;{link}
+						</a>
+						<br />
+					</>
+				))}
 				<a
 					href={
 						"https://portal.dnb.de/opac.htm?method=simpleSearch&cqlMode=true&query=nid%3D" +
@@ -207,6 +245,13 @@ const data = gelehrter.data;
 				>
 					&RightArrow;{data.commonName} im GND-Explorer
 				</a>
+			</li>
+			<li>
+				<iframe
+					width="100%"
+					height="600px"
+					src={data.externalImage[0]}
+				></iframe>
 			</li>
 		</ol>
 	</main>

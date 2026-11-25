@@ -135,6 +135,12 @@
         "type": "string"
       }
     },
+    "externalImage": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
     "contemporaries": {
       "type": "array",
       "items": {
@@ -158,13 +164,13 @@
     }
   },
   "required": [
-    "id",
     "commonName",
     "lifeInfo",
     "areas",
     "places",
     "accomplishments",
     "works",
+    "externalImage",
     "contemporaries",
     "influencedBy",
     "influenceOn"

@@ -14,7 +14,7 @@ export default defineConfig({
 	vite: {
 		plugins: [tailwindcss()],
 		server: {
-			ws: false
+			ws: false,
 		}
 	},
 	fonts: [

@@ -1,0 +1,24 @@
+---
+interface Props {
+	focus: number[];
+}
+const props = Astro.props;
+
+const GoogleMapTilesKey = "AIzaSyADaYtd7J2tmOrJ38aobNTcTjYlcFyGk0U";
+---
+
+<gmp-map-3d
+	style="height: 400px; width: 100%;"
+	mode="SATELLITE"
+	center=`${props.focus
+		.map((i) => i)
+		.reverse()
+		.join(",")},200`
+	range="3000"
+	tilt="67"
+	heading="35"
+></gmp-map-3d>
+<script
+	async
+	src=`https://maps.googleapis.com/maps/api/js?key=${GoogleMapTilesKey}&v=beta&libraries=maps3d`
+></script>
