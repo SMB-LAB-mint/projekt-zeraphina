@@ -29,7 +29,7 @@ werke:
   - titelOrig: Risala fi al-Daw’
     titelÜbersetzt: Abhandlung über das Licht
 zeitgleichMit:
-  - 502677c4b487
+  - al-biruni
 commonName: Ibn al-Haytham
 name: Ibn al-Haytham
 title: Ibn al-Haytham
