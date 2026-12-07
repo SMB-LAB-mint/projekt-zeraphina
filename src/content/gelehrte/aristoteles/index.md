@@ -1,0 +1,4 @@
+---
+nameBekannt: Aristoteles
+zeitalter: Antike
+---
