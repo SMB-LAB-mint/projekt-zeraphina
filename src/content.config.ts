@@ -54,10 +54,7 @@ const orte = defineCollection({
 	loader: glob({ pattern: '**/*.md', base: './src/content/orte' }),
 	schema: () =>		z.object({
 		name: z.string(),
-		koordinaten: z.object({
-			type: z.any(),
-			coordinates: z.array(z.number()).length(2)
-		})
+		koordinaten: z.string().refine((s) => JSON.parse(s))
 	})
 
 })

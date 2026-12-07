@@ -6,22 +6,7 @@
       "type": "string"
     },
     "koordinaten": {
-      "type": "object",
-      "properties": {
-        "type": {},
-        "coordinates": {
-          "minItems": 2,
-          "maxItems": 2,
-          "type": "array",
-          "items": {
-            "type": "number"
-          }
-        }
-      },
-      "required": [
-        "type",
-        "coordinates"
-      ]
+      "type": "string"
     },
     "$schema": {
       "type": "string"

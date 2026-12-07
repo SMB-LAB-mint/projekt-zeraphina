@@ -16,11 +16,7 @@ fachgebiete:
   - Astronomie
 orte:
   - kairo
-  - alexandria
-  - isfahan
-  - bagdad
   - basra
-  - kairo
 errungenschaften: '- Zahlentheorie'
 werke:
   - titelOrig: Kitāb al-Manāzir
