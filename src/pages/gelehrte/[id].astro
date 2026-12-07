@@ -4,12 +4,14 @@ import GelehrterLayout from "../../layouts/GelehrterLayout.astro";
 import OptionalProperty from "../../components/properties/OptionalProperty.astro";
 import ListView from "../../components/properties/ListView.astro";
 import { escapeIDs } from "../../content/linking";
+import { commonNameToID } from "../../content/nameHandling";
 
 // 1. Generate a new path for every collection entry
 export async function getStaticPaths() {
 	const gelehrte = await getCollection("gelehrte");
 	const antikeGelehrte = await getCollection("antikeGelehrte");
 	const neuzeitlicheGelehrte = await getCollection("neuzeitlicheGelehrte");
+
 	return [
 		...gelehrte.map((gelehrter) => ({
 			params: { id: gelehrter.id },
@@ -42,6 +44,28 @@ let otherNames: string[] = [];
 if (gelehrter.collection == "gelehrte") {
 	otherNames = gelehrter.data.otherNames;
 }
+
+const mittelalterGelehrte = await getCollection("gelehrte");
+const antikeGelehrte = await getCollection("antikeGelehrte");
+const neuzeitlicheGelehrte = await getCollection("neuzeitlicheGelehrte");
+
+const gelehrte = [
+	...antikeGelehrte,
+	...mittelalterGelehrte,
+	...neuzeitlicheGelehrte,
+];
+
+const influenceOn = gelehrte
+	.filter((g) =>
+		g.data.influencedBy.some((i) =>
+			i.includes(gelehrter.data.gndId ?? "impossible"),
+		),
+	)
+	.map(
+		(g) =>
+			`<a href="/gelehrte/${commonNameToID(g.data.commonName)}">${g.data.commonName}</a>`,
+	)
+	.join(", ");
 ---
 
 <style is:global>
@@ -64,8 +88,14 @@ if (gelehrter.collection == "gelehrte") {
 
 		<ol>
 			<li>
-				<OptionalProperty key="Name (latinisiert)" RDFa="name">
+				<OptionalProperty key="Name (lateinisch)" RDFa="name">
 					{data.latinName}
+				</OptionalProperty>
+			</li>
+
+			<li>
+				<OptionalProperty key="Name (griechisch)" RDFa="name">
+					{data["greekName"] ?? ""}
 				</OptionalProperty>
 			</li>
 
@@ -180,6 +210,7 @@ if (gelehrter.collection == "gelehrte") {
 
 			<li>
 				<OptionalProperty key="Einfluss">
+					<Fragment set:html={influenceOn} />
 					<Fragment
 						set:html={await escapeIDs(data.influenceOn.join(", "))}
 					/>

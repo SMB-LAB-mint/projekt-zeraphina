@@ -146,6 +146,7 @@ export function antikeGelehrteLoader() {
 						id: row["ID"],
 						commonName: row["Name (bekannte Form)"] ?? "",
 						latinName: row["Name (lateinisch)"]?? "",
+						greekName: row["Name (griechisch)"]?? "",
 						arabicName: row["Name (arabisch, langform, Umschrift)"],
 						gndId: id.startsWith("GND:") ? id.replace("GND:", "") : null,
 						wdId: id.startsWith("WD:") ? id.replace("WD:", "") : null,
@@ -351,6 +352,7 @@ export function orteLoader() {
 				);
 
 				const id: string = row["GND-Nummer"];
+
 				if (!id) {
 					continue;
 				}
