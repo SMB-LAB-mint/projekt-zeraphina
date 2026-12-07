@@ -3,7 +3,7 @@ nameBekannt: Ibn al-Haytham
 gnd: 53584545-X
 geburtsort: bagdad
 orte:
-  - kairo
+  - bagdad
 errungenschaften:
   - Physikalische Optik
   - Formulierung des Brechungsgesetzes
