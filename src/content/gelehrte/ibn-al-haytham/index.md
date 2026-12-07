@@ -7,7 +7,7 @@ nameArabisch: Abū ʿAlī al-Ḥasan bin al-Haiṯam
 andereNamen:
   - al-Hassan
 geburtsdatum: um 965
-geburtsort: f82d4bae6266
+geburtsort: basra
 sterbedatum: nach 1040
 sterbeort: 8308f3f67355
 fachgebiete:
@@ -19,7 +19,7 @@ orte:
   - alexandria
   - isfahan
   - bagdad
-  - f82d4bae6266
+  - basra
   - 8308f3f67355
 errungenschaften: '- Zahlentheorie'
 werke:
