@@ -7,9 +7,9 @@ nameArabisch: Abū ʿAlī al-Ḥasan bin al-Haiṯam
 andereNamen:
   - al-Hassan
 geburtsdatum: um 965
-geburtsort: basra
+geburtsort: f82d4bae6266
 sterbedatum: nach 1040
-sterbeort: kairo
+sterbeort: 8308f3f67355
 fachgebiete:
   - Mathematik
   - Physik
@@ -19,7 +19,9 @@ orte:
   - alexandria
   - isfahan
   - bagdad
-errungenschaften: Zahlentheorie
+  - f82d4bae6266
+  - 8308f3f67355
+errungenschaften: '- Zahlentheorie'
 werke:
   - titelOrig: Kitāb al-Manāzir
     titelÜbersetzt: Buch über Optik
