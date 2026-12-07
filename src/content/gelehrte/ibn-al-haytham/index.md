@@ -30,6 +30,8 @@ werke:
     titelÜbersetzt: Abhandlung über das Licht
 zeitgleichMit:
   - al-biruni
+beeinflusstDurch:
+  - ptolemäus
 commonName: Ibn al-Haytham
 name: Ibn al-Haytham
 title: Ibn al-Haytham
