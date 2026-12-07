@@ -2,6 +2,8 @@
 nameBekannt: Ibn al-Haytham
 gnd: 53584545-X
 geburtsort: bagdad
+fachgebiete:
+  - Physik
 orte:
   - bagdad
 errungenschaften:
