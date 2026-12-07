@@ -1,3 +1,0 @@
----
-nameBekannt: Al-Biruni
----
