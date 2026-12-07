@@ -2,167 +2,156 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "type": "object",
   "properties": {
-    "id": {
+    "nameBekannt": {
       "type": "string"
     },
-    "commonName": {
+    "nameLatein": {
       "type": "string"
     },
-    "latinName": {
+    "nameGriechisch": {
       "type": "string"
     },
-    "arabicName": {
+    "nameArabisch": {
       "type": "string"
     },
-    "otherNames": {
+    "andereNamen": {
+      "default": [],
       "type": "array",
       "items": {
         "type": "string"
       }
     },
-    "gndId": {
+    "gnd": {
       "type": "string"
     },
-    "wdId": {
+    "geburtsdatum": {
       "type": "string"
     },
-    "lifeInfo": {
-      "type": "object",
-      "properties": {
-        "birthDate": {
-          "type": "string"
-        },
-        "birthPlace": {
-          "type": "string"
-        },
-        "deathDate": {
-          "type": "string"
-        },
-        "deathPlace": {
-          "type": "string"
-        }
-      }
-    },
-    "quote": {
+    "geburtsort": {
       "type": "string"
     },
-    "areas": {
+    "sterbedatum": {
+      "type": "string"
+    },
+    "sterbeort": {
+      "type": "string"
+    },
+    "fachgebiete": {
+      "default": [],
       "type": "array",
       "items": {
         "type": "string"
       }
     },
-    "places": {
+    "orte": {
+      "default": [],
       "type": "array",
       "items": {
         "type": "string"
       }
     },
-    "accomplishments": {
-      "type": "object",
-      "properties": {
-        "general": {
-          "type": "array",
-          "items": {
+    "errungenschaften": {
+      "type": "string"
+    },
+    "werke": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "titelOrig": {
             "type": "string"
-          }
-        },
-        "metal": {
-          "type": "array",
-          "items": {
+          },
+          "titelÜbersetzt": {
             "type": "string"
-          }
-        },
-        "ceramics": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          }
-        },
-        "cartography": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          }
-        },
-        "maths": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          }
-        },
-        "medicine": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          }
-        },
-        "biology": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          }
-        },
-        "pharmaceutics": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          }
-        },
-        "psychology": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          }
-        },
-        "optics": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          }
-        },
-        "astronomy": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          }
-        },
-        "engineering": {
-          "type": "array",
-          "items": {
+          },
+          "kommentar": {
             "type": "string"
           }
         }
       }
     },
-    "works": {
+    "externeAbbildung": {
+      "type": "object",
+      "properties": {
+        "url": {
+          "type": "string"
+        },
+        "bildunterschrift": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "url"
+      ]
+    },
+    "zeitgleichMit": {
+      "default": [],
       "type": "array",
       "items": {
         "type": "string"
       }
     },
-    "externalImage": {
+    "beeinflusstDurch": {
+      "default": [],
       "type": "array",
       "items": {
         "type": "string"
       }
     },
-    "contemporaries": {
+    "einflussAuf": {
+      "default": [],
       "type": "array",
       "items": {
         "type": "string"
       }
     },
-    "influencedBy": {
+    "einfluss": {
+      "default": [],
       "type": "array",
       "items": {
         "type": "string"
       }
     },
-    "influenceOn": {
-      "type": "array",
-      "items": {
-        "type": "string"
+    "zitat": {
+      "type": "string"
+    },
+    "errungenschaftenSpeziell": {
+      "type": "object",
+      "properties": {
+        "metalle": {
+          "type": "string"
+        },
+        "glas_keramik": {
+          "type": "string"
+        },
+        "nautik": {
+          "type": "string"
+        },
+        "mathematik": {
+          "type": "string"
+        },
+        "medizin": {
+          "type": "string"
+        },
+        "biologie": {
+          "type": "string"
+        },
+        "pharmazie": {
+          "type": "string"
+        },
+        "psychologie": {
+          "type": "string"
+        },
+        "optik": {
+          "type": "string"
+        },
+        "astronomie": {
+          "type": "string"
+        },
+        "technik": {
+          "type": "string"
+        }
       }
     },
     "$schema": {
@@ -170,16 +159,6 @@
     }
   },
   "required": [
-    "commonName",
-    "otherNames",
-    "lifeInfo",
-    "areas",
-    "places",
-    "accomplishments",
-    "works",
-    "externalImage",
-    "contemporaries",
-    "influencedBy",
-    "influenceOn"
+    "nameBekannt"
   ]
 }

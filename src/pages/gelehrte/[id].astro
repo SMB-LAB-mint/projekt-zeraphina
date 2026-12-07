@@ -3,26 +3,14 @@ import { getCollection } from "astro:content";
 import GelehrterLayout from "../../layouts/GelehrterLayout.astro";
 import OptionalProperty from "../../components/properties/OptionalProperty.astro";
 import ListView from "../../components/properties/ListView.astro";
-import { escapeIDs } from "../../content/linking";
-import { commonNameToID } from "../../content/nameHandling";
+import { getNameFromSlug } from "../../content/linking.ts";
 
 // 1. Generate a new path for every collection entry
 export async function getStaticPaths() {
 	const gelehrte = await getCollection("gelehrte");
-	const antikeGelehrte = await getCollection("antikeGelehrte");
-	const neuzeitlicheGelehrte = await getCollection("neuzeitlicheGelehrte");
 
 	return [
 		...gelehrte.map((gelehrter) => ({
-			params: { id: gelehrter.id },
-			props: { gelehrter },
-		})),
-		...antikeGelehrte.map((gelehrter) => ({
-			params: { id: gelehrter.id },
-			props: { gelehrter },
-		})),
-
-		...neuzeitlicheGelehrte.map((gelehrter) => ({
 			params: { id: gelehrter.id },
 			props: { gelehrter },
 		})),
@@ -32,40 +20,6 @@ export async function getStaticPaths() {
 // 2. For your template, you can get the entry directly from the prop
 const { gelehrter } = Astro.props;
 const data = gelehrter.data;
-
-let externalInfo: string[] = [];
-
-if (gelehrter.collection == "neuzeitlicheGelehrte") {
-	externalInfo = gelehrter.data.externalInformation;
-}
-
-let otherNames: string[] = [];
-
-if (gelehrter.collection == "gelehrte") {
-	otherNames = gelehrter.data.otherNames;
-}
-
-const mittelalterGelehrte = await getCollection("gelehrte");
-const antikeGelehrte = await getCollection("antikeGelehrte");
-const neuzeitlicheGelehrte = await getCollection("neuzeitlicheGelehrte");
-
-const gelehrte = [
-	...antikeGelehrte,
-	...mittelalterGelehrte,
-	...neuzeitlicheGelehrte,
-];
-
-const influenceOn = gelehrte
-	.filter((g) =>
-		g.data.influencedBy.some((i) =>
-			i.includes(gelehrter.data.gndId ?? "impossible"),
-		),
-	)
-	.map(
-		(g) =>
-			`<a href="/gelehrte/${commonNameToID(g.data.commonName)}">${g.data.commonName}</a>`,
-	)
-	.join(", ");
 ---
 
 <style is:global>
@@ -79,7 +33,7 @@ const influenceOn = gelehrte
 <GelehrterLayout>
 	<main vocab="https://schema.org" typeof="Person">
 		<h2 class="font-sans font-normal mb-2" property="name">
-			{[data.arabicName ?? "", data.commonName]
+			{[data.nameArabisch ?? "", data.nameBekannt]
 				.filter((s) => {
 					return s!.trim() != "";
 				})
@@ -89,120 +43,123 @@ const influenceOn = gelehrte
 		<ol>
 			<li>
 				<OptionalProperty key="Name (lateinisch)" RDFa="name">
-					{data.latinName}
+					{data.nameLatein}
 				</OptionalProperty>
 			</li>
 
 			<li>
 				<OptionalProperty key="Name (griechisch)" RDFa="name">
-					{data["greekName"] ?? ""}
+					{data.nameGriechisch}
 				</OptionalProperty>
 			</li>
 
 			<li>
 				<OptionalProperty key="Andere Namen">
-					{otherNames.join(",")}
+					{data.andereNamen.join(", ")}
 				</OptionalProperty>
 			</li>
 			<li>
 				<OptionalProperty key="Geboren" RDFa="birthDate">
-					{data.lifeInfo.birthDate}
+					{data.geburtsdatum}
 				</OptionalProperty>
 
 				<OptionalProperty key=" in" RDFa="birthPlace">
-					<Fragment
-						set:html={await escapeIDs(
-							data.lifeInfo.birthPlace ?? "",
-						)}
-					/>
+					{data.geburtsort ? (
+						<a href={"/orte/" + data.geburtsort}>
+							{getNameFromSlug(data.geburtsort)}
+						</a>
+					) : (
+						""
+					)}
 				</OptionalProperty>
 
-				<span> </span>
-
 				<OptionalProperty key="Gestorben" RDFa="deathDate">
-					{data.lifeInfo.deathDate}
+					{data.sterbedatum}
 				</OptionalProperty>
 
 				<OptionalProperty key=" in" RDFa="deathPlace">
-					<Fragment
-						set:html={await escapeIDs(
-							data.lifeInfo.deathPlace ?? "",
-						)}
-					/>
+					{data.sterbeort ? (
+						<a href={"/orte/" + data.sterbeort}>
+							{getNameFromSlug(data.sterbeort)}
+						</a>
+					) : (
+						""
+					)}
 				</OptionalProperty>
 			</li>
 			<li>
 				<OptionalProperty key="Orte">
-					<Fragment
-						set:html={await escapeIDs(data.places.join(","))}
-					/>
+					{data.orte.map(async (o) => (
+						<>
+							<a href={"/orte/" + o}>{getNameFromSlug(o)}</a>
+							,{" "}
+						</>
+					))}
 				</OptionalProperty>
 			</li>
 			<li>
 				<OptionalProperty key="Fachgebiete" RDFa="jobTitle">
-					{data.areas.join(", ")}
+					{data.fachgebiete.join(", ")}
 				</OptionalProperty>
 			</li>
 
 			<li>
-				<OptionalProperty key="Zitat">
-					{data.quote ?? ""}
-				</OptionalProperty>
+				<OptionalProperty key="Zitat">{data.zitat}</OptionalProperty>
 			</li>
 
 			<br />
 
 			<li>
 				<OptionalProperty key="Errungenschaften (allgemein)">
-					<ListView data={data.accomplishments.general!} />
+					{data.errungenschaften}
 				</OptionalProperty>
 			</li>
 
 			<li>
 				<OptionalProperty key="Beiträge zur Chemie (Metallverarbeitung)">
-					<ListView data={data.accomplishments.metal!} />
+					{data.errungenschaftenSpeziell?.metalle}
 				</OptionalProperty>
 			</li>
 
 			<li>
 				<OptionalProperty key="Beiträge zur Chemie (Glas- und Keramikherstellung)">
-					<ListView data={data.accomplishments.ceramics!} />
+					{data.errungenschaftenSpeziell?.glas_keramik}
 				</OptionalProperty>
 			</li>
 
 			<li>
 				<OptionalProperty key="Beiträge zur Nautik">
-					<ListView data={data.accomplishments.cartography!} />
+					{data.errungenschaftenSpeziell?.nautik}
 				</OptionalProperty>
 			</li>
 
 			<li>
 				<OptionalProperty key="Beiträge zur Mathematik">
-					<ListView data={data.accomplishments.maths!} />
-				</OptionalProperty>
-			</li>
-
-			<li>
-				<OptionalProperty key="Beiträge zur Pharmakologie">
-					<ListView data={data.accomplishments.pharmaceutics!} />
+					{data.errungenschaftenSpeziell?.mathematik}
 				</OptionalProperty>
 			</li>
 
 			<li>
 				<OptionalProperty key="Beiträge zur Medizin">
-					<ListView data={data.accomplishments.medicine!} />
+					{data.errungenschaftenSpeziell?.medizin}
+				</OptionalProperty>
+			</li>
+
+			<li>
+				<OptionalProperty key="Beiträge zur Pharmakologie">
+					{data.errungenschaftenSpeziell?.pharmazie}
 				</OptionalProperty>
 			</li>
 
 			<li>
 				<OptionalProperty key="Beiträge zur Optik">
-					<ListView data={data.accomplishments.optics!} />
+					{data.errungenschaftenSpeziell?.optik}
 				</OptionalProperty>
 			</li>
 
 			<li>
 				<OptionalProperty key="Beiträge zur Astronomie">
-					<ListView data={data.accomplishments.astronomy!} />
+					{data.errungenschaftenSpeziell?.astronomie}
 				</OptionalProperty>
 			</li>
 
@@ -210,79 +167,63 @@ const influenceOn = gelehrte
 
 			<li>
 				<OptionalProperty key="Einfluss">
-					<Fragment set:html={influenceOn} />
-					<Fragment
-						set:html={await escapeIDs(data.influenceOn.join(", "))}
-					/>
+					{data.einflussAuf.map((o) => (
+						<a href={"/gelehrte/" + o}>{getNameFromSlug(o)}</a>
+					))}
 				</OptionalProperty>
 			</li>
 
 			<li>
 				<OptionalProperty key="Beeinflusst durch">
-					<Fragment
-						set:html={await escapeIDs(data.influencedBy.join(", "))}
-					/>
+					{data.beeinflusstDurch.map((o) => (
+						<a href={"/gelehrte/" + o}>{getNameFromSlug(o)}</a>
+					))}
 				</OptionalProperty>
 			</li>
 
 			<li>
 				<OptionalProperty key="Zeitgleich mit">
-					<Fragment
-						set:html={await escapeIDs(
-							data.contemporaries.join(","),
-						)}
-					/>
+					{data.zeitgleichMit.map((o) => (
+						<a href={"/gelehrte/" + o}>{getNameFromSlug(o)}</a>
+					))}
 				</OptionalProperty>
 			</li>
 
 			<li>
 				<OptionalProperty key="Bedeutende Werke">
-					<Fragment
-						set:html={await escapeIDs(data.works.join(","))}
-					/>
+					{data.werke.map((w) => (
+						<>
+							<i>{w.titelOrig}</i> ({w.titelÜbersetzt})
+						</>
+					))}
 				</OptionalProperty>
 			</li>
 
 			<li>
 				<strong>Weitere Informationen: </strong> <br />
-				{externalInfo.map((link) => (
-					<>
-						<a rel="nofollow" target="_blank" href={link}>
-							&RightArrow;{link}
-						</a>
-						<br />
-					</>
-				))}
 				<a
 					href={
 						"https://portal.dnb.de/opac.htm?method=simpleSearch&cqlMode=true&query=nid%3D" +
-						data.gndId?.replace("GND:", "")
+						data.gnd
 					}
 					rel="nofollow"
 					target="_blank"
 				>
-					&RightArrow;{data.commonName} im Katalog der Deutschen
+					&RightArrow;{data.nameBekannt} im Katalog der Deutschen
 					Nationalbibliothek
 				</a>
 				<br />
 				<a
 					href={
 						"https://explore.gnd.network/gnd/" +
-						data.gndId?.replace("GND:", "") +
+						data.gnd +
 						"/relations"
 					}
 					rel="nofollow"
 					target="_blank"
 				>
-					&RightArrow;{data.commonName} im GND-Explorer
+					&RightArrow;{data.nameBekannt} im GND-Explorer
 				</a>
-			</li>
-			<li>
-				<iframe
-					width="100%"
-					height="600px"
-					src={data.externalImage[0]}
-				></iframe>
 			</li>
 		</ol>
 	</main>

@@ -9,35 +9,17 @@ const gelehrte = await getCollection("gelehrte");
 const arabischeGelehrteList = gelehrte.map((g) => {
 	let latinNameRendered = "";
 
-	if (g.data.latinName) {
-		latinNameRendered = "(" + g.data.latinName + ")";
+	if (g.data.nameLatein) {
+		latinNameRendered = "(" + g.data.nameLatein + ")";
 	}
 
 	return {
-		name: g.data.commonName,
+		name: g.data.nameBekannt,
 		latinNameRendered,
 		id: g.id,
-		fields: g.data.areas.map((f) => f.toLowerCase()).join(","),
-	};
-});
-
-const antikeGelehrte = await getCollection("antikeGelehrte");
-
-const antikeGelehrteList = antikeGelehrte.map((g) => {
-	return {
-		name: g.data.commonName,
-		id: g.id,
-		fields: g.data.areas.map((f) => f.toLowerCase()).join(","),
-	};
-});
-
-const neuzeitlicheGelehrte = await getCollection("neuzeitlicheGelehrte");
-
-const neuzeitlicheGelehrteList = neuzeitlicheGelehrte.map((g) => {
-	return {
-		name: g.data.commonName,
-		id: g.id,
-		fields: g.data.areas.map((f) => f.toLowerCase()).join(","),
+		fields: (g.data.fachgebiete ?? [])
+			.map((f) => f.toLowerCase())
+			.join(","),
 	};
 });
 ---
@@ -257,14 +239,14 @@ const neuzeitlicheGelehrteList = neuzeitlicheGelehrte.map((g) => {
 
 		<hr />
 
-		<h2>Antike</h2>
+		<!-- <h2>Antike</h2>
 		<ul class="text-xl md:columns-2 filter-body *:mb-1">
 			{antikeGelehrteList.map((g) => (
 				<li data-scientific-fields={g.fields}>
 					<a href={"/gelehrte/" + g.id}>{g.name}</a>
 				</li>
 			))}
-		</ul>
+		</ul> -->
 
 		<img src={kaliniSuchen} class="w-40 ml-auto mr-10" />
 		<hr />
@@ -282,13 +264,13 @@ const neuzeitlicheGelehrteList = neuzeitlicheGelehrte.map((g) => {
 
 		<hr />
 
-		<h2>Frühe Neuzeit und Gegenwart</h2>
+		<!-- <h2>Frühe Neuzeit und Gegenwart</h2>
 		<ul class="text-xl md:columns-2 filter-body *:mb-1">
 			{neuzeitlicheGelehrteList.map((g) => (
 				<li data-scientific-fields={g.fields}>
 					<a href={"/gelehrte/" + g.id}>{g.name}</a>
 				</li>
 			))}
-		</ul>
+		</ul> -->
 	</main>
 </Layout>

@@ -2,85 +2,26 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "type": "object",
   "properties": {
-    "id": {
-      "type": "string"
-    },
     "name": {
       "type": "string"
     },
-    "kontinent": {
-      "type": "string"
-    },
-    "info": {
-      "type": "string"
-    },
-    "coords": {
-      "minItems": 2,
-      "maxItems": 2,
-      "type": "array",
-      "items": {
-        "type": "number"
-      }
-    },
-    "modernesForschungszentrum": {
-      "type": "string"
-    },
-    "externeLinks": {
-      "type": "string"
-    },
-    "forschungsstandortFuer": {
-      "type": "array",
-      "items": {
-        "type": "string"
-      }
-    },
-    "krankenhaus": {
-      "type": "string"
-    },
-    "universitaet": {
-      "type": "string"
-    },
-    "maezen": {
-      "type": "string"
-    },
-    "bedeutung": {
-      "type": "string"
-    },
-    "observatorium": {
-      "type": "string"
-    },
-    "geplanteStadt": {
-      "type": "string"
-    },
-    "bibliotheken": {
-      "type": "string"
-    },
-    "skriptorium": {
-      "type": "string"
-    },
-    "architektur": {
-      "type": "string"
-    },
-    "hafenstadt": {
-      "type": "string"
-    },
-    "handelszentrum": {
-      "type": "string"
-    },
-    "herstellungstechniken": {
-      "type": "string"
-    },
-    "grabungen": {
-      "type": "string"
-    },
-    "misc": {
-      "type": "string"
-    },
-    "objekte": {
-      "type": "array",
-      "items": {
-        "type": "string"
-      }
+    "koordinaten": {
+      "type": "object",
+      "properties": {
+        "type": {},
+        "coordinates": {
+          "minItems": 2,
+          "maxItems": 2,
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        }
+      },
+      "required": [
+        "type",
+        "coordinates"
+      ]
     },
     "$schema": {
       "type": "string"
@@ -88,10 +29,6 @@
   },
   "required": [
     "name",
-    "kontinent",
-    "info",
-    "coords",
-    "forschungsstandortFuer",
-    "objekte"
+    "koordinaten"
   ]
 }

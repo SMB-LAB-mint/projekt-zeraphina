@@ -32,14 +32,6 @@ const gelehrte = [
 	...mittelalterGelehrte,
 	...neuzeitGelehrte,
 ];
-
-const relevanteGelehrte = gelehrte
-	.filter((g) => g.data.places.some((o) => o.includes(data.id)))
-	.map(
-		(g) =>
-			`<a href="/gelehrte/${commonNameToID(g.data.commonName)}">${g.data.commonName}</a>`,
-	)
-	.join(", ");
 ---
 
 <style is:global>
@@ -69,12 +61,6 @@ const relevanteGelehrte = gelehrte
 				<li>
 					<OptionalProperty key="Bedeutung">
 						<Fragment set:html={escapeIDs(data.bedeutung ?? "")} />
-					</OptionalProperty>
-				</li>
-
-				<li>
-					<OptionalProperty key="Gelehrte">
-						<Fragment set:html={relevanteGelehrte} />
 					</OptionalProperty>
 				</li>
 

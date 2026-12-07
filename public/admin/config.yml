@@ -1,0 +1,216 @@
+backend:
+  name: github
+  repo: SMB-LAB-mint/projekt-zeraphina
+  branch: main
+  skip_ci: true
+media_folder: public/images
+public_folder: /images
+output:
+  omit_empty_optional_fields: true
+slug:
+  encoding: unicode
+  clean_accents: true
+  sanitize_replacement: "-"
+  trim: true
+  lowercase: true
+  timezone: utc
+collections:
+  - name: gelehrte
+    label: Gelehrte
+    folder: src/content/gelehrte
+    identifier_field: nameBekannt
+    path: "{{slug}}/index"
+    media_folder: ""
+    public_folder: ""
+    create: true
+    fields:
+      - { name: nameBekannt, label: Name (bekannte Form) }
+      - {
+          name: zeitalter,
+          label: Zeitalter,
+          widget: select,
+          options: [Antike, Mittelalter, Neuzeit],
+        }
+      - {
+          name: gnd,
+          label: GND-Nummer,
+          required: false,
+          unique: true,
+          preview: false,
+          pattern:
+            ["^[0-9 | - | X]+", "Eine GND-Nummer ohne Präfix oder gesamte URL"],
+        }
+      - { name: nameLatein, label: Name (Latein), required: false }
+      - { name: nameGriechisch, label: Name (griechisch), required: false }
+      - { name: nameArabisch, label: Name (arabisch), required: false }
+      - {
+          name: andereNamen,
+          label: Andere Namen,
+          widget: list,
+          required: false,
+        }
+      - { name: geburtsdatum, label: Geburtsdatum, required: false }
+      - {
+          name: geburtsort,
+          label: Geburtsort,
+          required: false,
+          widget: relation,
+          collection: orte,
+        }
+      - { name: sterbedatum, label: Sterbedatum, required: false }
+      - {
+          name: sterbeort,
+          label: Sterbeort,
+          required: false,
+          widget: relation,
+          collection: orte,
+        }
+      - name: fachgebiete
+        label: Fachgebiete
+        widget: select
+        multiple: true
+        options:
+          - Medizin
+          - Astronomie
+          - Architektur
+          - Biologie
+          - Chemie
+          - Mathematik
+          - Nautik
+          - Pharmazie
+          - Philosophie
+          - Physik
+          - Psychologie
+          - Geschichte
+          - Technikgeschichte
+          - Alchemie
+          - Astrologie
+          - Übersetzung
+        required: false
+      - name: orte
+        required: false
+        label: Orte
+        label_singular: Ort
+        widget: relation
+        collection: orte
+        multiple: true
+
+      - name: errungenschaften
+        required: false
+        label: Errungenschaften (allgemein)
+        widget: richtext
+
+      - name: werke
+        required: false
+        label: Bedeutende Werke
+        widget: list
+        fields:
+          - { name: titelOrig, label: Titel (Originalsprache), required: false }
+          - { name: titelÜbersetzt, label: Titel (übersetzt), required: false }
+          - { name: kommentar, label: Kommentar, required: false }
+      - name: externeAbbildung
+        required: false
+        label: Externe Abbildung
+        widget: object
+        fields:
+          - name: url
+            label: URL
+          - name: bildunterschrift
+            required: false
+            label: Bildunterschrift
+
+      - name: zeitgleichMit
+        required: false
+        label: Weggefährten / zeitgleich mit
+        label_singular: Gelehrter
+        widget: relation
+        collection: gelehrte
+        multiple: true
+
+      - name: beeinflusstDurch
+        required: false
+        label: Beeinflusst durch
+        label_singular: Gelehrter
+        widget: relation
+        collection: gelehrte
+        multiple: true
+
+      - name: einflussAuf
+        required: false
+        label: Einfluss auf
+        label_singular: Gelehrter
+        widget: relation
+        collection: gelehrte
+        multiple: true
+
+      - name: einfluss
+        required: false
+        label: Einfluss
+        widget: list
+
+      - name: zitat
+        required: false
+        label: Zitat
+        widget: richtext
+
+      - name: errungenschaftenSpeziell
+        required: false
+        label: Errungenschaften nach Fachbereich
+        widget: object
+        fields:
+          - name: metalle
+            required: false
+            label: M1 Metalle
+            widget: richtext
+          - name: glas_keramik
+            required: false
+            label: M2 Glas und Keramik
+            widget: richtext
+          - name: nautik
+            required: false
+            label: M3 Nautik
+            widget: richtext
+          - name: mathematik
+            required: false
+            label: M4 Mathematik
+            widget: richtext
+          - name: medizin
+            required: false
+            label: M5-1 Medizin und Körper
+            widget: richtext
+          - name: biologie
+            required: false
+            label: M5-2 Flora und Fauna
+            widget: richtext
+          - name: pharmazie
+            required: false
+            label: M5-3 Pharmazie und Botanik
+            widget: richtext
+          - name: psychologie
+            required: false
+            label: M5-4 Psychologie
+            widget: richtext
+          - name: optik
+            required: false
+            label: M6 Optik
+            widget: richtext
+          - name: astronomie
+            required: false
+            label: M7 Astronomie
+            widget: richtext
+          - name: technik
+            required: false
+            label: M8 Technik
+            widget: richtext
+
+  - name: orte
+    label: Orte
+    folder: src/content/orte
+    path: "{{slug}}/index"
+    media_folder: ""
+    public_folder: ""
+    create: true
+    fields:
+      - { name: name, label: Name }
+      - { name: gnd, label: GND-Nummer }
+      - { name: koordinaten, label: Koordinaten, widget: map }
