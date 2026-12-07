@@ -9,7 +9,7 @@ andereNamen:
 geburtsdatum: um 965
 geburtsort: basra
 sterbedatum: nach 1040
-sterbeort: 8308f3f67355
+sterbeort: kairo
 fachgebiete:
   - Mathematik
   - Physik
@@ -20,7 +20,7 @@ orte:
   - isfahan
   - bagdad
   - basra
-  - 8308f3f67355
+  - kairo
 errungenschaften: '- Zahlentheorie'
 werke:
   - titelOrig: Kitāb al-Manāzir
