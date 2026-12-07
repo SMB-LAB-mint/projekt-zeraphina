@@ -3,6 +3,9 @@ nameBekannt: Ibn al-Haytham
 gnd: 53584545-X
 orte:
   - kairo
+errungenschaften:
+  - Physikalische Optik
+  - Formulierung des Brechungsgesetzes
 commonName: Ibn al-Haytham
 name: Ibn al-Haytham
 title: Ibn al-Haytham
