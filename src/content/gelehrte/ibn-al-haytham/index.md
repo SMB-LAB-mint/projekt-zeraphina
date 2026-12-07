@@ -1,6 +1,7 @@
 ---
 nameBekannt: Ibn al-Haytham
 gnd: 53584545-X
+geburtsort: bagdad
 orte:
   - kairo
 errungenschaften:
