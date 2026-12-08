@@ -5,6 +5,9 @@
     "name": {
       "type": "string"
     },
+    "gnd": {
+      "type": "string"
+    },
     "position": {
       "type": "string"
     },
@@ -18,13 +21,67 @@
         "Amerika"
       ]
     },
+    "url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "fachgebiet": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "modernes_forschungszentrum": {
+      "type": "string"
+    },
+    "krankenhaus": {
+      "type": "string"
+    },
+    "universität": {
+      "type": "string"
+    },
+    "mäzen": {
+      "type": "string"
+    },
+    "bedeutung": {
+      "type": "string"
+    },
+    "observatorium": {
+      "type": "string"
+    },
+    "geplante_stadt": {
+      "type": "string"
+    },
+    "bibliotheken": {
+      "type": "string"
+    },
+    "übersetzungen": {
+      "type": "string"
+    },
+    "architektur": {
+      "type": "string"
+    },
+    "hafenstadt": {
+      "type": "string"
+    },
+    "handelszentrum": {
+      "type": "string"
+    },
+    "herstellungstechniken": {
+      "type": "string"
+    },
+    "grabungen": {
+      "type": "string"
+    },
     "$schema": {
       "type": "string"
     }
   },
   "required": [
     "name",
+    "gnd",
     "position",
-    "kontinent"
+    "kontinent",
+    "url"
   ]
 }

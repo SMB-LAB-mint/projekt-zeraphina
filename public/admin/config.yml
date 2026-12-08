@@ -213,6 +213,41 @@ collections:
     identifier_field: name
     fields:
       - { name: name, label: Name }
-      - { name: gnd, label: GND-Nummer }
+      - { name: gnd, label: GND-Nummer, required: false }
       - { name: position, label: Koordinaten, widget: map }
       - { name: kontinent, label: Kontinent, widget: select, options: [Afrika, Amerika, Asien, Australien und Ozeanien, Europa] }
+      - { name: url, label: Externe Verlinkung, required: false}
+      - name: fachgebiet
+        label: Forschungsstandort für
+        widget: select
+        options:
+          - Medizin
+          - Astronomie
+          - Architektur
+          - Biologie
+          - Chemie
+          - Mathematik
+          - Nautik
+          - Pharmazie
+          - Philosophie
+          - Physik
+          - Psychologie
+          - Geschichte
+          - Technik
+          - Übersetzung
+        multiple: true
+        required: false
+      - {name: modernes_forschungszentrum, label: Modernes Forschungszentrum, required: false}
+      - {name: krankenhaus, label: Krankenhaus, required: false}
+      - {name: universität, label: Universität, required: false}
+      - {name: mäzen, label: Mäzen, required: false}
+      - {name: bedeutung, label: Bedeutung als Stadt / politisch, required: false}
+      - {name: observatorium, label: Observatorium, required: false}
+      - {name: geplante_stadt, label: Geplante Stadt, required: false}
+      - {name: bibliotheken, label: Bibliotheken, required: false}
+      - {name: übersetzungen, label: Übersetzerschule / Skriptorium, required: false}
+      - {name: architektur, label: Architektur / Bauwerke, required: false}
+      - {name: hafenstadt, label: Hafenstadt, required: false}
+      - {name: handelszentrum, label: Handelszentrum (Seidenstraße), required: false}
+      - {name: herstellungstechniken, label: Herstellungstechniken, required: false}
+      - {name: grabungen, label: Historische Aufarbeitung / Grabungsgeschichte, required: false}

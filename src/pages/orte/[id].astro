@@ -2,8 +2,7 @@
 import Layout from "../../layouts/Layout.astro";
 import { getCollection } from "astro:content";
 import OptionalProperty from "../../components/properties/OptionalProperty.astro";
-import Map from "../../components/Map.astro";
-import { commonNameToID } from "../../content/nameHandling";
+import { CommaList } from "../../components/properties/CommaList.astro";
 import { escapeIDs } from "../../content/linking";
 import ThreeDPlace from "../../components/3DPlace.astro";
 
@@ -37,8 +36,7 @@ const gelehrte = await getCollection("gelehrte");
 <Layout>
 	<h1 class="mx-3 -mb-4">{data.name}</h1>
 	<main class="p-3 md:grid-cols-2 gap-3 md:grid flex flex-col">
-		<!-- <Map mode="illustration" focus={data.coords} /> -->
-		<ThreeDPlace focus={data.koordinaten} />
+		<ThreeDPlace focus={data.position.coordinates} />
 		<div role="article">
 			<ol>
 				<li>
@@ -64,7 +62,7 @@ const gelehrte = await getCollection("gelehrte");
 
 				<li>
 					<OptionalProperty key="Geplante Stadt">
-						{data.geplanteStadt}
+						{data.geplante_stadt}
 					</OptionalProperty>
 				</li>
 
@@ -76,13 +74,13 @@ const gelehrte = await getCollection("gelehrte");
 
 				<li>
 					<OptionalProperty key="Universität">
-						{data.universitaet}
+						{data.universität}
 					</OptionalProperty>
 				</li>
 
 				<li>
 					<OptionalProperty key="Mäzen">
-						{data.maezen}
+						{data.mäzen}
 					</OptionalProperty>
 				</li>
 
@@ -94,7 +92,7 @@ const gelehrte = await getCollection("gelehrte");
 
 				<li>
 					<OptionalProperty key="Übersetzerschule / Skriptorium">
-						{data.skriptorium}
+						{data.übersetzungen}
 					</OptionalProperty>
 				</li>
 
@@ -123,27 +121,21 @@ const gelehrte = await getCollection("gelehrte");
 				</li>
 
 				<li>
-					<OptionalProperty key="Andere wichtige Vermerke">
-						{data.misc}
-					</OptionalProperty>
-				</li>
-
-				<li>
 					<OptionalProperty key="Modernes Forschungszentrum">
-						{data.modernesForschungszentrum}
+						{data.modernes_forschungszentrum}
 					</OptionalProperty>
 				</li>
 
 				<li>
 					<OptionalProperty key="Forschungsstandort u.a. für">
-						{data.forschungsstandortFuer}
+						{(data.fachgebiet ?? []).join(", ")}
 					</OptionalProperty>
 				</li>
 
 				<li>
 					<strong>Weitere Informationen: </strong> <br />
 					<a
-						href={"https://explore.gnd.network/gnd/" + data.id}
+						href={"https://explore.gnd.network/gnd/" + data.gnd}
 						rel="nofollow"
 						target="_blank"
 					>

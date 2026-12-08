@@ -73,8 +73,25 @@ const orte = defineCollection({
 	loader: glob({ pattern: '**/*.md', base: './src/content/orte' }),
 	schema: () =>		z.object({
 		name: z.string(),
+		gnd: z.string(),
 		position: koordinatenSchema,
-		kontinent: z.literal(["Asien", "Afrika", "Australien und Ozeanien", "Europa", "Amerika"])
+		kontinent: z.literal(["Asien", "Afrika", "Australien und Ozeanien", "Europa", "Amerika"]),
+		url: z.url(),
+		fachgebiet: z.array(z.string()).optional(),
+		modernes_forschungszentrum: z.string().optional(),
+		krankenhaus: z.string().optional(),
+		universität: z.string().optional(),
+		mäzen: z.string().optional(),
+		bedeutung: z.string().optional(),
+		observatorium: z.string().optional(),
+		geplante_stadt: z.string().optional(),
+		bibliotheken: z.string().optional(),
+		übersetzungen: z.string().optional(),
+		architektur: z.string().optional(),
+		hafenstadt: z.string().optional(),
+		handelszentrum: z.string().optional(),
+		herstellungstechniken: z.string().optional(),
+		grabungen: z.string().optional(),
 	})
 
 })
