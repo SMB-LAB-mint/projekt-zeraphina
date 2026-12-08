@@ -1,0 +1,4 @@
+---
+nameBekannt: Eratosthenes
+zeitalter: Antike
+---
