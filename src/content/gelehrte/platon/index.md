@@ -1,0 +1,4 @@
+---
+nameBekannt: Platon
+zeitalter: Antike
+---
