@@ -44,6 +44,5 @@ externeAbbildung:
 beeinflusstDurch:
   - aristoteles
   - abu-al-wafa
-  - eratosthenes
   - al-sijzi
 ---
