@@ -79,7 +79,7 @@ const data = gelehrter.data;
 					)}
 				</OptionalProperty>
 
-				<OptionalProperty key="Gestorben" RDFa="deathDate">
+				<OptionalProperty key=" Gestorben" RDFa="deathDate">
 					{data.sterbedatum}
 				</OptionalProperty>
 
@@ -235,25 +235,31 @@ const data = gelehrter.data;
 
 			<li>
 				<OptionalProperty key="Einfluss">
-					{data.einflussAuf.map((o) => (
-						<a href={"/gelehrte/" + o}>{getNameFromSlug(o)}</a>
-					))}
+					<CommaList
+						elements={data.einflussAuf.map((o) => (
+							<a href={"/gelehrte/" + o}>{getNameFromSlug(o)}</a>
+						))}
+					/>
 				</OptionalProperty>
 			</li>
 
 			<li>
 				<OptionalProperty key="Beeinflusst durch">
-					{data.beeinflusstDurch.map((o) => (
-						<a href={"/gelehrte/" + o}>{getNameFromSlug(o)}</a>
-					))}
+					<CommaList
+						elements={data.beeinflusstDurch.map((o) => (
+							<a href={"/gelehrte/" + o}>{getNameFromSlug(o)}</a>
+						))}
+					/>
 				</OptionalProperty>
 			</li>
 
 			<li>
 				<OptionalProperty key="Zeitgleich mit">
-					{data.zeitgleichMit.map((o) => (
-						<a href={"/gelehrte/" + o}>{getNameFromSlug(o)}</a>
-					))}
+					<CommaList
+						elements={data.zeitgleichMit.map((o) => (
+							<a href={"/gelehrte/" + o}>{getNameFromSlug(o)}</a>
+						))}
+					/>
 				</OptionalProperty>
 			</li>
 
