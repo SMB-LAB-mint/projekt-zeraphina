@@ -1,0 +1,4 @@
+---
+nameBekannt: Euklid
+zeitalter: Antike
+---
