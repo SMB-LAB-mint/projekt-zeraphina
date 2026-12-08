@@ -49,7 +49,7 @@ collections:
           widget: list,
           required: false,
         }
-      - { name: geburtsdatum, label: Geburtsdatum, required: false }
+      - { name: geburtsdatum, label: Geburtsdatum, required: false, hint: "Im Format 'im XX. Jahrhundert', 'um XXX (evtl. v. Chr)' oder 'XX.XX.XXXX' "}
       - {
           name: geburtsort,
           label: Geburtsort,
