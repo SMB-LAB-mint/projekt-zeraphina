@@ -79,9 +79,7 @@
   },
   "required": [
     "name",
-    "gnd",
     "position",
-    "kontinent",
-    "url"
+    "kontinent"
   ]
 }
