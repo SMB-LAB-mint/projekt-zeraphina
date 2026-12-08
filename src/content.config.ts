@@ -1,6 +1,5 @@
 import { defineCollection } from "astro:content";
 import { glob } from 'astro/loaders';
-import { antikeGelehrteLoader, gelehrteLoader, neuzeitlicheGelehrteLoader, orteLoader } from "./content/loader"
 import { z } from "astro/zod";
 
 const gelehrte = defineCollection({
@@ -50,11 +49,32 @@ const gelehrte = defineCollection({
     }),
 })
 
+const koordinatenSchema = z
+  .string()
+  .transform((value, ctx) => {
+    try {
+      return JSON.parse(value);
+    } catch {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        message: "Invalid JSON",
+      });
+      return z.NEVER;
+    }
+  })
+  .pipe(
+    z.object({
+      type: z.any(),
+      coordinates: z.array(z.number()).length(2),
+    })
+  );
+
 const orte = defineCollection({
 	loader: glob({ pattern: '**/*.md', base: './src/content/orte' }),
 	schema: () =>		z.object({
 		name: z.string(),
-		koordinaten: z.string().refine((s) => JSON.parse(s))
+		position: koordinatenSchema,
+		kontinent: z.literal(["Asien", "Afrika", "Australien und Ozeanien", "Europa", "Amerika"])
 	})
 
 })

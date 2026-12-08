@@ -23,15 +23,7 @@ const { ort } = Astro.props;
 
 const data = ort.data;
 
-const antikeGelehrte = await getCollection("antikeGelehrte");
-const mittelalterGelehrte = await getCollection("gelehrte");
-const neuzeitGelehrte = await getCollection("neuzeitlicheGelehrte");
-
-const gelehrte = [
-	...antikeGelehrte,
-	...mittelalterGelehrte,
-	...neuzeitGelehrte,
-];
+const gelehrte = await getCollection("gelehrte");
 ---
 
 <style is:global>
@@ -46,11 +38,11 @@ const gelehrte = [
 	<h1 class="mx-3 -mb-4">{data.name}</h1>
 	<main class="p-3 md:grid-cols-2 gap-3 md:grid flex flex-col">
 		<!-- <Map mode="illustration" focus={data.coords} /> -->
-		<ThreeDPlace focus={data.coords} />
+		<ThreeDPlace focus={data.koordinaten} />
 		<div role="article">
 			<ol>
 				<li>
-					<i>{data.info}</i>
+					<i>{data.name}</i>
 				</li>
 				<li>
 					<OptionalProperty key="Architektur">

@@ -13,6 +13,8 @@
   },
   "dependencies": {
     "3d-tiles-renderer": "^0.5.4",
+    "@astrojs/markdown-remark": "^7.3.10",
+    "@astropub/md": "^1.0.0",
     "@tailwindcss/vite": "^4.3.3",
     "any-ascii": "^0.3.3",
     "astro": "^7.3.3",

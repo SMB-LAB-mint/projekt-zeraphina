@@ -1,8 +1,9 @@
 ---
 import { getCollection } from "astro:content";
+import { markdown } from "@astropub/md";
 import GelehrterLayout from "../../layouts/GelehrterLayout.astro";
 import OptionalProperty from "../../components/properties/OptionalProperty.astro";
-import ListView from "../../components/properties/ListView.astro";
+import CommaList from "../../components/properties/CommaList.astro";
 import { getNameFromSlug } from "../../content/linking.ts";
 
 // 1. Generate a new path for every collection entry
@@ -27,6 +28,11 @@ const data = gelehrter.data;
 		color: var(--color-accent-3);
 		font-weight: bold;
 		text-decoration: underline;
+	}
+
+	li * {
+		list-style-type: disc;
+		list-style-position: inside;
 	}
 </style>
 
@@ -89,12 +95,11 @@ const data = gelehrter.data;
 			</li>
 			<li>
 				<OptionalProperty key="Orte">
-					{data.orte.map(async (o) => (
-						<>
+					<CommaList
+						elements={data.orte.map((o) => (
 							<a href={"/orte/" + o}>{getNameFromSlug(o)}</a>
-							,{" "}
-						</>
-					))}
+						))}
+					/>
 				</OptionalProperty>
 			</li>
 			<li>
@@ -111,55 +116,118 @@ const data = gelehrter.data;
 
 			<li>
 				<OptionalProperty key="Errungenschaften (allgemein)">
-					{data.errungenschaften}
+					<Fragment
+						set:html={markdown(data.errungenschaften ?? "")}
+					/>
 				</OptionalProperty>
 			</li>
 
 			<li>
 				<OptionalProperty key="Beiträge zur Chemie (Metallverarbeitung)">
-					{data.errungenschaftenSpeziell?.metalle}
+					<Fragment
+						set:html={markdown(
+							data.errungenschaftenSpeziell?.metalle ?? "",
+						)}
+					/>
 				</OptionalProperty>
 			</li>
 
 			<li>
 				<OptionalProperty key="Beiträge zur Chemie (Glas- und Keramikherstellung)">
-					{data.errungenschaftenSpeziell?.glas_keramik}
+					<Fragment
+						set:html={markdown(
+							data.errungenschaftenSpeziell?.glas_keramik ?? "",
+						)}
+					/>
 				</OptionalProperty>
 			</li>
 
 			<li>
 				<OptionalProperty key="Beiträge zur Nautik">
-					{data.errungenschaftenSpeziell?.nautik}
+					<Fragment
+						set:html={markdown(
+							data.errungenschaftenSpeziell?.nautik ?? "",
+						)}
+					/>
 				</OptionalProperty>
 			</li>
 
 			<li>
 				<OptionalProperty key="Beiträge zur Mathematik">
-					{data.errungenschaftenSpeziell?.mathematik}
+					<Fragment
+						set:html={markdown(
+							data.errungenschaftenSpeziell?.mathematik ?? "",
+						)}
+					/>
 				</OptionalProperty>
 			</li>
 
 			<li>
 				<OptionalProperty key="Beiträge zur Medizin">
-					{data.errungenschaftenSpeziell?.medizin}
+					<Fragment
+						set:html={markdown(
+							data.errungenschaftenSpeziell?.medizin ?? "",
+						)}
+					/>
+				</OptionalProperty>
+			</li>
+
+			<li>
+				<OptionalProperty key="Beiträge zur Biologie">
+					<Fragment
+						set:html={markdown(
+							data.errungenschaftenSpeziell?.biologie ?? "",
+						)}
+					/>
 				</OptionalProperty>
 			</li>
 
 			<li>
 				<OptionalProperty key="Beiträge zur Pharmakologie">
-					{data.errungenschaftenSpeziell?.pharmazie}
+					<Fragment
+						set:html={markdown(
+							data.errungenschaftenSpeziell?.pharmazie ?? "",
+						)}
+					/>
+				</OptionalProperty>
+			</li>
+
+			<li>
+				<OptionalProperty key="Beiträge zur Psychologie">
+					<Fragment
+						set:html={markdown(
+							data.errungenschaftenSpeziell?.psychologie ?? "",
+						)}
+					/>
 				</OptionalProperty>
 			</li>
 
 			<li>
 				<OptionalProperty key="Beiträge zur Optik">
-					{data.errungenschaftenSpeziell?.optik}
+					<Fragment
+						set:html={markdown(
+							data.errungenschaftenSpeziell?.optik ?? "",
+						)}
+					/>
 				</OptionalProperty>
 			</li>
 
 			<li>
 				<OptionalProperty key="Beiträge zur Astronomie">
-					{data.errungenschaftenSpeziell?.astronomie}
+					<Fragment
+						set:html={markdown(
+							data.errungenschaftenSpeziell?.astronomie ?? "",
+						)}
+					/>
+				</OptionalProperty>
+			</li>
+			<li>
+				<OptionalProperty key="Beiträge zur Technikgeschichte">
+					<Fragment
+						set:html={markdown(
+							data.errungenschaftenSpeziell?.technik ?? "",
+						)}
+					/>
 				</OptionalProperty>
 			</li>
 
@@ -191,11 +259,13 @@ const data = gelehrter.data;
 
 			<li>
 				<OptionalProperty key="Bedeutende Werke">
-					{data.werke.map((w) => (
-						<>
-							<i>{w.titelOrig}</i> ({w.titelÜbersetzt})
-						</>
-					))}
+					<CommaList
+						elements={data.werke.map((w) => (
+							<>
+								<i>{w.titelOrig}</i> ({w.titelÜbersetzt})
+							</>
+						))}
+					/>
 				</OptionalProperty>
 			</li>
 

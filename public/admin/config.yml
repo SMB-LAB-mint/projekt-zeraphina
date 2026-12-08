@@ -214,4 +214,5 @@ collections:
     fields:
       - { name: name, label: Name }
       - { name: gnd, label: GND-Nummer }
-      - { name: koordinaten, label: Koordinaten, widget: map }
+      - { name: position, label: Koordinaten, widget: map }
+      - { name: kontinent, label: Kontinent, widget: select, options: [Afrika, Amerika, Asien, Australien und Ozeanien, Europa] }

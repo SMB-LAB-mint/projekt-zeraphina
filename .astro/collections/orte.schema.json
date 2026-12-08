@@ -5,8 +5,18 @@
     "name": {
       "type": "string"
     },
-    "koordinaten": {
+    "position": {
       "type": "string"
+    },
+    "kontinent": {
+      "type": "string",
+      "enum": [
+        "Asien",
+        "Afrika",
+        "Australien und Ozeanien",
+        "Europa",
+        "Amerika"
+      ]
     },
     "$schema": {
       "type": "string"
@@ -14,6 +24,7 @@
   },
   "required": [
     "name",
-    "koordinaten"
+    "position",
+    "kontinent"
   ]
 }
