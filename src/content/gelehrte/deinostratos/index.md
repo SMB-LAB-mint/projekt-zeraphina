@@ -1,0 +1,4 @@
+---
+nameBekannt: Deinostratos
+zeitalter: Antike
+---
