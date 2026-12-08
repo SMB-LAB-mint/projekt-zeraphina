@@ -1,0 +1,4 @@
+---
+nameBekannt: Ptolemäus
+zeitalter: Antike
+---
