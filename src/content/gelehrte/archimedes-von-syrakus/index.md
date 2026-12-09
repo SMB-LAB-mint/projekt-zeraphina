@@ -17,5 +17,5 @@ errungenschaften: |-
   - Erste Beschreibung des Helbelgesetzes und des Auftriebsprinzips (auch archimedisches Prinzip)
   - Flächen- und Volumenberechnungen, sowie Abschätzung der Zahl Pi und von Quadratwurzeln
   - mehrere Erfindungen, wie z.B. eine schraubenförmige Pumpe zur Bewässerung in der Landwirtschaft
-zitat: Störe meine Kreise nicht. _(Noli turbare circulos meos!)_
+zitat: Störe meine Kreise nicht. (Noli turbare circulos meos!)
 ---
