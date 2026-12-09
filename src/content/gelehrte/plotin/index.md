@@ -1,0 +1,4 @@
+---
+nameBekannt: Plotin
+zeitalter: Antike
+---
