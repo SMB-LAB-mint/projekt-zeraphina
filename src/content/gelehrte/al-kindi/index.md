@@ -31,5 +31,4 @@ beeinflusstDurch:
   - plotin
 einflussAuf:
   - al-farabi
-  - ibn-sina-1
 ---
