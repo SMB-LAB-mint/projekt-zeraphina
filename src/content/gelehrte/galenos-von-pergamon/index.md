@@ -25,7 +25,6 @@ werke:
   - titelOrig: Methodus medendi
     titelÜbersetzt: Die therapeutische Methode
 einflussAuf:
-  - hunayn-ibn-ishaq
   - ibn-ruschd
   - ibn-sina
   - ibn-an-nafis
