@@ -34,4 +34,9 @@ einflussAuf:
   - ibn-sina
   - al-ghazali
   - ibn-ruschd
+errungenschaftenSpeziell:
+  psychologie: Buch über die Chemie des Parfüms und die Destillation von Duftstoffen
+  optik: |-
+    - mehrere Abhandlungen zur Strahlenoptik
+    - stellte die Frage nach der Natur des Sehens, ob Lichtstrahlen vom Auge ausgehen oder ins Auge kommen
 ---
