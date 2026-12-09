@@ -24,8 +24,6 @@ errungenschaften: |-
 werke:
   - titelOrig: Methodus medendi
     titelÜbersetzt: Die therapeutische Methode
-beeinflusstDurch:
-  - hippokrates
 einflussAuf:
   - hunayn-ibn-ishaq
   - ibn-ruschd
