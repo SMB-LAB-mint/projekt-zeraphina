@@ -19,15 +19,11 @@ orte:
   - isfahan
   - bagdad
 errungenschaften: |-
-  Zahlentheorie
-
-  Erfinder einer Vorstufe der Topologie
-
-  Funktionsanalyse
-
-  Begründer der Optik als physikalische Naturwissenschaft
-
-  Übersetzungsleistung von Euklids _Elementen_ und Ptolemäus' _Almagest_
+  - Zahlentheorie
+  - Erfinder einer Vorstufe der Topologie
+  - Funktionsanalyse
+  - Begründer der Optik als physikalische Naturwissenschaft
+  - Übersetzungsleistung von Euklids _Elementen_ und Ptolemäus' _Almagest_
 werke:
   - titelOrig: Kitāb al-Manāzir
     titelÜbersetzt: Buch über Optik
