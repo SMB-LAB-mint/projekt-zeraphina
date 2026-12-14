@@ -20,5 +20,6 @@ function padArray<T>(arr: Array<T>, len: number, fill: T) {
 }
 
 export async function loadSheet(id: string, range: string) {
-	return (await sheets.spreadsheets.values.get({ spreadsheetId: id, range, valueRenderOption: 'FORMATTED_VALUE' })).data.values;
+	// return (await sheets.spreadsheets.values.get({ spreadsheetId: id, range, valueRenderOption: 'FORMATTED_VALUE' })).data.values;
+	return []
 }
