@@ -13,20 +13,17 @@
   },
   "dependencies": {
     "3d-tiles-renderer": "^0.5.4",
-    "@astrojs/markdown-remark": "^7.3.10",
-    "@astropub/md": "^1.0.0",
+    "@astrojs/markdown-remark": "^7.3.0",
     "@tailwindcss/vite": "^4.3.3",
     "any-ascii": "^0.3.3",
     "astro": "^7.3.3",
+    "astro-md-2": "^2.0.0",
     "googleapis": "^185.0.0",
     "maplibre-gl": "^6.10.0",
     "maplibre-gl-three": "^3.0.2",
     "node-fetch-cache": "^5.1.1",
     "tailwindcss": "^4.3.3",
     "three": "^0.187.0"
-  },
-  "resolutions": {
-    "@astropub/md/**/@astrojs/markdown-remark": "^7.4.0"
   },
   "allowScripts": {
     "esbuild": true

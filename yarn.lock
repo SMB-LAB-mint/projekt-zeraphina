@@ -114,7 +114,7 @@
     unified "^11.0.5"
     yaml "^2.9.1"
 
-"@astrojs/markdown-remark@^7.3.10":
+"@astrojs/markdown-remark@^7.3.0":
   version "7.4.0"
   resolved "https://registry.yarnpkg.com/@astrojs/markdown-remark/-/markdown-remark-7.4.0.tgz#eb4b67dced54b35090dddc96d4c284cc47d55d0e"
   integrity sha512-RdPlfqIu7PNBVtuyNf9rORPq+P2LRrj9BjQyOCcHx4x8PR/ZwTKQE+wtyaBt0/VbPRTBAJEbS2fu9iba923aTQ==
@@ -175,11 +175,6 @@
     dset "^3.1.4"
     is-docker "^4.0.0"
     package-manager-detector "^1.6.0"
-
-"@astropub/md@^1.0.0":
-  version "1.0.0"
-  resolved "https://registry.yarnpkg.com/@astropub/md/-/md-1.0.0.tgz#3a0d2313935a9617ef7b83685b394139ae5eb9f0"
-  integrity sha512-++urcyulQogbLAF0VC2rEp6qLUfnRX9iaDREAkN1su9fF8V84DVaMHbQXn7qqQ27wYT5AVVeoK+4+vggYYVbQg==
 
 "@babel/helper-string-parser@^7.29.7":
   version "7.29.7"
@@ -1354,6 +1349,11 @@ astring@^1.8.0:
   version "1.9.0"
   resolved "https://registry.yarnpkg.com/astring/-/astring-1.9.0.tgz#cc73e6062a7eb03e7d19c22d8b0b3451fd9bfeef"
   integrity sha512-LElXdjswlqjWrPpJFg1Fx4wpkOCxj1TDHlSV4PlaRxHGWko024xICaa97ZkMfs6DRKlCguiAI+rbXv5GWwXIkg==
+
+astro-md-2@^2.0.0:
+  version "2.0.0"
+  resolved "https://registry.yarnpkg.com/astro-md-2/-/astro-md-2-2.0.0.tgz#589126318a53d81d2564f7fe44cdd22c2989d5f2"
+  integrity sha512-2R0HtUIFQcxxyGN/KTTx2nw/RW7slAog7GnOKwMbfF26kyQfjoDmAw9YUUavphhJ0WJA9PBdslyXdsE2qM1MTg==
 
 astro@^7.3.3:
   version "7.3.3"
