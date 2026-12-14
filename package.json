@@ -25,6 +25,9 @@
     "tailwindcss": "^4.3.3",
     "three": "^0.187.0"
   },
+  "resolutions": {
+    "@astropub/md/**/@astrojs/markdown-remark": "^7.4.0"
+  },
   "allowScripts": {
     "esbuild": true
   },
