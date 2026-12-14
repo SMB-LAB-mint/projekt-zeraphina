@@ -44,10 +44,10 @@ if (url.startsWith("/uma")) {
 		/>
 	</a>
 
-	<div class="text-center font-mi-grotesk font-bold text-white w-full flex flex-col gap-0">
-		<h1 class="font-mi-grotesk font-bold text-center justify-center not-md:w-full w-full text-white">
+	<div class="text-center font-mi-grotesk font-medium text-white w-full flex flex-col gap-0">
+		<span class="font-mi-grotesk text-4xl font-medium text-center justify-center not-md:w-full w-full text-white">
 			<a href="/">Projekt Zeraphina</a>
-		</h1>
+		</span>
 		<div
 			class="flex flex-row flex-wrap gap-2 justify-center *:border-2 *:rounded-md *:px-2 *:py-1 *:h-full *:text-sm mb-1"
 			hidden={url == "/"}
@@ -67,7 +67,7 @@ if (url.startsWith("/uma")) {
 		</div>
 		<div
 			hidden={url != "/"}
-			class="flex flex-row gap-1 justify-center *:text-2xl"
+			class="font-bold flex flex-row gap-1 justify-center *:text-2xl"
 		>
 			<a href=".">DE</a>
 			<a
@@ -80,7 +80,7 @@ if (url.startsWith("/uma")) {
 		</div>
 	</div>
 
-	<span class="text-5xl font-mi-grotesk font-bold not-md:hidden w-full text-right text-white">
+	<span class="text-5xl font-mi-grotesk font-medium not-md:hidden w-full text-right text-white">
 		<span class="select-none">LAB.mint</span>
 	</span>
 </nav>

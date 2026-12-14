@@ -5,7 +5,7 @@
 	--color-accent-2: #FF5FCF;
 	--color-accent-3: #87c1d1;
 	--color-background: white;
-	--font-mi-grotesk: "MI Grotesk", serif;
+	--font-mi-grotesk: "MI Grotesk", sans-serif;
 
 	--color-philosophie: #bc3e62;
 	--color-theologie: #edb21e;
@@ -86,17 +86,21 @@ html {
 
 	h1 {
 		font-size: var(--text-4xl);
-		font-weight: bold;
+		font-weight: 500;
 	}
 
 	h2 {
 		font-size: var(--text-2xl);
-		font-weight: bold;
+		font-weight: 500;
 	}
 
 	h3 {
 		font-size: var(--text-xl);
-		font-weight: bold;
+		font-weight: 500;
 		margin: 1em 0;
+	}
+
+	strong {
+		font-weight: 500;
 	}
 }

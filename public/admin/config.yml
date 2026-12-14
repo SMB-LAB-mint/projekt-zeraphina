@@ -57,7 +57,7 @@ collections:
           widget: relation,
           collection: orte,
         }
-      - { name: sterbedatum, label: Sterbedatum, required: false }
+      - { name: sterbedatum, label: Sterbedatum, required: false, hint: "Im Format 'im XX. Jahrhundert', 'um XXX (evtl. v. Chr)' oder 'XX.XX.XXXX' "}
       - {
           name: sterbeort,
           label: Sterbeort,
@@ -151,7 +151,6 @@ collections:
       - name: zitat
         required: false
         label: Zitat
-        widget: richtext
 
       - name: errungenschaftenSpeziell
         required: false

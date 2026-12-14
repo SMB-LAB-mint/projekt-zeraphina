@@ -6,7 +6,7 @@ import { getCollection } from "astro:content";
 
 const gelehrte = await getCollection("gelehrte");
 
-const arabischeGelehrteList = gelehrte.map((g) => {
+const gelehrteList = gelehrte.map((g) => {
 	let latinNameRendered = "";
 
 	if (g.data.nameLatein) {
@@ -20,6 +20,7 @@ const arabischeGelehrteList = gelehrte.map((g) => {
 		fields: (g.data.fachgebiete ?? [])
 			.map((f) => f.toLowerCase())
 			.join(","),
+		data: g.data,
 	};
 });
 ---
@@ -95,7 +96,7 @@ const arabischeGelehrteList = gelehrte.map((g) => {
 		}
 
 		* {
-			font-weight: bold;
+			font-weight: 500;
 		}
 	}
 
@@ -239,38 +240,48 @@ const arabischeGelehrteList = gelehrte.map((g) => {
 
 		<hr />
 
-		<!-- <h2>Antike</h2>
-		<ul class="text-xl md:columns-2 filter-body *:mb-1">
-			{antikeGelehrteList.map((g) => (
-				<li data-scientific-fields={g.fields}>
-					<a href={"/gelehrte/" + g.id}>{g.name}</a>
-				</li>
-			))}
-		</ul> -->
+		<h2>Antike</h2>
+		<ul class="text-xl md:columns-2 filter-body *:mb-2">
+			{gelehrteList
+				.filter((g) => g.data.zeitalter == "Antike")
+				.map((g) => (
+					<li data-scientific-fields={g.fields}>
+						<a href={"/gelehrte/" + g.id}>
+							{g.name} {g.latinNameRendered}{" "}
+						</a>
+					</li>
+				))}
+		</ul>
 
 		<img src={kaliniSuchen} class="w-40 ml-auto mr-10" />
 		<hr />
 
 		<h2>Mittelalter</h2>
-		<ul class="text-xl md:columns-2 filter-body *:mb-1">
-			{arabischeGelehrteList.map((g) => (
-				<li data-scientific-fields={g.fields}>
-					<a href={"/gelehrte/" + g.id}>
-						{g.name} {g.latinNameRendered}{" "}
-					</a>
-				</li>
-			))}
+		<ul class="text-xl md:columns-2 filter-body *:mb-2">
+			{gelehrteList
+				.filter((g) => g.data.zeitalter == "Mittelalter")
+				.map((g) => (
+					<li data-scientific-fields={g.fields}>
+						<a href={"/gelehrte/" + g.id}>
+							{g.name} {g.latinNameRendered}{" "}
+						</a>
+					</li>
+				))}
 		</ul>
 
 		<hr />
 
-		<!-- <h2>Frühe Neuzeit und Gegenwart</h2>
-		<ul class="text-xl md:columns-2 filter-body *:mb-1">
-			{neuzeitlicheGelehrteList.map((g) => (
-				<li data-scientific-fields={g.fields}>
-					<a href={"/gelehrte/" + g.id}>{g.name}</a>
-				</li>
-			))}
-		</ul> -->
+		<h2>Frühe Neuzeit und Gegenwart</h2>
+		<ul class="text-xl md:columns-2 filter-body *:mb-2">
+			{gelehrteList
+				.filter((g) => g.data.zeitalter == "Neuzeit")
+				.map((g) => (
+					<li data-scientific-fields={g.fields}>
+						<a href={"/gelehrte/" + g.id}>
+							{g.name} {g.latinNameRendered}{" "}
+						</a>
+					</li>
+				))}
+		</ul>
 	</main>
 </Layout>

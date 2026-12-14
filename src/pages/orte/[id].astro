@@ -2,8 +2,8 @@
 import Layout from "../../layouts/Layout.astro";
 import { getCollection } from "astro:content";
 import OptionalProperty from "../../components/properties/OptionalProperty.astro";
-import { CommaList } from "../../components/properties/CommaList.astro";
-import { escapeIDs } from "../../content/linking";
+import CommaList from "../../components/properties/CommaList.astro";
+import { escapeIDs, getNameFromSlug } from "../../content/linking";
 import ThreeDPlace from "../../components/3DPlace.astro";
 
 import "../../styles/prose.css";
@@ -22,7 +22,9 @@ const { ort } = Astro.props;
 
 const data = ort.data;
 
-const gelehrte = await getCollection("gelehrte");
+const gelehrte = (await getCollection("gelehrte")).filter((g) =>
+	g.data.orte.some((o) => o == ort.id),
+);
 ---
 
 <style is:global>
@@ -51,6 +53,18 @@ const gelehrte = await getCollection("gelehrte");
 				<li>
 					<OptionalProperty key="Bedeutung">
 						<Fragment set:html={escapeIDs(data.bedeutung ?? "")} />
+					</OptionalProperty>
+				</li>
+
+				<li>
+					<OptionalProperty key="Gelehrte">
+						<CommaList
+							elements={gelehrte.map((g) => (
+								<a href={"/gelehrte/" + g.id}>
+									{getNameFromSlug(g.id)}
+								</a>
+							))}
+						/>
 					</OptionalProperty>
 				</li>
 

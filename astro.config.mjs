@@ -26,27 +26,27 @@ export default defineConfig({
 				variants: [
 					{
 						src: ["./src/assets/fonts/MIGrotesk-Extended.ttf"],
-						weight: "normal",
+						weight: 400,
 						style: "normal",
 					},
 					{
 						src: ["./src/assets/fonts/MIGrotesk-Bold.otf"],
-						weight: "Bold",
+						weight: 500,
 						style: "normal",
 					},
 					{
 						src: ["./src/assets/fonts/MIGrotesk-ExtraBold.otf"],
-						weight: "ExtraBold",
+						weight: 600,
 						style: "normal",
 					},
 					{
 						src: ["./src/assets/fonts/MIGrotesk-Extended-Light.ttf"],
-						weight: "Light",
+						weight: 200,
 						style: "normal",
 					},
 					{
 						src: ["./src/assets/fonts/MIGrotesk-Italic.otf"],
-						weight: "normal",
+						weight: 400,
 						style: "italic",
 					},
 				],

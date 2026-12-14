@@ -10,6 +10,7 @@ const gelehrte = defineCollection({
 			nameLatein: z.string().optional(),
 			nameGriechisch: z.string().optional(),
 			nameArabisch: z.string().optional(),
+			zeitalter: z.string().nonoptional(),
 			andereNamen: z.array(z.string()).default([]),
 			gnd: z.string().optional(),
 			geburtsdatum: z.string().optional(),

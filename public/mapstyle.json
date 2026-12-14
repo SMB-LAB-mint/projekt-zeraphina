@@ -15,6 +15,13 @@
 			"url": "https://tiles.openfreemap.org/planet"
 		}
 	},
+
+	"font-faces": {
+    "MI Grotesk Light": [
+      { "url": "/_astro/fonts/c037919652f134b7.ttf" }
+    ]
+  },
+
 	"sprite": "https://tiles.openfreemap.org/sprites/ofm_f384/ofm",
 	"glyphs": "https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf",
 	"layers": [
