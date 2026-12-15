@@ -38,7 +38,7 @@ collections:
           unique: true,
           preview: false,
           pattern:
-            ["^[0-9 | - | X]+", "Eine GND-Nummer ohne Präfix oder gesamte URL"],
+            ["^[0-9 | - | X]+", "Eine GND-Nummer ohne Präfix"],
         }
       - { name: nameLatein, label: Name (Latein), required: false }
       - { name: nameGriechisch, label: Name (griechisch), required: false }
@@ -250,3 +250,19 @@ collections:
       - {name: handelszentrum, label: Handelszentrum (Seidenstraße), required: false}
       - {name: herstellungstechniken, label: Herstellungstechniken, required: false}
       - {name: grabungen, label: Historische Aufarbeitung / Grabungsgeschichte, required: false}
+  - name: glossar
+    label: Glossar
+    folder: src/content/glossar
+    path: "{{slug}}/index"
+    media_folder: ""
+    public_folder: ""
+    create: true
+    identifier_field: modul
+    fields:
+      - name: modul
+        label: Modul
+        widget: select
+        options: [M1, M2, M3, M4-1, M4-2, M5-1, M5-2, M5-3, M5-4, M6, M7, M8]
+      - name: glossar
+        label: Glossare
+        widget: keyvalue
