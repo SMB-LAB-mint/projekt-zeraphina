@@ -251,7 +251,7 @@ collections:
       - {name: herstellungstechniken, label: Herstellungstechniken, required: false}
       - {name: grabungen, label: Historische Aufarbeitung / Grabungsgeschichte, required: false}
   - name: glossar
-    label: Glossar
+    label: Glossare
     folder: src/content/glossar
     path: "{{slug}}/index"
     media_folder: ""
@@ -264,5 +264,5 @@ collections:
         widget: select
         options: [M1, M2, M3, M4-1, M4-2, M5-1, M5-2, M5-3, M5-4, M6, M7, M8]
       - name: glossar
-        label: Glossare
+        label: Glossar
         widget: keyvalue
