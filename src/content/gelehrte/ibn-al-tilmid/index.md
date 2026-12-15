@@ -13,8 +13,8 @@ orte:
   - bagdad
 errungenschaften: |-
   - Verteidiger einer Theorie von ansteckenden Krankheiten
-  leitender Chefarzt am Krankenhaus von Adudi
-  behandelte arme Menschen ohne Bezahlung
+  - leitender Chefarzt am Krankenhaus von Adudi
+  - behandelte arme Menschen ohne Bezahlung
 werke:
   - titelOrig: Al-Aqrābādhīn al-Kabir
     titelÜbersetzt: Das Dispensatorium
