@@ -1,16 +1,18 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import { getCollection } from "astro:content";
 
 interface Props {
-	sheetId: string;
+	moduleId: string;
 	title: string;
 }
 
 const props = Astro.props;
 
-// const header = data![0];
+const glossare = await getCollection("glossare");
+const glossar = glossare.find((g) => g.id == props.moduleId.toLowerCase())
+const entries = glossar?.data.glossar ?? []
 
-let items = [];
 ---
 
 <Layout>
@@ -18,19 +20,18 @@ let items = [];
 		<h1>Glossar für {props.title}</h1>
 		<table class="md:max-w-[70%]">
 			<thead class="not-md:hidden">
-				<!-- <tr>
-					{header.map((h) => (
-						<th>{h}</th>
-					))}
-				</tr> -->
+				<tr>
+					<th>Begriff</th>
+					<th>Erklärung</th>
+				</tr>
 			</thead>
 			<tbody>
-				<!-- {items.map((i) => (
+				{entries.map((i) => (
 					<tr class="not-md:flex not-md:flex-col not-md:*:text-left">
 						<td class="italic text-right">{i[0]}</td>
-						<td>{i[1]}</td>
+						<td>{i[1] ?? ""}</td>
 					</tr>
-				))} -->
+				))}
 			</tbody>
 		</table>
 	</main>

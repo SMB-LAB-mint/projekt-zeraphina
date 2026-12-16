@@ -94,7 +94,16 @@ const orte = defineCollection({
 		herstellungstechniken: z.string().optional(),
 		grabungen: z.string().optional(),
 	})
-
 })
 
-export const collections = {gelehrte, orte}
+
+const glossare = defineCollection({
+	loader: glob({ pattern: '**/*.md', base: './src/content/glossar' }),
+	schema: () =>
+		z.object({
+			modul: z.string().nonempty().nonoptional(),
+			glossar: z.any().transform((o: object) => Object.entries(o))
+		})
+})
+
+export const collections = {gelehrte, orte, glossare}

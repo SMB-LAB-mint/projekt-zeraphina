@@ -4,41 +4,23 @@ import { commonNameToID } from "../../../content/nameHandling";
 
 export async function getStaticPaths() {
 	const gelehrte = (await getCollection("gelehrte"))
-		.filter((g) => g.data.gndId)
+		.filter((g) => g.data.gnd)
 		.map((gelehrter) => ({
-			params: { resolver: "gnd", id: gelehrter.data.gndId },
+			params: { resolver: "gnd", id: gelehrter.data.gnd },
 			props: {
-				path: `/gelehrte/${commonNameToID(gelehrter.data.commonName)}`,
+				path: `/gelehrte/${gelehrter.id}`,
 			},
 		}));
 
-	const nzGelehrte = (await getCollection("neuzeitlicheGelehrte"))
-		.filter((g) => g.data.gndId)
-		.map((gelehrter) => ({
-			params: { resolver: "gnd", id: gelehrter.data.gndId },
-			props: {
-				path: `/gelehrte/${commonNameToID(gelehrter.data.commonName)}`,
-			},
-		}));
-
-	const antikeGelehrte = (await getCollection("antikeGelehrte"))
-		.filter((g) => g.data.gndId)
-		.map((gelehrter) => ({
-			params: { resolver: "gnd", id: gelehrter.data.gndId },
-			props: {
-				path: `/gelehrte/${commonNameToID(gelehrter.data.commonName)}`,
-			},
-		}));
 	const orte = (await getCollection("orte"))
-		.filter((o) => o.data.id)
+		.filter((o) => o.data.gnd)
 		.map((ort) => ({
-			params: { resolver: "gnd", id: ort.data.id },
+			params: { resolver: "gnd", id: ort.data.gnd },
 			props: { path: `/orte/${commonNameToID(ort.data.name)}` },
 		}));
 
-	return [...gelehrte, ...antikeGelehrte, ...nzGelehrte, ...orte];
+	return [...gelehrte, ...orte];
 }
-// 2. For your template, you can get the entry directly from the prop
 const { path } = Astro.props;
 
 return Astro.redirect(path, 301);
