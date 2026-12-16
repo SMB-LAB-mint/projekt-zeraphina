@@ -201,7 +201,6 @@ collections:
             required: false
             label: M8 Technik
             widget: richtext
-
   - name: orte
     label: Orte
     folder: src/content/orte
@@ -266,3 +265,15 @@ collections:
       - name: glossar
         label: Glossar
         widget: keyvalue
+  - name: werke
+    label: Werke
+    folder: src/content/werke
+    path: "{{slug}}/index"
+    identifier_field: name
+    fields:
+      - name: name
+        required: true
+      - name: verfasser
+        widget: relation
+        collection: gelehrte
+        required: false
