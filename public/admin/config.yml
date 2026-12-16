@@ -24,47 +24,54 @@ collections:
     public_folder: ""
     create: true
     fields:
-      - { name: nameBekannt, label: Name (bekannte Form) }
-      - {
-          name: zeitalter,
-          label: Zeitalter,
-          widget: select,
-          options: [Antike, Mittelalter, Neuzeit],
-        }
-      - {
-          name: gnd,
-          label: GND-Nummer,
-          required: false,
-          unique: true,
-          preview: false,
-          pattern:
-            ["^[0-9 | - | X]+", "Eine GND-Nummer ohne Präfix"],
-        }
-      - { name: nameLatein, label: Name (Latein), required: false }
-      - { name: nameGriechisch, label: Name (griechisch), required: false }
-      - { name: nameArabisch, label: Name (arabisch), required: false }
-      - {
-          name: andereNamen,
-          label: Andere Namen,
-          widget: list,
-          required: false,
-        }
-      - { name: geburtsdatum, label: Geburtsdatum, required: false, hint: "Im Format 'im XX. Jahrhundert', 'um XXX (evtl. v. Chr)' oder 'XX.XX.XXXX' "}
-      - {
-          name: geburtsort,
-          label: Geburtsort,
-          required: false,
-          widget: relation,
-          collection: orte,
-        }
-      - { name: sterbedatum, label: Sterbedatum, required: false, hint: "Im Format 'im XX. Jahrhundert', 'um XXX (evtl. v. Chr)' oder 'XX.XX.XXXX' "}
-      - {
-          name: sterbeort,
-          label: Sterbeort,
-          required: false,
-          widget: relation,
-          collection: orte,
-        }
+      - name: nameBekannt
+        label: Name (bekannte Form)
+      - name: zeitalter
+        label: Zeitalter
+        widget: select
+        options:
+          - Antike
+          - Mittelalter
+          - Neuzeit
+      - name: gnd
+        label: GND-Nummer
+        required: false
+        unique: true
+        preview: false
+        pattern:
+          - ^[0-9 | - | X]+
+          - Eine GND-Nummer ohne Präfix
+      - name: nameLatein
+        label: Name (Latein)
+        required: false
+      - name: nameGriechisch
+        label: Name (griechisch)
+        required: false
+      - name: nameArabisch
+        label: Name (arabisch)
+        required: false
+      - name: andereNamen
+        label: Andere Namen
+        widget: list
+        required: false
+      - name: geburtsdatum
+        label: Geburtsdatum
+        required: false
+        hint: "Im Format 'im XX. Jahrhundert', 'um XXX (evtl. v. Chr)' oder 'XX.XX.XXXX' "
+      - name: geburtsort
+        label: Geburtsort
+        required: false
+        widget: relation
+        collection: orte
+      - name: sterbedatum
+        label: Sterbedatum
+        required: false
+        hint: "Im Format 'im XX. Jahrhundert', 'um XXX (evtl. v. Chr)' oder 'XX.XX.XXXX' "
+      - name: sterbeort
+        label: Sterbeort
+        required: false
+        widget: relation
+        collection: orte
       - name: fachgebiete
         label: Fachgebiete
         widget: select
@@ -94,20 +101,24 @@ collections:
         widget: relation
         collection: orte
         multiple: true
-
       - name: errungenschaften
         required: false
         label: Errungenschaften (allgemein)
         widget: richtext
-
       - name: werke
         required: false
         label: Bedeutende Werke
         widget: list
         fields:
-          - { name: titelOrig, label: Titel (Originalsprache), required: false }
-          - { name: titelÜbersetzt, label: Titel (übersetzt), required: false }
-          - { name: kommentar, label: Kommentar, required: false }
+          - name: titelOrig
+            label: Titel (Originalsprache)
+            required: false
+          - name: titelÜbersetzt
+            label: Titel (übersetzt)
+            required: false
+          - name: kommentar
+            label: Kommentar
+            required: false
       - name: externeAbbildung
         required: false
         label: Externe Abbildung
@@ -118,7 +129,6 @@ collections:
           - name: bildunterschrift
             required: false
             label: Bildunterschrift
-
       - name: zeitgleichMit
         required: false
         label: Weggefährten / zeitgleich mit
@@ -126,7 +136,6 @@ collections:
         widget: relation
         collection: gelehrte
         multiple: true
-
       - name: beeinflusstDurch
         required: false
         label: Beeinflusst durch
@@ -134,7 +143,6 @@ collections:
         widget: relation
         collection: gelehrte
         multiple: true
-
       - name: einflussAuf
         required: false
         label: Einfluss auf
@@ -142,16 +150,13 @@ collections:
         widget: relation
         collection: gelehrte
         multiple: true
-
       - name: einfluss
         required: false
         label: Einfluss
         widget: list
-
       - name: zitat
         required: false
         label: Zitat
-
       - name: errungenschaftenSpeziell
         required: false
         label: Errungenschaften nach Fachbereich
@@ -210,11 +215,26 @@ collections:
     create: true
     identifier_field: name
     fields:
-      - { name: name, label: Name }
-      - { name: gnd, label: GND-Nummer, required: false }
-      - { name: position, label: Koordinaten, widget: map }
-      - { name: kontinent, label: Kontinent, widget: select, options: [Afrika, Amerika, Asien, Australien und Ozeanien, Europa] }
-      - { name: url, label: Externe Verlinkung, required: false}
+      - name: name
+        label: Name
+      - name: gnd
+        label: GND-Nummer
+        required: false
+      - name: position
+        label: Koordinaten
+        widget: map
+      - name: kontinent
+        label: Kontinent
+        widget: select
+        options:
+          - Afrika
+          - Amerika
+          - Asien
+          - Australien und Ozeanien
+          - Europa
+      - name: url
+        label: Externe Verlinkung
+        required: false
       - name: fachgebiet
         label: Forschungsstandort für
         widget: select
@@ -235,20 +255,48 @@ collections:
           - Übersetzung
         multiple: true
         required: false
-      - {name: modernes_forschungszentrum, label: Modernes Forschungszentrum, required: false}
-      - {name: krankenhaus, label: Krankenhaus, required: false}
-      - {name: universität, label: Universität, required: false}
-      - {name: mäzen, label: Mäzen, required: false}
-      - {name: bedeutung, label: Bedeutung als Stadt / politisch, required: false}
-      - {name: observatorium, label: Observatorium, required: false}
-      - {name: geplante_stadt, label: Geplante Stadt, required: false}
-      - {name: bibliotheken, label: Bibliotheken, required: false}
-      - {name: übersetzungen, label: Übersetzerschule / Skriptorium, required: false}
-      - {name: architektur, label: Architektur / Bauwerke, required: false}
-      - {name: hafenstadt, label: Hafenstadt, required: false}
-      - {name: handelszentrum, label: Handelszentrum (Seidenstraße), required: false}
-      - {name: herstellungstechniken, label: Herstellungstechniken, required: false}
-      - {name: grabungen, label: Historische Aufarbeitung / Grabungsgeschichte, required: false}
+      - name: modernes_forschungszentrum
+        label: Modernes Forschungszentrum
+        required: false
+      - name: krankenhaus
+        label: Krankenhaus
+        required: false
+      - name: universität
+        label: Universität
+        required: false
+      - name: mäzen
+        label: Mäzen
+        required: false
+      - name: bedeutung
+        label: Bedeutung als Stadt / politisch
+        required: false
+      - name: observatorium
+        label: Observatorium
+        required: false
+      - name: geplante_stadt
+        label: Geplante Stadt
+        required: false
+      - name: bibliotheken
+        label: Bibliotheken
+        required: false
+      - name: übersetzungen
+        label: Übersetzerschule / Skriptorium
+        required: false
+      - name: architektur
+        label: Architektur / Bauwerke
+        required: false
+      - name: hafenstadt
+        label: Hafenstadt
+        required: false
+      - name: handelszentrum
+        label: Handelszentrum (Seidenstraße)
+        required: false
+      - name: herstellungstechniken
+        label: Herstellungstechniken
+        required: false
+      - name: grabungen
+        label: Historische Aufarbeitung / Grabungsgeschichte
+        required: false
   - name: glossar
     label: Glossare
     folder: src/content/glossar
@@ -261,7 +309,19 @@ collections:
       - name: modul
         label: Modul
         widget: select
-        options: [M1, M2, M3, M4-1, M4-2, M5-1, M5-2, M5-3, M5-4, M6, M7, M8]
+        options:
+          - M1
+          - M2
+          - M3
+          - M4-1
+          - M4-2
+          - M5-1
+          - M5-2
+          - M5-3
+          - M5-4
+          - M6
+          - M7
+          - M8
       - name: glossar
         label: Glossar
         widget: keyvalue
@@ -269,11 +329,20 @@ collections:
     label: Werke
     folder: src/content/werke
     path: "{{slug}}/index"
-    identifier_field: name
+    identifier_field: titel
     fields:
-      - name: name
+      - name: titel
         required: true
+        label: Titel (bekannte Form)
+      - name: origTitel
+        label: Titel (Verfassersprache)
+        widget: string
       - name: verfasser
         widget: relation
         collection: gelehrte
         required: false
+        label: Verfasser/in
+      - name: datum
+        label: Verfasst am/um/im
+        widget: string
+    label_singular: Werk
