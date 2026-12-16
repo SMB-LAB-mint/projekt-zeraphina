@@ -23,8 +23,7 @@
     "maplibre-gl-three": "^3.0.2",
     "node-fetch-cache": "^5.1.1",
     "tailwindcss": "^4.3.3",
-    "three": "^0.187.0",
-    "typescript": "^7.0.2"
+    "three": "^0.187.0"
   },
   "allowScripts": {
     "esbuild": true
