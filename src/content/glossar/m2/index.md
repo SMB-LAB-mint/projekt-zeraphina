@@ -1,7 +1,6 @@
 ---
 modul: M2
 glossar:
-  'Begriff': 'Erklärung'
   'Abkürzung': ''
   '(K)': 'Begriff bezieht sich auf Herstellung von Keramik'
   '(G)': 'Begriff bezieht sich aufdie Herstellung von Glas'
